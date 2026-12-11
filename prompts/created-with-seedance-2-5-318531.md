@@ -1,4 +1,4 @@
-# Created with Seedance 2.5
+# Minji’s Garden Hose on Home Video
 
 **Seedance 2.5 Baseline** · Vlog · Published clip: 30s · 9:16
 

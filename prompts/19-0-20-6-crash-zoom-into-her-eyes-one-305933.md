@@ -1,4 +1,4 @@
-# 19.0-20.6 Crash zoom into her eyes; one brow lifts a millimetre.
+# Kavi’s Tea Stall in the Monsoon Rush
 
 **Seedance 2.5 Baseline** · Animation · Published clip: 30s · 16:9
 

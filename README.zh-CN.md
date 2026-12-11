@@ -1,12 +1,14 @@
-# Seedance 2.6 提示词与长镜头对照库
+<p align="center"><a href="https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts"><img src="./assets/readme-hero.webp" alt="Awesome Seedance 2.6 Prompts" width="100%" /></a></p>
+
+# Awesome Seedance 2.6 Prompts（中文版）
+
+> **[HappyWan 45 秒 API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-happywan) & [Seedance 2.5 API](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-seedance-api) · [浏览官网 330+ 个 2.5 案例](https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-live-gallery) · [在线体验 HF Gradio 与 MCP](https://huggingface.co/spaces/karmen-beatapi/seedance-2-6-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-hf-explorer) · [Hugging Face 数据集](https://huggingface.co/datasets/karmen-beatapi/seedance-2-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-hf-dataset) · [Seedance 3.0 命名追踪](https://github.com/BeatAPI/awesome-seedance-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-parallel-tracker)**
 
 [English](./README.md)
 
-<img src="./assets/readme-hero.webp" width="100%" alt="Seedance 2.6 预告规格追踪，画面取自 Seedance 2.5 基线样片" />
+**渠道伙伴预告追踪 · 2026 年 12 月 11 日**。这 60 条 Seedance 2.5 基线样片都附有提示词记录。要测长镜头里的角色一致性，可以选一张脸或一件配饰，从第一帧跟到最后一帧，看细节在哪一刻发生变化。
 
-**Pre-Release / Partner Teaser Tracker · 2026 年 12 月 11 日**。想判断长镜头里的角色是否走样，可以先选一条片子，记下第一帧的人物轮廓和服装细节，再拖到最后一帧对照。下面的 60 条样片全部来自 **Seedance 2.5**。
-
-截至 12 月 11 日，预告原帖的浏览量已超过 20.45 万。12 月 10 日晚，渠道伙伴 Renoise 以 Seedance 2.6 名义发布预告，并邀请创作者申请 Early Access。字节跳动最终可能采用 Seedance 2.6 或 Seedance 3.0 的命名，2.6 的公开 API ID 仍待官宣。本库追踪 Renoise 预告与 HappyWan 的对照；另一个[命名追踪仓](https://github.com/BeatAPI/awesome-seedance-3-prompts)保留 Seedance 3.0 线索。[Renoise 预告原帖](https://x.com/renoiseai/status/2131021912281338347)
+12 月 10 日，Renoise 以 Seedance 2.6 名义预告了 45 秒长镜头、70 份参考素材和跨风格角色一致性。字节跳动的最终命名和公开 API 模型 ID 仍待确认。[Renoise 预告原帖](https://x.com/renoiseai/status/2131021912281338347)
 
 ## HappyWan vs Seedance 2.6 规格对照
 
@@ -22,99 +24,472 @@
 - **单镜头 70 个参考素材**。给人物、服装、布景和声音的素材分别编号。先用两端都支持的少量素材做对照，再单独用 HappyWan 测试满配输入。
 - **跨风格角色一致性**。选一张角色脸和一件标志性配饰，检查从写实变成动画时哪些特征保留下来。这里提供基线样片，2.6 的实际表现仍待验证。
 
-[浏览 Seedance 2.5 官网画廊](https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) · [下载完整目录](./data/cases.json)
+## Contents · 目录
 
-## 按题材看片
+- [叙事与短片 (32)](#gallery-stories-films)
+- [动作与幻想 (15)](#gallery-action-fantasy)
+- [音乐与表演 (4)](#gallery-music-performance)
+- [日常与生活 (9)](#gallery-vlog-social)
 
-点击预览播放 WebM，点击标题查看原提示词、创作者原帖和提示词出处。时长指发布成片的长度，部分成片经过剪辑。
+点击预览播放 WebM，点击标题查看原提示词和署名。卡片时长为发布成片长度。[下载案例目录](./data/cases.json)
+
+<a name="gallery-stories-films"></a>
 
 ### 叙事与短片
 
-| 样片 | 提示词与出处 | 成片时长 |
-| --- | --- | --- |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/1970s-mediterranean-woman-documentary-685471.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/1970s-mediterranean-woman-documentary-685471/video-17bdf822c7c08f99.webm) | [1970 年代地中海女性纪录片](./prompts/1970s-mediterranean-woman-documentary-685471.md)<br>[@hey_am_cherry](https://x.com/hey_am_cherry/status/2083561941004685471) | 15s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/1977-boston-zombie-outbreak.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/1977-boston-zombie-outbreak/video-f187c0447e900cb8.webm) | [1977 波士顿丧尸爆发](./prompts/1977-boston-zombie-outbreak.md)<br>[@Bou_bee](https://x.com/Bou_bee/status/2083092357248106686) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/30-second-ultra-realistic-multi-shot-candid-obse-683460.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-ultra-realistic-multi-shot-candid-obse-683460/video-2ae8bcddcd348cca.webm) | [Product Commercial Study 683460](./prompts/30-second-ultra-realistic-multi-shot-candid-obse-683460.md)<br>[@Naiknelofar788](https://x.com/Naiknelofar788/status/2086463744314683460) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284/video-34650623c3e9dcc3.webm) | [30 seconds of pure cinematic martial arts with insane camera work.](./prompts/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284.md)<br>[@CharaspowerAI](https://x.com/CharaspowerAI/status/2086830115527250284) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/35-kling-974383.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/35-kling-974383/video-9cebefd0823c4131.webm) | [這個短片本來是想用3段5秒的 Kling 來做](./prompts/35-kling-974383.md)<br>[@Langby2](https://x.com/Langby2/status/2086385886451974383) | 15s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/4-character-refs-short-435656.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/4-character-refs-short-435656/video-fc04b50d41bb22cd.webm) | [4 character refs + short](./prompts/4-character-refs-short-435656.md)<br>[@Dee_Ann_Rose](https://x.com/Dee_Ann_Rose/status/2085927721335435656) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/5-minutes-a-day-just-for-you-019376.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/5-minutes-a-day-just-for-you-019376/video-684e2b5cdbc40431.webm) | [5 minutes a day. Just for you.](./prompts/5-minutes-a-day-just-for-you-019376.md)<br>[@HeyZoyaKhan](https://x.com/HeyZoyaKhan/status/2086797158125019376) | 33s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/57-60-962471.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/57-60-962471/video-c1b889455b4bdb3e.webm) | [57-60秒：中宗察覺兩人異樣，忍不住大笑出聲，畫面在溫馨笑聲中緩慢淡出。](./prompts/57-60-962471.md)<br>[@drjoetw](https://x.com/drjoetw/status/2085949088818962471) | 59s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538/video-dcdb3ffacda1270a.webm) | [A 15-seconds Time-Warp Disaster Created using Seedance 2.5.](./prompts/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538.md)<br>[@IsabellaHan_](https://x.com/IsabellaHan_/status/2086853253791195538) | 15s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-30-second-3d-animated-action-emotional-story-b-685821.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-30-second-3d-animated-action-emotional-story-b-685821/video-fafc0fb10175d81d.webm) | [A 30-second 3D animated action + emotional story built around](./prompts/a-30-second-3d-animated-action-emotional-story-b-685821.md)<br>[@ManuAGI01](https://x.com/ManuAGI01/status/2085932403596685821) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-cinematic-journey-through-time-created-with-seedance-2-5-308685.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-cinematic-journey-through-time-created-with-seedance-2-5-308685/video-328ef7c7380321e1.webm) | [A cinematic journey through time, created with Seedance 2.5.](./prompts/a-cinematic-journey-through-time-created-with-seedance-2-5-308685.md)<br>[@RuzainaMeer](https://x.com/RuzainaMeer/status/2096837494000308685) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127/video-c42964de7b1f0dbb.webm) | ["A Pixar style short. Dave checks the sky before leaving home, gets ambushed by](./prompts/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127.md)<br>[@ContentStudioio](https://x.com/ContentStudioio/status/2086845291282551127) | 20s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-structured-15-second-high-intensity-action-due-398669.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-structured-15-second-high-intensity-action-due-398669/video-0b307f3b0df4248b.webm) | [Action Film Study 398669](./prompts/a-structured-15-second-high-intensity-action-due-398669.md)<br>[@Langby2](https://x.com/Langby2/status/2086494563347398669) | 15s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/action-film-study-229811.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-229811/video-545df238c0cf3cc1.webm) | [Action Film Study 229811](./prompts/action-film-study-229811.md)<br>[@Strength04_X](https://x.com/Strength04_X/status/2084820946595229811) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/action-film-study-279563.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-279563/video-d074514740343214.webm) | [Action Film Study 279563](./prompts/action-film-study-279563.md)<br>[@doctorwasif](https://x.com/doctorwasif/status/2085224480155279563) | 15s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/action-film-study-720086.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-720086/video-fe0a610bd8c90ebf.webm) | [Action Film Study 720086](./prompts/action-film-study-720086.md)<br>[@Strength04_X](https://x.com/Strength04_X/status/2086040562583720086) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/ai-video-generation-just-got-terrifyingly-good-945734.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/ai-video-generation-just-got-terrifyingly-good-945734/video-b3beaebe93abff93.webm) | [Horror Film Study 945734](./prompts/ai-video-generation-just-got-terrifyingly-good-945734.md)<br>[@AIwithSarah_](https://x.com/AIwithSarah_/status/2086301678735945734) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/alpine-roller-coaster-ride.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/alpine-roller-coaster-ride/video-f3f0e16bdf419f53.webm) | [阿尔卑斯山过山车](./prompts/alpine-roller-coaster-ride.md)<br>[@PromptSin](https://x.com/PromptSin/status/2083274044603007392) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/an-everyday-drive-made-special-by-the-glow-of-th-007654.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/an-everyday-drive-made-special-by-the-glow-of-th-007654/video-263ec7fa8a57fde0.webm) | [Product Commercial Study 007654](./prompts/an-everyday-drive-made-special-by-the-glow-of-th-007654.md)<br>[@Just_sharon7](https://x.com/Just_sharon7/status/2085277106960007654) | 21s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/app-097861.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/app-097861/video-7aeb06b3bbeeeabe.webm) | [使用首帧+提示词制作的视频用来做互动性App挺不错的。](./prompts/app-097861.md)<br>[@liyue_ai](https://x.com/liyue_ai/status/2091497718351097861) | 8s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/aquatic-brand-concept-journey.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/aquatic-brand-concept-journey/video-2be6b0e0afb0a2e4.webm) | [水世界品牌概念之旅](./prompts/aquatic-brand-concept-journey.md)<br>[@johnAGI168](https://x.com/johnAGI168/status/2071429324394332446) | 29s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/bazaar-chase-cinematic.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/bazaar-chase-cinematic/video-4c4c03bfa22830cc.webm) | [巴扎追逐电影镜头](./prompts/bazaar-chase-cinematic.md)<br>[@ahmetmertugrul](https://x.com/ahmetmertugrul/status/2083262080627384716) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/blonde-warrior-battlefield.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/blonde-warrior-battlefield/video-abc578ca30be6efb.webm) | [金发女战士战场](./prompts/blonde-warrior-battlefield.md)<br>[@CharaspowerAI](https://x.com/CharaspowerAI/status/2083251609115468147) | 20s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/blue-disc-anime-hero-battle.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/blue-disc-anime-hero-battle/video-94caf33689333954.webm) | [蓝色圆盘动漫英雄大战](./prompts/blue-disc-anime-hero-battle.md)<br>[@voxelplot](https://x.com/voxelplot/status/2083207679204331800) | 24s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/bytedance-released-an-official-mpt-guide-and-mos-020061.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/bytedance-released-an-official-mpt-guide-and-mos-020061/video-8af66bbcadcaf927.webm) | [Cinematic Travel Study 020061](./prompts/bytedance-released-an-official-mpt-guide-and-mos-020061.md)<br>[@twoclipping](https://x.com/twoclipping/status/2085247950700020061) | 25s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168/video-a037aa546c356666.webm) | [CAMERA: Handheld DV 16mm daily vlog footage. The video MUST](./prompts/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168.md)<br>[@maxxmalist](https://x.com/maxxmalist/status/2085422370362110168) | 15s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710/video-534bb32fcbefccb8.webm) | [Product Commercial Study 178710](./prompts/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710.md)<br>[@maxxmalist](https://x.com/maxxmalist/status/2085729553461178710) | 16s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/camera-look-handheld-mini-dv-camcorder-footage-f-761919.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-look-handheld-mini-dv-camcorder-footage-f-761919/video-fdc553f782dd671c.webm) | [Product Commercial Study 761919](./prompts/camera-look-handheld-mini-dv-camcorder-footage-f-761919.md)<br>[@Strength04_X](https://x.com/Strength04_X/status/2084269139556761919) | 31s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/camera-look-handheld-mini-dv-camcorder-footage-f-981913.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-look-handheld-mini-dv-camcorder-footage-f-981913/video-acad16faf28aa298.webm) | [Product Commercial Study 981913](./prompts/camera-look-handheld-mini-dv-camcorder-footage-f-981913.md)<br>[@Strength04_X](https://x.com/Strength04_X/status/2083763307672981913) | 31s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/capoeira-vs-kung-fu-262757.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/capoeira-vs-kung-fu-262757/video-be57f0f9245f362d.webm) | [Capoeira vs. Kung Fu.](./prompts/capoeira-vs-kung-fu-262757.md)<br>[@pyona_ai](https://x.com/pyona_ai/status/2086824785628262757) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/cartoon-bulldog-versus-live-boxer-029228.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/cartoon-bulldog-versus-live-boxer-029228/video-ca3142256c322af3.webm) | [卡通斗牛犬大战真人拳手](./prompts/cartoon-bulldog-versus-live-boxer-029228.md)<br>[@BaBELL81](https://x.com/BaBELL81/status/2083562978730029228) | 24s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/catch-it-clean-it-grill-it-eat-it-all-100-657649.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/catch-it-clean-it-grill-it-eat-it-all-100-657649/video-d1a5faa43e375327.webm) | [catch it, clean it, grill it, eat it, all 100% AI with Seedance 2.5](./prompts/catch-it-clean-it-grill-it-eat-it-all-100-657649.md)<br>[@abxxai](https://x.com/abxxai/status/2087189194720657649) | 28s |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1970s-mediterranean-woman-documentary-685471/video-17bdf822c7c08f99.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/1970s-mediterranean-woman-documentary-685471.webp" alt="1970 年代地中海女性纪录片" width="100%" /></a><br>
+<a href="./prompts/1970s-mediterranean-woman-documentary-685471.md"><strong>1970 年代地中海女性纪录片</strong></a><br>
+<a href="https://x.com/hey_am_cherry/status/2083561941004685471">@hey_am_cherry</a> · <a href="./prompts/1970s-mediterranean-woman-documentary-685471.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1970s-mediterranean-woman-documentary-685471/video-17bdf822c7c08f99.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 15s · 9:16 · Documentary</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1977-boston-zombie-outbreak/video-f187c0447e900cb8.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/1977-boston-zombie-outbreak.webp" alt="1977 波士顿丧尸爆发" width="100%" /></a><br>
+<a href="./prompts/1977-boston-zombie-outbreak.md"><strong>1977 波士顿丧尸爆发</strong></a><br>
+<a href="https://x.com/Bou_bee/status/2083092357248106686">@Bou_bee</a> · <a href="./prompts/1977-boston-zombie-outbreak.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1977-boston-zombie-outbreak/video-f187c0447e900cb8.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Cinematic-Story</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-ultra-realistic-multi-shot-candid-obse-683460/video-2ae8bcddcd348cca.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/30-second-ultra-realistic-multi-shot-candid-obse-683460.webp" alt="女孩和猫的七个卧室镜头" width="100%" /></a><br>
+<a href="./prompts/30-second-ultra-realistic-multi-shot-candid-obse-683460.md"><strong>女孩和猫的七个卧室镜头</strong></a><br>
+<a href="https://x.com/Naiknelofar788/status/2086463744314683460">@Naiknelofar788</a> · <a href="./prompts/30-second-ultra-realistic-multi-shot-candid-obse-683460.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-ultra-realistic-multi-shot-candid-obse-683460/video-2ae8bcddcd348cca.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Brand-Film</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284/video-34650623c3e9dcc3.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284.webp" alt="山寺武僧迎战四只石甲怪兽" width="100%" /></a><br>
+<a href="./prompts/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284.md"><strong>山寺武僧迎战四只石甲怪兽</strong></a><br>
+<a href="https://x.com/CharaspowerAI/status/2086830115527250284">@CharaspowerAI</a> · <a href="./prompts/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284/video-34650623c3e9dcc3.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Music-Video</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/35-kling-974383/video-9cebefd0823c4131.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/35-kling-974383.webp" alt="长安女侠飞檐走壁" width="100%" /></a><br>
+<a href="./prompts/35-kling-974383.md"><strong>长安女侠飞檐走壁</strong></a><br>
+<a href="https://x.com/Langby2/status/2086385886451974383">@Langby2</a> · <a href="./prompts/35-kling-974383.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/35-kling-974383/video-9cebefd0823c4131.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 15s · 16:9 · Cinematic-Action</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/4-character-refs-short-435656/video-fc04b50d41bb22cd.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/4-character-refs-short-435656.webp" alt="二十个镜头拍一家人种花" width="100%" /></a><br>
+<a href="./prompts/4-character-refs-short-435656.md"><strong>二十个镜头拍一家人种花</strong></a><br>
+<a href="https://x.com/Dee_Ann_Rose/status/2085927721335435656">@Dee_Ann_Rose</a> · <a href="./prompts/4-character-refs-short-435656.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/4-character-refs-short-435656/video-fc04b50d41bb22cd.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Cinematic-Story</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/5-minutes-a-day-just-for-you-019376/video-684e2b5cdbc40431.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/5-minutes-a-day-just-for-you-019376.webp" alt="忙碌妈妈的五分钟护肤时间" width="100%" /></a><br>
+<a href="./prompts/5-minutes-a-day-just-for-you-019376.md"><strong>忙碌妈妈的五分钟护肤时间</strong></a><br>
+<a href="https://x.com/HeyZoyaKhan/status/2086797158125019376">@HeyZoyaKhan</a> · <a href="./prompts/5-minutes-a-day-just-for-you-019376.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/5-minutes-a-day-just-for-you-019376/video-684e2b5cdbc40431.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 33s · 16:9 · Brand-Film</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/57-60-962471/video-c1b889455b4bdb3e.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/57-60-962471.webp" alt="大长今逗笑中宗" width="100%" /></a><br>
+<a href="./prompts/57-60-962471.md"><strong>大长今逗笑中宗</strong></a><br>
+<a href="https://x.com/drjoetw/status/2085949088818962471">@drjoetw</a> · <a href="./prompts/57-60-962471.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/57-60-962471/video-c1b889455b4bdb3e.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 59s · 16:9 · Cinematic-Story</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538/video-dcdb3ffacda1270a.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538.webp" alt="亚历克斯与失控的时空门" width="100%" /></a><br>
+<a href="./prompts/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538.md"><strong>亚历克斯与失控的时空门</strong></a><br>
+<a href="https://x.com/IsabellaHan_/status/2086853253791195538">@IsabellaHan_</a> · <a href="./prompts/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538/video-dcdb3ffacda1270a.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 15s · 16:9 · Music-Video</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-30-second-3d-animated-action-emotional-story-b-685821/video-fafc0fb10175d81d.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-30-second-3d-animated-action-emotional-story-b-685821.webp" alt="用一张角色图拍动画剑斗" width="100%" /></a><br>
+<a href="./prompts/a-30-second-3d-animated-action-emotional-story-b-685821.md"><strong>用一张角色图拍动画剑斗</strong></a><br>
+<a href="https://x.com/ManuAGI01/status/2085932403596685821">@ManuAGI01</a> · <a href="./prompts/a-30-second-3d-animated-action-emotional-story-b-685821.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-30-second-3d-animated-action-emotional-story-b-685821/video-fafc0fb10175d81d.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Cinematic-Action</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-cinematic-journey-through-time-created-with-seedance-2-5-308685/video-328ef7c7380321e1.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-cinematic-journey-through-time-created-with-seedance-2-5-308685.webp" alt="从宇宙大爆炸到人类出现" width="100%" /></a><br>
+<a href="./prompts/a-cinematic-journey-through-time-created-with-seedance-2-5-308685.md"><strong>从宇宙大爆炸到人类出现</strong></a><br>
+<a href="https://x.com/RuzainaMeer/status/2096837494000308685">@RuzainaMeer</a> · <a href="./prompts/a-cinematic-journey-through-time-created-with-seedance-2-5-308685.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-cinematic-journey-through-time-created-with-seedance-2-5-308685/video-328ef7c7380321e1.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Music-Video</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127/video-c42964de7b1f0dbb.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127.webp" alt="戴夫被一只愤怒的鸽子追赶" width="100%" /></a><br>
+<a href="./prompts/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127.md"><strong>戴夫被一只愤怒的鸽子追赶</strong></a><br>
+<a href="https://x.com/ContentStudioio/status/2086845291282551127">@ContentStudioio</a> · <a href="./prompts/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127/video-c42964de7b1f0dbb.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 20s · 16:9 · Cinematic-Action</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-structured-15-second-high-intensity-action-due-398669/video-0b307f3b0df4248b.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-structured-15-second-high-intensity-action-due-398669.webp" alt="灯下长街的剑杖对决" width="100%" /></a><br>
+<a href="./prompts/a-structured-15-second-high-intensity-action-due-398669.md"><strong>灯下长街的剑杖对决</strong></a><br>
+<a href="https://x.com/Langby2/status/2086494563347398669">@Langby2</a> · <a href="./prompts/a-structured-15-second-high-intensity-action-due-398669.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-structured-15-second-high-intensity-action-due-398669/video-0b307f3b0df4248b.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 15s · 16:9 · Cinematic-Action</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-229811/video-545df238c0cf3cc1.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/action-film-study-229811.webp" alt="执法记录仪里的路边草火" width="100%" /></a><br>
+<a href="./prompts/action-film-study-229811.md"><strong>执法记录仪里的路边草火</strong></a><br>
+<a href="https://x.com/Strength04_X/status/2084820946595229811">@Strength04_X</a> · <a href="./prompts/action-film-study-229811.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-229811/video-545df238c0cf3cc1.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Cinematic-Action</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-279563/video-d074514740343214.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/action-film-study-279563.webp" alt="练习生的手持录像日记" width="100%" /></a><br>
+<a href="./prompts/action-film-study-279563.md"><strong>练习生的手持录像日记</strong></a><br>
+<a href="https://x.com/doctorwasif/status/2085224480155279563">@doctorwasif</a> · <a href="./prompts/action-film-study-279563.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-279563/video-d074514740343214.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 15s · 16:9 · Cinematic-Action</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-720086/video-fe0a610bd8c90ebf.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/action-film-study-720086.webp" alt="追车结束时的街头新闻直播" width="100%" /></a><br>
+<a href="./prompts/action-film-study-720086.md"><strong>追车结束时的街头新闻直播</strong></a><br>
+<a href="https://x.com/Strength04_X/status/2086040562583720086">@Strength04_X</a> · <a href="./prompts/action-film-study-720086.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-720086/video-fe0a610bd8c90ebf.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Cinematic-Action</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ai-video-generation-just-got-terrifyingly-good-945734/video-b3beaebe93abff93.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/ai-video-generation-just-got-terrifyingly-good-945734.webp" alt="湿漉路面上的诡异倒影" width="100%" /></a><br>
+<a href="./prompts/ai-video-generation-just-got-terrifyingly-good-945734.md"><strong>湿漉路面上的诡异倒影</strong></a><br>
+<a href="https://x.com/AIwithSarah_/status/2086301678735945734">@AIwithSarah_</a> · <a href="./prompts/ai-video-generation-just-got-terrifyingly-good-945734.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ai-video-generation-just-got-terrifyingly-good-945734/video-b3beaebe93abff93.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Horror</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/alpine-roller-coaster-ride/video-f3f0e16bdf419f53.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/alpine-roller-coaster-ride.webp" alt="阿尔卑斯山过山车" width="100%" /></a><br>
+<a href="./prompts/alpine-roller-coaster-ride.md"><strong>阿尔卑斯山过山车</strong></a><br>
+<a href="https://x.com/PromptSin/status/2083274044603007392">@PromptSin</a> · <a href="./prompts/alpine-roller-coaster-ride.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/alpine-roller-coaster-ride/video-f3f0e16bdf419f53.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 427:240 · Cinematic-Action</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/an-everyday-drive-made-special-by-the-glow-of-th-007654/video-263ec7fa8a57fde0.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/an-everyday-drive-made-special-by-the-glow-of-th-007654.webp" alt="夕阳下的经典野马跑车" width="100%" /></a><br>
+<a href="./prompts/an-everyday-drive-made-special-by-the-glow-of-th-007654.md"><strong>夕阳下的经典野马跑车</strong></a><br>
+<a href="https://x.com/Just_sharon7/status/2085277106960007654">@Just_sharon7</a> · <a href="./prompts/an-everyday-drive-made-special-by-the-glow-of-th-007654.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/an-everyday-drive-made-special-by-the-glow-of-th-007654/video-263ec7fa8a57fde0.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 21s · 16:9 · Brand-Film</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/app-097861/video-7aeb06b3bbeeeabe.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/app-097861.webp" alt="一个近景拍完捏脸反应" width="100%" /></a><br>
+<a href="./prompts/app-097861.md"><strong>一个近景拍完捏脸反应</strong></a><br>
+<a href="https://x.com/liyue_ai/status/2091497718351097861">@liyue_ai</a> · <a href="./prompts/app-097861.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/app-097861/video-7aeb06b3bbeeeabe.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 8s · 9:16 · Cinematic-Story</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/aquatic-brand-concept-journey/video-2be6b0e0afb0a2e4.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/aquatic-brand-concept-journey.webp" alt="水世界品牌概念之旅" width="100%" /></a><br>
+<a href="./prompts/aquatic-brand-concept-journey.md"><strong>水世界品牌概念之旅</strong></a><br>
+<a href="https://x.com/johnAGI168/status/2071429324394332446">@johnAGI168</a> · <a href="./prompts/aquatic-brand-concept-journey.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/aquatic-brand-concept-journey/video-2be6b0e0afb0a2e4.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 29s · 16:9 · Brand-Film</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/bazaar-chase-cinematic/video-4c4c03bfa22830cc.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/bazaar-chase-cinematic.webp" alt="巴扎追逐电影镜头" width="100%" /></a><br>
+<a href="./prompts/bazaar-chase-cinematic.md"><strong>巴扎追逐电影镜头</strong></a><br>
+<a href="https://x.com/ahmetmertugrul/status/2083262080627384716">@ahmetmertugrul</a> · <a href="./prompts/bazaar-chase-cinematic.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/bazaar-chase-cinematic/video-4c4c03bfa22830cc.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Cinematic-Action</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/blonde-warrior-battlefield/video-abc578ca30be6efb.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/blonde-warrior-battlefield.webp" alt="金发女战士战场" width="100%" /></a><br>
+<a href="./prompts/blonde-warrior-battlefield.md"><strong>金发女战士战场</strong></a><br>
+<a href="https://x.com/CharaspowerAI/status/2083251609115468147">@CharaspowerAI</a> · <a href="./prompts/blonde-warrior-battlefield.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/blonde-warrior-battlefield/video-abc578ca30be6efb.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 20s · 8:9 · Cinematic-Action</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/blue-disc-anime-hero-battle/video-94caf33689333954.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/blue-disc-anime-hero-battle.webp" alt="蓝色圆盘动漫英雄大战" width="100%" /></a><br>
+<a href="./prompts/blue-disc-anime-hero-battle.md"><strong>蓝色圆盘动漫英雄大战</strong></a><br>
+<a href="https://x.com/voxelplot/status/2083207679204331800">@voxelplot</a> · <a href="./prompts/blue-disc-anime-hero-battle.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/blue-disc-anime-hero-battle/video-94caf33689333954.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 24s · 1:1 · Cinematic-Action</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/bytedance-released-an-official-mpt-guide-and-mos-020061/video-8af66bbcadcaf927.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/bytedance-released-an-official-mpt-guide-and-mos-020061.webp" alt="把视频提示词指南做成 Claude 技能" width="100%" /></a><br>
+<a href="./prompts/bytedance-released-an-official-mpt-guide-and-mos-020061.md"><strong>把视频提示词指南做成 Claude 技能</strong></a><br>
+<a href="https://x.com/twoclipping/status/2085247950700020061">@twoclipping</a> · <a href="./prompts/bytedance-released-an-official-mpt-guide-and-mos-020061.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/bytedance-released-an-official-mpt-guide-and-mos-020061/video-8af66bbcadcaf927.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 25s · 43:30 · Cinematic-Story</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168/video-a037aa546c356666.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168.webp" alt="手持摄像机里的遛狗日常" width="100%" /></a><br>
+<a href="./prompts/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168.md"><strong>手持摄像机里的遛狗日常</strong></a><br>
+<a href="https://x.com/maxxmalist/status/2085422370362110168">@maxxmalist</a> · <a href="./prompts/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168/video-a037aa546c356666.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 15s · 16:9 · Music-Video</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710/video-534bb32fcbefccb8.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710.webp" alt="竖屏自拍健身房日记" width="100%" /></a><br>
+<a href="./prompts/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710.md"><strong>竖屏自拍健身房日记</strong></a><br>
+<a href="https://x.com/maxxmalist/status/2085729553461178710">@maxxmalist</a> · <a href="./prompts/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710/video-534bb32fcbefccb8.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 16s · 9:16 · Brand-Film</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-look-handheld-mini-dv-camcorder-footage-f-761919/video-fdc553f782dd671c.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/camera-look-handheld-mini-dv-camcorder-footage-f-761919.webp" alt="用迷你摄像机记录压花" width="100%" /></a><br>
+<a href="./prompts/camera-look-handheld-mini-dv-camcorder-footage-f-761919.md"><strong>用迷你摄像机记录压花</strong></a><br>
+<a href="https://x.com/Strength04_X/status/2084269139556761919">@Strength04_X</a> · <a href="./prompts/camera-look-handheld-mini-dv-camcorder-footage-f-761919.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-look-handheld-mini-dv-camcorder-footage-f-761919/video-fdc553f782dd671c.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 31s · 16:9 · Brand-Film</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-look-handheld-mini-dv-camcorder-footage-f-981913/video-acad16faf28aa298.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/camera-look-handheld-mini-dv-camcorder-footage-f-981913.webp" alt="用迷你摄像机记录放风筝" width="100%" /></a><br>
+<a href="./prompts/camera-look-handheld-mini-dv-camcorder-footage-f-981913.md"><strong>用迷你摄像机记录放风筝</strong></a><br>
+<a href="https://x.com/Strength04_X/status/2083763307672981913">@Strength04_X</a> · <a href="./prompts/camera-look-handheld-mini-dv-camcorder-footage-f-981913.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-look-handheld-mini-dv-camcorder-footage-f-981913/video-acad16faf28aa298.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 31s · 16:9 · Brand-Film</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/capoeira-vs-kung-fu-262757/video-be57f0f9245f362d.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/capoeira-vs-kung-fu-262757.webp" alt="露天擂台上的卡波耶拉与功夫" width="100%" /></a><br>
+<a href="./prompts/capoeira-vs-kung-fu-262757.md"><strong>露天擂台上的卡波耶拉与功夫</strong></a><br>
+<a href="https://x.com/pyona_ai/status/2086824785628262757">@pyona_ai</a> · <a href="./prompts/capoeira-vs-kung-fu-262757.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/capoeira-vs-kung-fu-262757/video-be57f0f9245f362d.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Cinematic-Story</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/cartoon-bulldog-versus-live-boxer-029228/video-ca3142256c322af3.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/cartoon-bulldog-versus-live-boxer-029228.webp" alt="卡通斗牛犬大战真人拳手" width="100%" /></a><br>
+<a href="./prompts/cartoon-bulldog-versus-live-boxer-029228.md"><strong>卡通斗牛犬大战真人拳手</strong></a><br>
+<a href="https://x.com/BaBELL81/status/2083562978730029228">@BaBELL81</a> · <a href="./prompts/cartoon-bulldog-versus-live-boxer-029228.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/cartoon-bulldog-versus-live-boxer-029228/video-ca3142256c322af3.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 24s · 16:9 · Brand-Film</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/catch-it-clean-it-grill-it-eat-it-all-100-657649/video-d1a5faa43e375327.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/catch-it-clean-it-grill-it-eat-it-all-100-657649.webp" alt="从高山溪流钓鳟鱼到篝火晚餐" width="100%" /></a><br>
+<a href="./prompts/catch-it-clean-it-grill-it-eat-it-all-100-657649.md"><strong>从高山溪流钓鳟鱼到篝火晚餐</strong></a><br>
+<a href="https://x.com/abxxai/status/2087189194720657649">@abxxai</a> · <a href="./prompts/catch-it-clean-it-grill-it-eat-it-all-100-657649.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/catch-it-clean-it-grill-it-eat-it-all-100-657649/video-d1a5faa43e375327.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 28s · 16:9 · Music-Video</sub>
+</td>
+<td></td>
+</tr>
+</table>
+
+<a name="gallery-action-fantasy"></a>
 
 ### 动作与幻想
 
-| 样片 | 提示词与出处 | 成片时长 |
-| --- | --- | --- |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/19-0-20-6-crash-zoom-into-her-eyes-one-305933.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/19-0-20-6-crash-zoom-into-her-eyes-one-305933/video-d192ecd33f0bf72f.webm) | [19.0-20.6 Crash zoom into her eyes; one brow lifts a millimetre.](./prompts/19-0-20-6-crash-zoom-into-her-eyes-one-305933.md)<br>[@Dheepanratnam](https://x.com/Dheepanratnam/status/2087052653549305933) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/30-second-photorealistic-live-action-comedy-16-9-040994.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-photorealistic-live-action-comedy-16-9-040994/video-447d537c3de4cdd2.webm) | [Anime Film Study 040994](./prompts/30-second-photorealistic-live-action-comedy-16-9-040994.md)<br>[@Naiknelofar788](https://x.com/Naiknelofar788/status/2086137358358040994) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/amazonian-warrior-animal-transformation.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/amazonian-warrior-animal-transformation/video-457affc3886e4839.webm) | [亚马逊战士动物变形](./prompts/amazonian-warrior-animal-transformation.md)<br>[@raza8542121](https://x.com/raza8542121/status/2083129360672776304) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/another-experiment-with-a-30-second-cinematic-in-256736.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/another-experiment-with-a-30-second-cinematic-in-256736/video-7a23a7826e25c5be.webm) | [Animation Study 256736](./prompts/another-experiment-with-a-30-second-cinematic-in-256736.md)<br>[@Prompting_Pixel](https://x.com/Prompting_Pixel/status/2085755137126256736) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/celestia-floating-magic-city.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/celestia-floating-magic-city/video-3d478d420944a020.webm) | [塞莱斯蒂亚浮空魔法城](./prompts/celestia-floating-magic-city.md)<br>[@kantakanta1233](https://x.com/kantakanta1233/status/2083291892163506584) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/children-and-dragons-picnic-chaos-175096.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/children-and-dragons-picnic-chaos-175096/video-9ba2f4f7b5730c0b.webm) | [孩子与巨龙的野餐混战](./prompts/children-and-dragons-picnic-chaos-175096.md)<br>[@AiMeowing](https://x.com/AiMeowing/status/2083516822054175096) | 15s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/cleopatra-by-540828.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/cleopatra-by-540828/video-148a664d1d6d89d8.webm) | [Cleopatra by .🪎](./prompts/cleopatra-by-540828.md)<br>[@VeraVCreates](https://x.com/VeraVCreates/status/2083758894770540828) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-with-seedance-2-5-141060.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-141060/video-b7fdf0a40fd8d0a4.webm) | [Created with Seedance 2.5](./prompts/created-with-seedance-2-5-141060.md)<br>[@Dheepanratnam](https://x.com/Dheepanratnam/status/2087207404463141060) | 31s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-with-seedance-2-5-on-822971.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-822971/video-9bc5f48c72d506ac.webm) | [Created with Seedance 2.5 on](./prompts/created-with-seedance-2-5-on-822971.md)<br>[@MrDasOnX](https://x.com/MrDasOnX/status/2087099309057822971) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/dark-fantasy-anime-flythrough-opening-591666.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/dark-fantasy-anime-flythrough-opening-591666/video-5bb0becf20c97614.webm) | [暗黑奇幻动画穿越片头](./prompts/dark-fantasy-anime-flythrough-opening-591666.md)<br>[@yachimat_manga](https://x.com/yachimat_manga/status/2083477858337591666) | 24s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/eryan-griffin-canyon-flight.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/eryan-griffin-canyon-flight/video-8e8a324f2fd2f6c4.webm) | [Eryan 与狮鹫峡谷飞行](./prompts/eryan-griffin-canyon-flight.md)<br>[@markusmak12](https://x.com/markusmak12/status/2083094461811487182) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/every-fingerprint-every-frame-stutter-227781.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/every-fingerprint-every-frame-stutter-227781/video-069063c71273733d.webm) | [Every fingerprint, every frame stutter](./prompts/every-fingerprint-every-frame-stutter-227781.md)<br>[@magnific](https://x.com/magnific/status/2086771389479227781) | 19s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/fantasy-film-study-565204.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-film-study-565204/video-999f8eace5c51712.webm) | [Fantasy Film Study 565204](./prompts/fantasy-film-study-565204.md)<br>[@Dheepanratnam](https://x.com/Dheepanratnam/status/2085701526920565204) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/fantasy-palace-romance-drama.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-palace-romance-drama/video-b088c21af7168025.webm) | [奇幻宫殿爱情剧](./prompts/fantasy-palace-romance-drama.md)<br>[@Just_sharon7](https://x.com/Just_sharon7/status/2083122179693232612) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/giant-and-dragon-lake-battle.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/giant-and-dragon-lake-battle/video-b1a38b4d11848024.webm) | [巨人与巨龙湖畔大战](./prompts/giant-and-dragon-lake-battle.md)<br>[@hedo_ist](https://x.com/hedo_ist/status/2083219828471382503) | 40s |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/19-0-20-6-crash-zoom-into-her-eyes-one-305933/video-d192ecd33f0bf72f.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/19-0-20-6-crash-zoom-into-her-eyes-one-305933.webp" alt="季风雨夜里忙碌的茶摊" width="100%" /></a><br>
+<a href="./prompts/19-0-20-6-crash-zoom-into-her-eyes-one-305933.md"><strong>季风雨夜里忙碌的茶摊</strong></a><br>
+<a href="https://x.com/Dheepanratnam/status/2087052653549305933">@Dheepanratnam</a> · <a href="./prompts/19-0-20-6-crash-zoom-into-her-eyes-one-305933.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/19-0-20-6-crash-zoom-into-her-eyes-one-305933/video-d192ecd33f0bf72f.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Animation</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-photorealistic-live-action-comedy-16-9-040994/video-447d537c3de4cdd2.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/30-second-photorealistic-live-action-comedy-16-9-040994.webp" alt="一本书和一个健身球引发的走廊闹剧" width="100%" /></a><br>
+<a href="./prompts/30-second-photorealistic-live-action-comedy-16-9-040994.md"><strong>一本书和一个健身球引发的走廊闹剧</strong></a><br>
+<a href="https://x.com/Naiknelofar788/status/2086137358358040994">@Naiknelofar788</a> · <a href="./prompts/30-second-photorealistic-live-action-comedy-16-9-040994.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-photorealistic-live-action-comedy-16-9-040994/video-447d537c3de4cdd2.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Animation</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/amazonian-warrior-animal-transformation/video-457affc3886e4839.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/amazonian-warrior-animal-transformation.webp" alt="亚马逊战士动物变形" width="100%" /></a><br>
+<a href="./prompts/amazonian-warrior-animal-transformation.md"><strong>亚马逊战士动物变形</strong></a><br>
+<a href="https://x.com/raza8542121/status/2083129360672776304">@raza8542121</a> · <a href="./prompts/amazonian-warrior-animal-transformation.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/amazonian-warrior-animal-transformation/video-457affc3886e4839.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Fantasy</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/another-experiment-with-a-30-second-cinematic-in-256736/video-7a23a7826e25c5be.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/another-experiment-with-a-30-second-cinematic-in-256736.webp" alt="一条提示词拍《摩诃婆罗多》" width="100%" /></a><br>
+<a href="./prompts/another-experiment-with-a-30-second-cinematic-in-256736.md"><strong>一条提示词拍《摩诃婆罗多》</strong></a><br>
+<a href="https://x.com/Prompting_Pixel/status/2085755137126256736">@Prompting_Pixel</a> · <a href="./prompts/another-experiment-with-a-30-second-cinematic-in-256736.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/another-experiment-with-a-30-second-cinematic-in-256736/video-7a23a7826e25c5be.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Animation</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/celestia-floating-magic-city/video-3d478d420944a020.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/celestia-floating-magic-city.webp" alt="塞莱斯蒂亚浮空魔法城" width="100%" /></a><br>
+<a href="./prompts/celestia-floating-magic-city.md"><strong>塞莱斯蒂亚浮空魔法城</strong></a><br>
+<a href="https://x.com/kantakanta1233/status/2083291892163506584">@kantakanta1233</a> · <a href="./prompts/celestia-floating-magic-city.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/celestia-floating-magic-city/video-3d478d420944a020.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 4:3 · Fantasy</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/children-and-dragons-picnic-chaos-175096/video-9ba2f4f7b5730c0b.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/children-and-dragons-picnic-chaos-175096.webp" alt="孩子与巨龙的野餐混战" width="100%" /></a><br>
+<a href="./prompts/children-and-dragons-picnic-chaos-175096.md"><strong>孩子与巨龙的野餐混战</strong></a><br>
+<a href="https://x.com/AiMeowing/status/2083516822054175096">@AiMeowing</a> · <a href="./prompts/children-and-dragons-picnic-chaos-175096.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/children-and-dragons-picnic-chaos-175096/video-9ba2f4f7b5730c0b.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 15s · 16:9 · Animation</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/cleopatra-by-540828/video-148a664d1d6d89d8.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/cleopatra-by-540828.webp" alt="克娄巴特拉接见罗马使节" width="100%" /></a><br>
+<a href="./prompts/cleopatra-by-540828.md"><strong>克娄巴特拉接见罗马使节</strong></a><br>
+<a href="https://x.com/VeraVCreates/status/2083758894770540828">@VeraVCreates</a> · <a href="./prompts/cleopatra-by-540828.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/cleopatra-by-540828/video-148a664d1d6d89d8.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Fantasy</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-141060/video-b7fdf0a40fd8d0a4.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-with-seedance-2-5-141060.webp" alt="孟买送餐员的四视图设定" width="100%" /></a><br>
+<a href="./prompts/created-with-seedance-2-5-141060.md"><strong>孟买送餐员的四视图设定</strong></a><br>
+<a href="https://x.com/Dheepanratnam/status/2087207404463141060">@Dheepanratnam</a> · <a href="./prompts/created-with-seedance-2-5-141060.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-141060/video-b7fdf0a40fd8d0a4.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 31s · 16:9 · Animation</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-822971/video-9bc5f48c72d506ac.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-with-seedance-2-5-on-822971.webp" alt="小狗给小猫送花" width="100%" /></a><br>
+<a href="./prompts/created-with-seedance-2-5-on-822971.md"><strong>小狗给小猫送花</strong></a><br>
+<a href="https://x.com/MrDasOnX/status/2087099309057822971">@MrDasOnX</a> · <a href="./prompts/created-with-seedance-2-5-on-822971.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-822971/video-9bc5f48c72d506ac.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Animation</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/dark-fantasy-anime-flythrough-opening-591666/video-5bb0becf20c97614.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/dark-fantasy-anime-flythrough-opening-591666.webp" alt="暗黑奇幻动画穿越片头" width="100%" /></a><br>
+<a href="./prompts/dark-fantasy-anime-flythrough-opening-591666.md"><strong>暗黑奇幻动画穿越片头</strong></a><br>
+<a href="https://x.com/yachimat_manga/status/2083477858337591666">@yachimat_manga</a> · <a href="./prompts/dark-fantasy-anime-flythrough-opening-591666.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/dark-fantasy-anime-flythrough-opening-591666/video-5bb0becf20c97614.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 24s · 16:9 · Animation</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/eryan-griffin-canyon-flight/video-8e8a324f2fd2f6c4.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/eryan-griffin-canyon-flight.webp" alt="Eryan 与狮鹫峡谷飞行" width="100%" /></a><br>
+<a href="./prompts/eryan-griffin-canyon-flight.md"><strong>Eryan 与狮鹫峡谷飞行</strong></a><br>
+<a href="https://x.com/markusmak12/status/2083094461811487182">@markusmak12</a> · <a href="./prompts/eryan-griffin-canyon-flight.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/eryan-griffin-canyon-flight/video-8e8a324f2fd2f6c4.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 9:16 · Fantasy</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/every-fingerprint-every-frame-stutter-227781/video-069063c71273733d.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/every-fingerprint-every-frame-stutter-227781.webp" alt="黏土龙烤火的定格短片" width="100%" /></a><br>
+<a href="./prompts/every-fingerprint-every-frame-stutter-227781.md"><strong>黏土龙烤火的定格短片</strong></a><br>
+<a href="https://x.com/magnific/status/2086771389479227781">@magnific</a> · <a href="./prompts/every-fingerprint-every-frame-stutter-227781.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/every-fingerprint-every-frame-stutter-227781/video-069063c71273733d.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 19s · 4:5 · Animation</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-film-study-565204/video-999f8eace5c51712.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/fantasy-film-study-565204.webp" alt="水晶崖上的索拉拉与烈日之剑" width="100%" /></a><br>
+<a href="./prompts/fantasy-film-study-565204.md"><strong>水晶崖上的索拉拉与烈日之剑</strong></a><br>
+<a href="https://x.com/Dheepanratnam/status/2085701526920565204">@Dheepanratnam</a> · <a href="./prompts/fantasy-film-study-565204.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-film-study-565204/video-999f8eace5c51712.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Fantasy</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-palace-romance-drama/video-b088c21af7168025.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/fantasy-palace-romance-drama.webp" alt="奇幻宫殿爱情剧" width="100%" /></a><br>
+<a href="./prompts/fantasy-palace-romance-drama.md"><strong>奇幻宫殿爱情剧</strong></a><br>
+<a href="https://x.com/Just_sharon7/status/2083122179693232612">@Just_sharon7</a> · <a href="./prompts/fantasy-palace-romance-drama.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-palace-romance-drama/video-b088c21af7168025.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 9:16 · Fantasy</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/giant-and-dragon-lake-battle/video-b1a38b4d11848024.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/giant-and-dragon-lake-battle.webp" alt="巨人与巨龙湖畔大战" width="100%" /></a><br>
+<a href="./prompts/giant-and-dragon-lake-battle.md"><strong>巨人与巨龙湖畔大战</strong></a><br>
+<a href="https://x.com/hedo_ist/status/2083219828471382503">@hedo_ist</a> · <a href="./prompts/giant-and-dragon-lake-battle.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/giant-and-dragon-lake-battle/video-b1a38b4d11848024.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 40s · 7:6 · Fantasy</sub>
+</td>
+</tr>
+</table>
 
-### 产品与时尚
-
-| 样片 | 提示词与出处 | 成片时长 |
-| --- | --- | --- |
+<a name="gallery-music-performance"></a>
 
 ### 音乐与表演
 
-| 样片 | 提示词与出处 | 成片时长 |
-| --- | --- | --- |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/ancient-dance-character-biography-209987.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/ancient-dance-character-biography-209987/video-d5324de181277991.webm) | [古风舞者人物传记](./prompts/ancient-dance-character-biography-209987.md)<br>[@MrLarus](https://x.com/MrLarus/status/2083558691895209987) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/continuous-body-control-dance-test-900903.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/continuous-body-control-dance-test-900903/video-ce32b9dcf44a7daf.webm) | [连续身体控制舞蹈测试](./prompts/continuous-body-control-dance-test-900903.md)<br>[@noman23761](https://x.com/noman23761/status/2083478189028900903) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/live-action-duo-dance-practice.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/live-action-duo-dance-practice/video-49b7c335d264fce9.webm) | [真人双人高速舞蹈练习](./prompts/live-action-duo-dance-practice.md)<br>[@sailorv321](https://x.com/sailorv321/status/2083090842814996920) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/tractor-dance-motion-transfer.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/tractor-dance-motion-transfer/video-33b0883872d2d85d.webm) | [拖拉机舞动作迁移](./prompts/tractor-dance-motion-transfer.md)<br>[@TanLuAI](https://x.com/TanLuAI/status/2083109850985468125) | 15s |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ancient-dance-character-biography-209987/video-d5324de181277991.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/ancient-dance-character-biography-209987.webp" alt="古风舞者人物传记" width="100%" /></a><br>
+<a href="./prompts/ancient-dance-character-biography-209987.md"><strong>古风舞者人物传记</strong></a><br>
+<a href="https://x.com/MrLarus/status/2083558691895209987">@MrLarus</a> · <a href="./prompts/ancient-dance-character-biography-209987.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ancient-dance-character-biography-209987/video-d5324de181277991.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 9:16 · Performance</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continuous-body-control-dance-test-900903/video-ce32b9dcf44a7daf.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/continuous-body-control-dance-test-900903.webp" alt="连续身体控制舞蹈测试" width="100%" /></a><br>
+<a href="./prompts/continuous-body-control-dance-test-900903.md"><strong>连续身体控制舞蹈测试</strong></a><br>
+<a href="https://x.com/noman23761/status/2083478189028900903">@noman23761</a> · <a href="./prompts/continuous-body-control-dance-test-900903.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continuous-body-control-dance-test-900903/video-ce32b9dcf44a7daf.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 9:16 · Dance</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/live-action-duo-dance-practice/video-49b7c335d264fce9.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/live-action-duo-dance-practice.webp" alt="真人双人高速舞蹈练习" width="100%" /></a><br>
+<a href="./prompts/live-action-duo-dance-practice.md"><strong>真人双人高速舞蹈练习</strong></a><br>
+<a href="https://x.com/sailorv321/status/2083090842814996920">@sailorv321</a> · <a href="./prompts/live-action-duo-dance-practice.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/live-action-duo-dance-practice/video-49b7c335d264fce9.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 9:16 · Dance</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/tractor-dance-motion-transfer/video-33b0883872d2d85d.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/tractor-dance-motion-transfer.webp" alt="拖拉机舞动作迁移" width="100%" /></a><br>
+<a href="./prompts/tractor-dance-motion-transfer.md"><strong>拖拉机舞动作迁移</strong></a><br>
+<a href="https://x.com/TanLuAI/status/2083109850985468125">@TanLuAI</a> · <a href="./prompts/tractor-dance-motion-transfer.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/tractor-dance-motion-transfer/video-33b0883872d2d85d.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 15s · 4:3 · Dance</sub>
+</td>
+<td></td>
+<td></td>
+</tr>
+</table>
+
+<a name="gallery-vlog-social"></a>
 
 ### 日常与生活
 
-| 样片 | 提示词与出处 | 成片时长 |
-| --- | --- | --- |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574/video-82b4a8485bb8e24c.webm) | [A morning walk. Woman, golden retriever, quiet suburban park. Nothing happens](./prompts/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574.md)<br>[@NexlowX](https://x.com/NexlowX/status/2086925555933540574) | 15s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/casual-apartment-tour.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/casual-apartment-tour/video-ffc6a2c4af0c11ee.webm) | [休闲公寓参观](./prompts/casual-apartment-tour.md)<br>[@jaynwabueze](https://x.com/jaynwabueze/status/2083215236157358255) | 29s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741/video-1575efe766a87a46.webm) | [Continue jogging → dumbbells → core → stretching → water → mirror smile.](./prompts/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.md)<br>[@ElsaSofia__AI](https://x.com/ElsaSofia__AI/status/2092207601991999741) | 45s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/create-a-30-second-ultra-realistic-documentary-home-video-of-620321.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/create-a-30-second-ultra-realistic-documentary-home-video-of-620321/video-b51bdf9fed1d559e.webm) | [Create a 30-second ultra-realistic documentary/home-video of the SAME young](./prompts/create-a-30-second-ultra-realistic-documentary-home-video-of-620321.md)<br>[@john_my07](https://x.com/john_my07/status/2087119362486620321) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-on-seedance-2-5-543579.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-on-seedance-2-5-543579/video-b547c933a60bc9de.webm) | [Created on seedance 2.5](./prompts/created-on-seedance-2-5-543579.md)<br>[@nawalsehar](https://x.com/nawalsehar/status/2096832969453543579) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-this-video-using-gpt-image-2-seedance-2-5-410098.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-this-video-using-gpt-image-2-seedance-2-5-410098/video-d30323390a17079d.webm) | [CREATED THIS VIDEO USING GPT IMAGE 2 + SEEDANCE 2.5](./prompts/created-this-video-using-gpt-image-2-seedance-2-5-410098.md)<br>[@AiWithSaira](https://x.com/AiWithSaira/status/2091753773425410098) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-with-seedance-2-5-318531.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-318531/video-c393d75ff15e9b69.webm) | [Created with Seedance 2.5](./prompts/created-with-seedance-2-5-318531.md)<br>[@frametheory058](https://x.com/frametheory058/status/2095003298747318531) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-with-seedance-2-5-590940.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-590940/video-44f9da539be87f0b.webm) | [Created with Seedance 2.5.](./prompts/created-with-seedance-2-5-590940.md)<br>[@nawalsehar](https://x.com/nawalsehar/status/2087465121421590940) | 30s |
-| [<img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-with-seedance-2-5-on-370629.webp" width="180" alt="播放样片" />](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-370629/video-d8e2a65382d2378e.webm) | [Created with Seedance 2.5 on](./prompts/created-with-seedance-2-5-on-370629.md)<br>[@eshal__ai](https://x.com/eshal__ai/status/2096840505355370629) | 30s |
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574/video-82b4a8485bb8e24c.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574.webp" alt="金毛犬差一点就把球捡回来了" width="100%" /></a><br>
+<a href="./prompts/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574.md"><strong>金毛犬差一点就把球捡回来了</strong></a><br>
+<a href="https://x.com/NexlowX/status/2086925555933540574">@NexlowX</a> · <a href="./prompts/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574/video-82b4a8485bb8e24c.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 15s · 16:9 · Vlog</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/casual-apartment-tour/video-ffc6a2c4af0c11ee.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/casual-apartment-tour.webp" alt="休闲公寓参观" width="100%" /></a><br>
+<a href="./prompts/casual-apartment-tour.md"><strong>休闲公寓参观</strong></a><br>
+<a href="https://x.com/jaynwabueze/status/2083215236157358255">@jaynwabueze</a> · <a href="./prompts/casual-apartment-tour.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/casual-apartment-tour/video-ffc6a2c4af0c11ee.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 29s · 9:16 · Vlog</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741/video-1575efe766a87a46.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.webp" alt="两段镜头接起的晨练日记" width="100%" /></a><br>
+<a href="./prompts/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.md"><strong>两段镜头接起的晨练日记</strong></a><br>
+<a href="https://x.com/ElsaSofia__AI/status/2092207601991999741">@ElsaSofia__AI</a> · <a href="./prompts/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741/video-1575efe766a87a46.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 45s · 16:9 · Vlog</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/create-a-30-second-ultra-realistic-documentary-home-video-of-620321/video-b51bdf9fed1d559e.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/create-a-30-second-ultra-realistic-documentary-home-video-of-620321.webp" alt="午前漫步韩国小巷" width="100%" /></a><br>
+<a href="./prompts/create-a-30-second-ultra-realistic-documentary-home-video-of-620321.md"><strong>午前漫步韩国小巷</strong></a><br>
+<a href="https://x.com/john_my07/status/2087119362486620321">@john_my07</a> · <a href="./prompts/create-a-30-second-ultra-realistic-documentary-home-video-of-620321.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/create-a-30-second-ultra-realistic-documentary-home-video-of-620321/video-b51bdf9fed1d559e.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Vlog</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-on-seedance-2-5-543579/video-b547c933a60bc9de.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-on-seedance-2-5-543579.webp" alt="校园阵雨中的一把伞" width="100%" /></a><br>
+<a href="./prompts/created-on-seedance-2-5-543579.md"><strong>校园阵雨中的一把伞</strong></a><br>
+<a href="https://x.com/nawalsehar/status/2096832969453543579">@nawalsehar</a> · <a href="./prompts/created-on-seedance-2-5-543579.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-on-seedance-2-5-543579/video-b547c933a60bc9de.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Vlog</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-this-video-using-gpt-image-2-seedance-2-5-410098/video-d30323390a17079d.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-this-video-using-gpt-image-2-seedance-2-5-410098.webp" alt="从逛美妆店到回家整理战利品" width="100%" /></a><br>
+<a href="./prompts/created-this-video-using-gpt-image-2-seedance-2-5-410098.md"><strong>从逛美妆店到回家整理战利品</strong></a><br>
+<a href="https://x.com/AiWithSaira/status/2091753773425410098">@AiWithSaira</a> · <a href="./prompts/created-this-video-using-gpt-image-2-seedance-2-5-410098.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-this-video-using-gpt-image-2-seedance-2-5-410098/video-d30323390a17079d.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Vlog</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-318531/video-c393d75ff15e9b69.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-with-seedance-2-5-318531.webp" alt="家用摄像机里的水管小插曲" width="100%" /></a><br>
+<a href="./prompts/created-with-seedance-2-5-318531.md"><strong>家用摄像机里的水管小插曲</strong></a><br>
+<a href="https://x.com/frametheory058/status/2095003298747318531">@frametheory058</a> · <a href="./prompts/created-with-seedance-2-5-318531.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-318531/video-c393d75ff15e9b69.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 9:16 · Vlog</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-590940/video-44f9da539be87f0b.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-with-seedance-2-5-590940.webp" alt="骑复古踏板车去见朋友" width="100%" /></a><br>
+<a href="./prompts/created-with-seedance-2-5-590940.md"><strong>骑复古踏板车去见朋友</strong></a><br>
+<a href="https://x.com/nawalsehar/status/2087465121421590940">@nawalsehar</a> · <a href="./prompts/created-with-seedance-2-5-590940.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-590940/video-44f9da539be87f0b.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Vlog</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-370629/video-d8e2a65382d2378e.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-with-seedance-2-5-on-370629.webp" alt="巴厘岛夏日旅行手记" width="100%" /></a><br>
+<a href="./prompts/created-with-seedance-2-5-on-370629.md"><strong>巴厘岛夏日旅行手记</strong></a><br>
+<a href="https://x.com/eshal__ai/status/2096840505355370629">@eshal__ai</a> · <a href="./prompts/created-with-seedance-2-5-on-370629.md">完整提示词</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-370629/video-d8e2a65382d2378e.webm">视频</a><br>
+<sub>Seedance 2.5 Baseline · 30s · 16:9 · Vlog</sub>
+</td>
+</tr>
+</table>
 
-## 开发者工具
+## FAQ
 
-[API starter kit](https://github.com/BeatAPI/seedance-2-6-api) · [MCP](https://github.com/BeatAPI/seedance-2-6-mcp) · [n8n](https://github.com/BeatAPI/n8n-nodes-seedance-2-6) · [ComfyUI](https://github.com/BeatAPI/seedance-2-6-comfyui)
+### 这 60 条样片是用 Seedance 2.6 生成的吗？
 
-工具脚本采用 MIT 许可。提示词与影像保留原作者权利。[版权与署名](./LICENSE.md)
+60 条均为 Seedance 2.5 基线样片。每张卡都链接到原帖和提示词记录，方便选定一个镜头，等 2.6 公开后用同一组条件复测。
+
+### Seedance 2.6 有公开的 API 模型 ID 吗？
+
+截至 2026 年 12 月 11 日，[Renoise 的预告](https://x.com/renoiseai/status/2131021912281338347)披露了早期体验信息，公开模型 ID 和零售价仍待确认。
+
+### 怎样测试 45 秒长镜头和 70 份参考素材？
+
+可以在 HappyWan 上做满配测试，按用途分组，最多使用 50 张图、10 段视频和 10 段音频。要与 Seedance 2.5 比较，两边都用 30 秒以内的相同时长，参考素材也控制在两边都支持的范围内。
+
+### 为什么有的 Seedance 2.5 样片超过 30 秒？
+
+卡片记录发布成片的时长。例如[晨练日记](./prompts/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.md)将 30 秒的首段和 15 秒的续段剪成了一条 45 秒的成片。
+
+### 从哪里看提示词和原作者署名？
+
+点「完整提示词」查看原文与出处，点作者名打开原帖。仓库工具采用 MIT 许可，提示词与媒体权利归原作者。[版权与署名](./LICENSE.md)
+
+## More BeatAPI Prompt & Coding Galleries · 更多提示词与开发工具
+
+**Seedance 2.6 开发工具** · [API 入门示例](https://github.com/BeatAPI/seedance-2-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-footer-seedance-2-6-api) · [MCP 服务](https://github.com/BeatAPI/seedance-2-6-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-footer-seedance-2-6-mcp) · [n8n 节点](https://github.com/BeatAPI/n8n-nodes-seedance-2-6?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-footer-n8n-nodes-seedance-2-6) · [ComfyUI 节点](https://github.com/BeatAPI/seedance-2-6-comfyui?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-footer-seedance-2-6-comfyui)
+
+**提示词画廊** · [Seedance 3.0 追踪](https://github.com/BeatAPI/awesome-seedance-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-footer-awesome-seedance-3-prompts) · [HappyWan 提示词](https://github.com/BeatAPI/awesome-happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-footer-awesome-happywan-prompts) · [Nano Banana 3 提示词](https://github.com/BeatAPI/awesome-nano-banana-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-footer-awesome-nano-banana-3-prompts) · [Seedance 2.5 提示词](https://github.com/BeatAPI/awesome-seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-footer-awesome-seedance-2-5-prompts)

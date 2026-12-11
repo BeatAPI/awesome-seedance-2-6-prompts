@@ -1,4 +1,4 @@
-# Created on seedance 2.5
+# One Umbrella on a Rainy Campus
 
 **Seedance 2.5 Baseline** · Vlog · Published clip: 30s · 16:9
 

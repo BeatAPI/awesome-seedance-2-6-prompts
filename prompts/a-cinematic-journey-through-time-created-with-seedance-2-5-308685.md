@@ -1,4 +1,4 @@
-# A cinematic journey through time, created with Seedance 2.5.
+# From the Big Bang to the First Humans
 
 **Seedance 2.5 Baseline** · Music-Video · Published clip: 30s · 16:9
 

@@ -1,4 +1,4 @@
-# Every fingerprint, every frame stutter
+# A Clay Dragon Warms Up by the Fire
 
 **Seedance 2.5 Baseline** · Animation · Published clip: 19s · 4:5
 

@@ -4,18 +4,14 @@ const root = new URL('../', import.meta.url);
 const read = (path) => readFile(new URL(path, root), 'utf8');
 const save = (path, content) => writeFile(new URL(path, root), content.trimEnd() + '\n');
 const cases = JSON.parse(await read('data/cases.json'));
-const categories = {
-  'stories-films': ['Stories and films', '叙事与短片'],
-  'action-fantasy': ['Action and fantasy', '动作与幻想'],
-  'ads-products': ['Products and fashion', '产品与时尚'],
-  'music-performance': ['Music and performance', '音乐与表演'],
-  'vlog-social': ['Everyday life', '日常与生活'],
-};
-const md = (s) => s.replaceAll('|', '\\|').replaceAll('[', '\\[').replaceAll(']', '\\]');
+const { categories, links, related } = JSON.parse(await read('data/config.json'));
 if (new Set(cases.map(c => c.slug)).size !== cases.length) throw Error('Duplicate slug');
 await mkdir(new URL('prompts/', root), {recursive: true});
 for (const c of cases) {
   if (!/^[a-z0-9-]+$/.test(c.slug) || !categories[c.categoryId]) throw Error('Invalid entry: ' + c.slug);
+  if (/\p{Script=Han}/u.test(c.title) || !/\p{Script=Han}/u.test(c.titleZh)) {
+    throw Error('Check display title language: ' + c.slug);
+  }
   const promptSources = c.promptSourceUrls.map((url, i) => '[Prompt source ' + (i + 1) + '](' + url + ')').join(' · ');
   const fence = '~'.repeat(Math.max(4, ...(c.prompt.match(/~+/g) || []).map(s => s.length + 1)));
   await save('prompts/' + c.slug + '.md', [
@@ -26,21 +22,76 @@ for (const c of cases) {
     'Creator rights apply. [Collection and comparison](../README.md) · [Attribution](../LICENSE.md)',
   ].join('\n\n'));
 }
+const groups = Object.entries(categories)
+  .map(([id, labels]) => ({ id, labels, entries: cases.filter(c => c.categoryId === id) }))
+  .filter(group => group.entries.length > 0);
+
+const campaign = 'awesome-seedance-2-6-prompts';
+const heroTarget = 'https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=' + campaign;
+function tracked(url, placement) {
+  const target = new URL(url);
+  target.searchParams.set('utm_source', 'github');
+  target.searchParams.set('utm_medium', 'readme');
+  target.searchParams.set('utm_campaign', campaign);
+  target.searchParams.set('utm_content', placement);
+  return target.href;
+}
+
+function html(value) {
+  return value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+}
+
+function card(c, zh) {
+  const title = html(zh ? c.titleZh : c.title);
+  const detail = './prompts/' + c.slug + '.md';
+  const video = html(c.videoUrl);
+  return [
+    '<td width="33%" valign="top">',
+    '<a href="' + video + '"><img src="' + html(c.mediaUrl) + '" alt="' + title + '" width="100%" /></a><br>',
+    '<a href="' + detail + '"><strong>' + title + '</strong></a><br>',
+    '<a href="' + html(c.source.url) + '">' + html(c.author) + '</a> · ' +
+      '<a href="' + detail + '">' + (zh ? '完整提示词' : 'Full prompt') + '</a> · ' +
+      '<a href="' + video + '">' + (zh ? '视频' : 'Video') + '</a><br>',
+    '<sub>' + [c.modelTag, c.duration, c.aspectRatio, c.category].map(html).join(' · ') + '</sub>',
+    '</td>',
+  ].join('\n');
+}
+
+function grid(entries, zh) {
+  const rows = [];
+  for (let i = 0; i < entries.length; i += 3) {
+    const cells = entries.slice(i, i + 3).map(c => card(c, zh));
+    while (cells.length < 3) cells.push('<td></td>');
+    rows.push(['<tr>', ...cells, '</tr>'].join('\n'));
+  }
+  return ['<table>', ...rows, '</table>'].join('\n');
+}
+
 for (const [lang, file] of [['en', 'README.md'], ['zh', 'README.zh-CN.md']]) {
   const zh = lang === 'zh';
-  const parts = [(await read('scripts/introduction.' + lang + '.md')).trimEnd()];
-  for (const [id, labels] of Object.entries(categories)) {
-    parts.push('### ' + labels[zh ? 1 : 0]);
-    const rows = [zh ? '| 样片 | 提示词与出处 | 成片时长 |' : '| Watch | Prompt and creator | Clip length |', '| --- | --- | --- |'];
-    for (const c of cases.filter(c => c.categoryId === id)) {
-      const thumb = '<img src="' + c.mediaUrl + '" width="180" alt="' + (zh ? '播放样片' : 'Play clip') + '" />';
-      rows.push('| [' + thumb + '](' + c.videoUrl + ') | [' + md(zh ? c.titleZh : c.title) + '](./prompts/' + c.slug + '.md)<br>[' + c.author + '](' + c.source.url + ') | ' + c.duration + ' |');
-    }
-    parts.push(rows.join('\n'));
+  const label = zh ? 1 : 0;
+  const cta = links.map(([key, en, cn, url]) =>
+    '[' + (zh ? cn : en) + '](' + tracked(url, lang + '-header-' + key) + ')');
+  const parts = [
+    '<p align="center"><a href="' + heroTarget + '"><img src="./assets/readme-hero.webp" alt="Awesome Seedance 2.6 Prompts" width="100%" /></a></p>',
+    '# Awesome Seedance 2.6 Prompts' + (zh ? '（中文版）' : ''),
+    '> **' + cta.slice(0, 2).join(' & ') + ' · ' + cta.slice(2).join(' · ') + '**',
+    zh ? '[English](./README.md)' : '[简体中文](./README.zh-CN.md)',
+    (await read('scripts/introduction.' + lang + '.md')).trimEnd(),
+    zh ? '## Contents · 目录' : '## Contents',
+    groups.map(({id, labels, entries}) => '- [' + labels[label] + ' (' + entries.length + ')](#gallery-' + id + ')').join('\n'),
+    zh ? '点击预览播放 WebM，点击标题查看原提示词和署名。卡片时长为发布成片长度。[下载案例目录](./data/cases.json)' :
+      'Select a still to play the WebM or a title to read the attributed prompt. Durations are published clip lengths. [Download the catalog](./data/cases.json).',
+  ];
+  for (const {id, labels, entries} of groups) {
+    parts.push('<a name="gallery-' + id + '"></a>', '### ' + labels[label], grid(entries, zh));
   }
-  parts.push(zh ? '## 开发者工具' : '## Run a baseline');
-  parts.push(['seedance-2-6-api','seedance-2-6-mcp','n8n-nodes-seedance-2-6','seedance-2-6-comfyui'].map((name,i) => '[' + ['API starter kit','MCP','n8n','ComfyUI'][i] + '](https://github.com/BeatAPI/' + name + ')').join(' · '));
-  parts.push(zh ? '工具脚本采用 MIT 许可。提示词与影像保留原作者权利。[版权与署名](./LICENSE.md)' : 'The MIT license covers repository tooling. Creators retain rights to their prompts and media. [License and attribution](./LICENSE.md)');
+  parts.push((await read('scripts/faq.' + lang + '.md')).trimEnd(),
+    zh ? '## More BeatAPI Prompt & Coding Galleries · 更多提示词与开发工具' : '## More BeatAPI Prompt & Coding Galleries');
+  const repos = related.map(([repo, en, cn]) => '[' + (zh ? cn : en) + '](' +
+    tracked('https://github.com/BeatAPI/' + repo, lang + '-footer-' + repo) + ')');
+  parts.push('**' + (zh ? 'Seedance 2.6 开发工具' : 'Seedance 2.6 developer tools') + '** · ' + repos.slice(0, 4).join(' · '),
+    '**' + (zh ? '提示词画廊' : 'Prompt galleries') + '** · ' + repos.slice(4).join(' · '));
   await save(file, parts.join('\n\n'));
 }
 console.log('Built bilingual catalog and ' + cases.length + ' baseline case pages.');

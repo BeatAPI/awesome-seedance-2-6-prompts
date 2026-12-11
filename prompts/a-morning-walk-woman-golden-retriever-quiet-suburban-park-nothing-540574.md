@@ -1,4 +1,4 @@
-# A morning walk. Woman, golden retriever, quiet suburban park. Nothing happens
+# The Golden Retriever Who Almost Plays Fetch
 
 **Seedance 2.5 Baseline** · Vlog · Published clip: 15s · 16:9
 

@@ -1,4 +1,4 @@
-# Create a 30-second ultra-realistic documentary/home-video of the SAME young
+# A Late-Morning Walk Through Korean Backstreets
 
 **Seedance 2.5 Baseline** · Vlog · Published clip: 30s · 16:9
 

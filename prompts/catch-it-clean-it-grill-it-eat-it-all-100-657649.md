@@ -1,4 +1,4 @@
-# catch it, clean it, grill it, eat it, all 100% AI with Seedance 2.5
+# From Alpine River Trout to Campfire Dinner
 
 **Seedance 2.5 Baseline** · Music-Video · Published clip: 28s · 16:9
 

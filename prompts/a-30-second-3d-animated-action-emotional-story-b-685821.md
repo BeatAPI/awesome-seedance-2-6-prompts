@@ -1,4 +1,4 @@
-# A 30-second 3D animated action + emotional story built around
+# An Animated Sword Fight from One Character Reference
 
 **Seedance 2.5 Baseline** · Cinematic-Action · Published clip: 30s · 16:9
 

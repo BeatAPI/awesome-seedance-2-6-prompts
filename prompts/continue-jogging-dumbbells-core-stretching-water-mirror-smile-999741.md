@@ -1,4 +1,4 @@
-# Continue jogging → dumbbells → core → stretching → water → mirror smile.
+# A Morning Workout in Two Takes
 
 **Seedance 2.5 Baseline** · Vlog · Published clip: 45s · 16:9
 

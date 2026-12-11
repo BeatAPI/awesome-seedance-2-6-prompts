@@ -1,4 +1,4 @@
-# Created with Seedance 2.5 on
+# A Summer Travel Diary in Bali
 
 **Seedance 2.5 Baseline** · Vlog · Published clip: 30s · 16:9
 

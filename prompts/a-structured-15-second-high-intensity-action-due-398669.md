@@ -1,4 +1,4 @@
-# Action Film Study 398669
+# Sword and Dragon Staff on a Lantern-Lit Street
 
 **Seedance 2.5 Baseline** · Cinematic-Action · Published clip: 15s · 16:9
 

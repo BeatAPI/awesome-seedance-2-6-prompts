@@ -1,4 +1,4 @@
-# 30 seconds of pure cinematic martial arts with insane camera work.
+# A Shaolin Monk Faces Four Stone Creatures
 
 **Seedance 2.5 Baseline** · Music-Video · Published clip: 30s · 16:9
 

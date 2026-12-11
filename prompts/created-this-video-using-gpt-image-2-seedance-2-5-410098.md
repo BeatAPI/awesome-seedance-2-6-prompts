@@ -1,4 +1,4 @@
-# CREATED THIS VIDEO USING GPT IMAGE 2 + SEEDANCE 2.5
+# A Trip to the Cosmetics Shop
 
 **Seedance 2.5 Baseline** · Vlog · Published clip: 30s · 16:9
 

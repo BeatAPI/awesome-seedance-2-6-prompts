@@ -1,0 +1,104 @@
+{
+  "categories": {
+    "stories-films": [
+      "Stories and films",
+      "叙事与短片"
+    ],
+    "action-fantasy": [
+      "Action and fantasy",
+      "动作与幻想"
+    ],
+    "music-performance": [
+      "Music and performance",
+      "音乐与表演"
+    ],
+    "vlog-social": [
+      "Everyday life",
+      "日常与生活"
+    ],
+    "ads-products": [
+      "Products and fashion",
+      "产品与时尚"
+    ]
+  },
+  "links": [
+    [
+      "happywan",
+      "HappyWan 45s",
+      "HappyWan 45 秒 API",
+      "https://beatapi.io/happywan-api"
+    ],
+    [
+      "seedance-api",
+      "Seedance 2.5 API",
+      "Seedance 2.5 API",
+      "https://beatapi.io/seedance-2.5-api"
+    ],
+    [
+      "live-gallery",
+      "Browse 330+ Live 2.5 Gallery",
+      "浏览官网 330+ 个 2.5 案例",
+      "https://beatapi.io/seedance-2-5-prompts"
+    ],
+    [
+      "hf-explorer",
+      "Live HF Gradio + MCP Explorer",
+      "在线体验 HF Gradio 与 MCP",
+      "https://huggingface.co/spaces/karmen-beatapi/seedance-2-6-mcp"
+    ],
+    [
+      "hf-dataset",
+      "Hugging Face Dataset",
+      "Hugging Face 数据集",
+      "https://huggingface.co/datasets/karmen-beatapi/seedance-2-6-prompts"
+    ],
+    [
+      "parallel-tracker",
+      "Parallel Seedance 3.0 Tracker",
+      "Seedance 3.0 命名追踪",
+      "https://github.com/BeatAPI/awesome-seedance-3-prompts"
+    ]
+  ],
+  "related": [
+    [
+      "seedance-2-6-api",
+      "API starter kit",
+      "API 入门示例"
+    ],
+    [
+      "seedance-2-6-mcp",
+      "MCP server",
+      "MCP 服务"
+    ],
+    [
+      "n8n-nodes-seedance-2-6",
+      "n8n nodes",
+      "n8n 节点"
+    ],
+    [
+      "seedance-2-6-comfyui",
+      "ComfyUI nodes",
+      "ComfyUI 节点"
+    ],
+    [
+      "awesome-seedance-3-prompts",
+      "Seedance 3.0 tracker",
+      "Seedance 3.0 追踪"
+    ],
+    [
+      "awesome-happywan-prompts",
+      "HappyWan prompts",
+      "HappyWan 提示词"
+    ],
+    [
+      "awesome-nano-banana-3-prompts",
+      "Nano Banana 3 prompts",
+      "Nano Banana 3 提示词"
+    ],
+    [
+      "awesome-seedance-2-5-prompts",
+      "Seedance 2.5 prompts",
+      "Seedance 2.5 提示词"
+    ]
+  ]
+}

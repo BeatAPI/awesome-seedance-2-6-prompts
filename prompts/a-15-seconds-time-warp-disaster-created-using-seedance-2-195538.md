@@ -1,4 +1,4 @@
-# A 15-seconds Time-Warp Disaster Created using Seedance 2.5.
+# Alex and the Runaway Time Portal
 
 **Seedance 2.5 Baseline** · Music-Video · Published clip: 15s · 16:9
 

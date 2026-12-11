@@ -1,4 +1,4 @@
-# Created with Seedance 2.5.
+# A Vintage Scooter Ride to Meet a Friend
 
 **Seedance 2.5 Baseline** · Vlog · Published clip: 30s · 16:9
 

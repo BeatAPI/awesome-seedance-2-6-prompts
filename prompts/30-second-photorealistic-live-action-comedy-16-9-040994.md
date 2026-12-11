@@ -1,4 +1,4 @@
-# Anime Film Study 040994
+# A Book, a Medicine Ball and a Hallway Mishap
 
 **Seedance 2.5 Baseline** · Animation · Published clip: 30s · 16:9
 

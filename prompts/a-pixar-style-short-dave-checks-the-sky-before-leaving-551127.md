@@ -1,4 +1,4 @@
-# "A Pixar style short. Dave checks the sky before leaving home, gets ambushed by
+# Dave and the Furious City Pigeon
 
 **Seedance 2.5 Baseline** · Cinematic-Action · Published clip: 20s · 16:9
 

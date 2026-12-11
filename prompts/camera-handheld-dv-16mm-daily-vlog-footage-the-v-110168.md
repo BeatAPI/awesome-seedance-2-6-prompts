@@ -1,4 +1,4 @@
-# CAMERA: Handheld DV 16mm daily vlog footage. The video MUST
+# A Dog Walk on Handheld Video
 
 **Seedance 2.5 Baseline** · Music-Video · Published clip: 15s · 16:9
 

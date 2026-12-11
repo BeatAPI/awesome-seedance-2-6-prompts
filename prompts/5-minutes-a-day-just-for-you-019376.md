@@ -1,4 +1,4 @@
-# 5 minutes a day. Just for you.
+# A Busy Mother’s Five-Minute Skincare Break
 
 **Seedance 2.5 Baseline** · Brand-Film · Published clip: 33s · 16:9
 

@@ -1,4 +1,4 @@
-# Cleopatra by .🪎
+# Cleopatra Receives a Roman Envoy
 
 **Seedance 2.5 Baseline** · Fantasy · Published clip: 30s · 16:9
 

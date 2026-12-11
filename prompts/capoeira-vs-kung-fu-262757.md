@@ -1,4 +1,4 @@
-# Capoeira vs. Kung Fu.
+# Capoeira Meets Kung Fu in an Outdoor Ring
 
 **Seedance 2.5 Baseline** · Cinematic-Story · Published clip: 30s · 16:9
 

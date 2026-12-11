@@ -1,4 +1,4 @@
-# Created with Seedance 2.5 on
+# A Puppy Offers a Kitten a Flower
 
 **Seedance 2.5 Baseline** · Animation · Published clip: 30s · 16:9
 

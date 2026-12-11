@@ -1,4 +1,4 @@
-# Cinematic Travel Study 020061
+# A Claude Skill for Seedance 2.5 Prompts
 
 **Seedance 2.5 Baseline** · Cinematic-Story · Published clip: 25s · 43:30
 

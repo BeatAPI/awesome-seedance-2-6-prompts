@@ -1,4 +1,4 @@
-# Animation Study 256736
+# A Mahabharata Epic in One Prompt
 
 **Seedance 2.5 Baseline** · Animation · Published clip: 30s · 16:9
 
