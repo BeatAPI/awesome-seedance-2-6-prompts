@@ -1,0 +1,8 @@
+{
+  "name": "awesome-seedance-2-6-prompts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}
