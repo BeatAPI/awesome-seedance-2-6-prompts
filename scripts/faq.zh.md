@@ -2,15 +2,15 @@
 
 ### 这 60 条样片是用 Seedance 2.6 生成的吗？
 
-60 条均为 Seedance 2.5 基线样片。每张卡都链接到原帖和提示词记录，方便选定一个镜头，等 2.6 公开后用同一组条件复测。
+这 60 条均为已核验的 Seedance 2.5 基线样片，每张卡保留原作者原帖与完整提示词，方便在 Seedance 2.6 与 Seedance 2.6 Flash 官方 API 开放后同条件复测。后续收集到真 Seedance 2.6 原创案例后会第一时间按高标准补充入库。
 
-### Seedance 2.6 有公开的 API 模型 ID 吗？
+### Seedance 2.6 和 Seedance 2.6 Flash 的公开 API 模型 ID 上线了吗？
 
-截至 2026 年 12 月 11 日，[Renoise 的预告](https://x.com/renoiseai/status/2131021912281338347)披露了早期体验信息，公开模型 ID 和零售价仍待确认。
+2026 年 12 月 16 日火山引擎 FORCE 大会已正式官宣 Seedance 2.6 与 Seedance 2.6 Flash（同时预告 Seedance 3.0 将于 2027 年初发布），官方 API 将于近期上线。当前公开模型 ID 与正式单价仍待 API 开放后公布，可在 [beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) 跟踪最新上线状态。
 
-### 怎样测试 45 秒长镜头和 70 份参考素材？
+### 现在如何实测 45 秒长镜头与 70 份参考素材？
 
-可以在 HappyWan 上做满配测试，按用途分组，最多使用 50 张图、10 段视频和 10 段音频。要与 Seedance 2.5 比较，两边都用 30 秒以内的相同时长，参考素材也控制在两边都支持的范围内。
+可先用 BeatAPI 已上线的 HappyWan（`happywan`）跑满 45 秒与 70 份参考素材（最多 50 张图、10 段视频和 10 段音频）。若与 Seedance 2.5（`seedance-2.5`）对照，请将两边控制在 30 秒以内并使用相同的参考素材。
 
 ### 为什么有的 Seedance 2.5 样片超过 30 秒？
 

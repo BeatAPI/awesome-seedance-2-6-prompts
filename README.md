@@ -2,27 +2,27 @@
 
 # Awesome Seedance 2.6 Prompts
 
-> **[HappyWan 45s](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-happywan) & [Seedance 2.5 API](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-seedance-api) · [Browse 330+ Live 2.5 Gallery](https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-live-gallery) · [Live HF Gradio + MCP Explorer](https://huggingface.co/spaces/karmen-beatapi/seedance-2-6-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-hf-explorer) · [Hugging Face Dataset](https://huggingface.co/datasets/karmen-beatapi/seedance-2-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-hf-dataset) · [Parallel Seedance 3.0 Tracker](https://github.com/BeatAPI/awesome-seedance-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-parallel-tracker)**
+> **[Seedance 2.6 API (Launching Soon)](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-seedance-2-6-api) & [HappyWan 45s](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-happywan) · [Seedance 2.5 API](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-seedance-api) · [Browse 330+ Live 2.5 Gallery](https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-live-gallery) · [Live HF Gradio + MCP Explorer](https://huggingface.co/spaces/karmen-beatapi/seedance-2-6-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-hf-explorer) · [Hugging Face Dataset](https://huggingface.co/datasets/karmen-beatapi/seedance-2-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-hf-dataset) · [Seedance 3.0 Tracker (Early 2027)](https://github.com/BeatAPI/awesome-seedance-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-parallel-tracker)**
 
 [简体中文](./README.zh-CN.md)
 
-**Partner teaser tracker · 11 December 2026.** Watch 60 Seedance 2.5 baseline clips and read the creators’ prompts. To test character continuity, pick one face or accessory and follow it from the first frame to the last.
+**Officially announced Dec 16, 2026 at Volcano Engine FORCE (Seedance 2.6 + Seedance 2.6 Flash confirmed; Seedance 3.0 slated for Early 2027) · Official API launching soon · Live baseline on Seedance 2.5 & HappyWan.**
 
-On 10 December, Renoise previewed 45-second takes, 70 references and character continuity across styles under the Seedance 2.6 name. ByteDance’s final model name and public API identifier remain unconfirmed. [Original Renoise post](https://x.com/renoiseai/status/2131021912281338347).
+Watch 60 attributed Seedance 2.5 baseline clips and read the creators’ prompts. On 16 December 2026, Volcano Engine officially announced **Seedance 2.6** alongside **Seedance 2.6 Flash**, and previewed **Seedance 3.0** for Early 2027. Official API access is launching soon; public API model IDs and retail pricing will be published here once live. Until then, use the live **Seedance 2.5** and **HappyWan** baselines on BeatAPI to benchmark 45-second one-take scenes, multi-reference budgets, and character continuity.
 
-## HappyWan vs Seedance 2.6
+## HappyWan vs Seedance 2.5 vs Seedance 2.6 (16 Dec 2026)
 
-| Model | Evidence on 11 Dec 2026 | Maximum single generation | Reference inputs | API model ID |
+| Model | Status (16 Dec 2026) | Maximum single generation | Reference inputs | API model ID |
 | --- | --- | --- | --- | --- |
 | [Seedance 2.5](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | Live on BeatAPI | 30 seconds | 30 images + 10 videos + 10 audio files | `seedance-2.5` |
 | [HappyWan](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | Live on BeatAPI | 45 seconds | 50 images + 10 videos + 10 audio files | `happywan` |
-| [Seedance 2.6](https://x.com/renoiseai/status/2131021912281338347) | Renoise partner teaser | 45 seconds claimed | 70 total claimed. Media split unconfirmed. | Awaiting official ID |
+| [Seedance 2.6 & 2.6 Flash](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | Announced Dec 16 at Volcano Engine FORCE · API launching soon | Up to 45 seconds (announced) | Up to 70 references (exact API split pending) | Launching soon (pending) |
 
-## Three shots to plan
+## Three shots to benchmark
 
 - **45 seconds, one take.** Sketch where the camera starts, turns and stops. In a live HappyWan run, mark the first unintended cut or jump in the camera path. For a Seedance 2.5 control, use a common duration of up to 30 seconds.
-- **70 references in one shot.** Make a numbered reference sheet. Assign the subject, wardrobe, room and sound distinct inputs. For a matched comparison, start with the same small set on both live models. Reserve the 70-input stress test for HappyWan today.
-- **Any style, same character.** Pick one face and a recognizable accessory. Compare their shape before and after a visual style change. Renoise previewed this capability. The gallery provides material for selecting a control shot.
+- **70 references in one shot.** Make a numbered reference sheet. Assign the subject, wardrobe, room and sound distinct inputs. For a matched comparison, start with the same small set on both live models and reserve the 70-input stress test for HappyWan until the Seedance 2.6 API opens.
+- **Any style, same character.** Pick one face and a recognizable accessory. Compare their shape before and after a visual style change so you can replay the same control prompt on Seedance 2.6 / 2.6 Flash as soon as API access goes live.
 
 ## Contents
 
@@ -470,15 +470,15 @@ Select a still to play the WebM or a title to read the attributed prompt. Durati
 
 ### Are these Seedance 2.6 prompt examples?
 
-All 60 playable clips are Seedance 2.5 baselines. Each card opens the source post and prompt record so you can choose a shot to repeat when a public 2.6 model becomes available.
+All 60 playable clips are verified Seedance 2.5 baselines. Each card opens the original creator post and prompt record so you can replay the exact shot on Seedance 2.6 and Seedance 2.6 Flash as soon as the official API launches. New verified Seedance 2.6 original outputs will be added here continuously.
 
-### Is there a public Seedance 2.6 API model ID?
+### Is there a public Seedance 2.6 or Seedance 2.6 Flash API model ID yet?
 
-As of 11 December 2026, the [Renoise teaser](https://x.com/renoiseai/status/2131021912281338347) describes early access. A public model ID and retail price have yet to be confirmed.
+Seedance 2.6 and Seedance 2.6 Flash were officially announced on 16 December 2026 at Volcano Engine FORCE (with Seedance 3.0 slated for Early 2027), and the official API is launching soon. Public API model IDs and retail pricing are pending official API opening; track live status at [beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts).
 
-### How can I test a 45-second shot with 70 references?
+### How can I test a 45-second shot with 70 references today?
 
-Use HappyWan for the full test. Group the inputs by role, up to 50 images, 10 videos and 10 audio files. For a comparison with Seedance 2.5, shorten both runs to 30 seconds or less and use the same references within both models’ limits.
+Use HappyWan (`happywan`) on BeatAPI for the full 45-second / 70-reference test (up to 50 images, 10 videos, and 10 audio files). For a comparison with Seedance 2.5 (`seedance-2.5`), shorten both runs to 30 seconds or less and use the same references within both models’ limits.
 
 ### Why are some Seedance 2.5 clips longer than 30 seconds?
 

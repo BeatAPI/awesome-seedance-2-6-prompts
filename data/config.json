@@ -23,6 +23,12 @@
   },
   "links": [
     [
+      "seedance-2-6-api",
+      "Seedance 2.6 API (Launching Soon)",
+      "Seedance 2.6 API（即将上线）",
+      "https://beatapi.io/seedance-2.6-api"
+    ],
+    [
       "happywan",
       "HappyWan 45s",
       "HappyWan 45 秒 API",
@@ -54,8 +60,8 @@
     ],
     [
       "parallel-tracker",
-      "Parallel Seedance 3.0 Tracker",
-      "Seedance 3.0 命名追踪",
+      "Seedance 3.0 Tracker (Early 2027)",
+      "Seedance 3.0 追踪（2027 年初）",
       "https://github.com/BeatAPI/awesome-seedance-3-prompts"
     ]
   ],

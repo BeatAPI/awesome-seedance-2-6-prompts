@@ -2,27 +2,27 @@
 
 # Awesome Seedance 2.6 Prompts（中文版）
 
-> **[HappyWan 45 秒 API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-happywan) & [Seedance 2.5 API](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-seedance-api) · [浏览官网 330+ 个 2.5 案例](https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-live-gallery) · [在线体验 HF Gradio 与 MCP](https://huggingface.co/spaces/karmen-beatapi/seedance-2-6-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-hf-explorer) · [Hugging Face 数据集](https://huggingface.co/datasets/karmen-beatapi/seedance-2-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-hf-dataset) · [Seedance 3.0 命名追踪](https://github.com/BeatAPI/awesome-seedance-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-parallel-tracker)**
+> **[Seedance 2.6 API（即将上线）](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-seedance-2-6-api) & [HappyWan 45 秒 API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-happywan) · [Seedance 2.5 API](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-seedance-api) · [浏览官网 330+ 个 2.5 案例](https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-live-gallery) · [在线体验 HF Gradio 与 MCP](https://huggingface.co/spaces/karmen-beatapi/seedance-2-6-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-hf-explorer) · [Hugging Face 数据集](https://huggingface.co/datasets/karmen-beatapi/seedance-2-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-hf-dataset) · [Seedance 3.0 追踪（2027 年初）](https://github.com/BeatAPI/awesome-seedance-3-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-parallel-tracker)**
 
 [English](./README.md)
 
-**渠道伙伴预告追踪 · 2026 年 12 月 11 日**。这 60 条 Seedance 2.5 基线样片都附有提示词记录。要测长镜头里的角色一致性，可以选一张脸或一件配饰，从第一帧跟到最后一帧，看细节在哪一刻发生变化。
+**2026 年 12 月 16 日火山引擎 FORCE 大会已正式发布 Seedance 2.6（首次官方确认 Seedance 2.6 Flash 版本，并预告 Seedance 3.0 将于 2027 年初推出）· 官方 API 即将上线 · 现可先用 BeatAPI 已上线的 Seedance 2.5 与 HappyWan 45 秒基线实测对照。**
 
-12 月 10 日，Renoise 以 Seedance 2.6 名义预告了 45 秒长镜头、70 份参考素材和跨风格角色一致性。字节跳动的最终命名和公开 API 模型 ID 仍待确认。[Renoise 预告原帖](https://x.com/renoiseai/status/2131021912281338347)
+以下 60 条均为带原作者署名与完整提示词的 Seedance 2.5 基线样片。Seedance 2.6 / 2.6 Flash 公开 API 模型 ID 与正式报价将于 API 开放后第一时间同步更新；在此之前，可先选定固定镜头在 Seedance 2.5 与 HappyWan 上建立基线，便于 2.6 API 上线当天同条件复测。
 
-## HappyWan vs Seedance 2.6 规格对照
+## HappyWan vs Seedance 2.5 vs Seedance 2.6 规格对照（2026-12-16）
 
-| 模型 | 12 月 11 日状态 | 单次最长生成 | 参考素材上限 | 可调用的模型 ID |
+| 模型 | 12 月 16 日状态 | 单次最长生成 | 参考素材上限 | 可调用的模型 ID |
 | --- | --- | --- | --- | --- |
 | [Seedance 2.5](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | BeatAPI 已上线 | 30 秒 | 30 图＋10 视频＋10 音频 | `seedance-2.5` |
 | [HappyWan](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | BeatAPI 已上线 | 45 秒 | 50 图＋10 视频＋10 音频 | `happywan` |
-| [Seedance 2.6](https://x.com/renoiseai/status/2131021912281338347) | 渠道伙伴预告 | 预告 45 秒 | 预告 70 个，各类型配额待确认 | 待官方公布 |
+| [Seedance 2.6 & 2.6 Flash](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | 12-16 火山引擎 FORCE 官宣 · API 即将上线 | 45 秒一镜到底（官宣） | 70 参考素材（API 细分配额待公开） | 即将上线（待公布） |
 
 ## 如何用同一条提示词做对照
 
 - **45 秒一镜到底**。画出摄影机起点、转向与终点。在 HappyWan 长镜头中记下首次意外跳切的时间。和 Seedance 2.5 同条件比较时，两端使用相同片长，控制在 30 秒以内。
-- **单镜头 70 个参考素材**。给人物、服装、布景和声音的素材分别编号。先用两端都支持的少量素材做对照，再单独用 HappyWan 测试满配输入。
-- **跨风格角色一致性**。选一张角色脸和一件标志性配饰，检查从写实变成动画时哪些特征保留下来。这里提供基线样片，2.6 的实际表现仍待验证。
+- **单镜头 70 个参考素材**。给人物、服装、布景和声音的素材分别编号。先用两端都支持的少量素材做对照，再单独用 HappyWan 测试满配输入，待 Seedance 2.6 / 2.6 Flash API 开放后同提示词复测。
+- **跨风格角色一致性**。选一张角色脸和一件标志性配饰，检查从写实变成动画时哪些特征保留下来，用于 2.6 上线后的同题横向验证。
 
 ## Contents · 目录
 
@@ -470,15 +470,15 @@
 
 ### 这 60 条样片是用 Seedance 2.6 生成的吗？
 
-60 条均为 Seedance 2.5 基线样片。每张卡都链接到原帖和提示词记录，方便选定一个镜头，等 2.6 公开后用同一组条件复测。
+这 60 条均为已核验的 Seedance 2.5 基线样片，每张卡保留原作者原帖与完整提示词，方便在 Seedance 2.6 与 Seedance 2.6 Flash 官方 API 开放后同条件复测。后续收集到真 Seedance 2.6 原创案例后会第一时间按高标准补充入库。
 
-### Seedance 2.6 有公开的 API 模型 ID 吗？
+### Seedance 2.6 和 Seedance 2.6 Flash 的公开 API 模型 ID 上线了吗？
 
-截至 2026 年 12 月 11 日，[Renoise 的预告](https://x.com/renoiseai/status/2131021912281338347)披露了早期体验信息，公开模型 ID 和零售价仍待确认。
+2026 年 12 月 16 日火山引擎 FORCE 大会已正式官宣 Seedance 2.6 与 Seedance 2.6 Flash（同时预告 Seedance 3.0 将于 2027 年初发布），官方 API 将于近期上线。当前公开模型 ID 与正式单价仍待 API 开放后公布，可在 [beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) 跟踪最新上线状态。
 
-### 怎样测试 45 秒长镜头和 70 份参考素材？
+### 现在如何实测 45 秒长镜头与 70 份参考素材？
 
-可以在 HappyWan 上做满配测试，按用途分组，最多使用 50 张图、10 段视频和 10 段音频。要与 Seedance 2.5 比较，两边都用 30 秒以内的相同时长，参考素材也控制在两边都支持的范围内。
+可先用 BeatAPI 已上线的 HappyWan（`happywan`）跑满 45 秒与 70 份参考素材（最多 50 张图、10 段视频和 10 段音频）。若与 Seedance 2.5（`seedance-2.5`）对照，请将两边控制在 30 秒以内并使用相同的参考素材。
 
 ### 为什么有的 Seedance 2.5 样片超过 30 秒？
 

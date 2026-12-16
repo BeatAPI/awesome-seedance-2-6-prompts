@@ -2,15 +2,15 @@
 
 ### Are these Seedance 2.6 prompt examples?
 
-All 60 playable clips are Seedance 2.5 baselines. Each card opens the source post and prompt record so you can choose a shot to repeat when a public 2.6 model becomes available.
+All 60 playable clips are verified Seedance 2.5 baselines. Each card opens the original creator post and prompt record so you can replay the exact shot on Seedance 2.6 and Seedance 2.6 Flash as soon as the official API launches. New verified Seedance 2.6 original outputs will be added here continuously.
 
-### Is there a public Seedance 2.6 API model ID?
+### Is there a public Seedance 2.6 or Seedance 2.6 Flash API model ID yet?
 
-As of 11 December 2026, the [Renoise teaser](https://x.com/renoiseai/status/2131021912281338347) describes early access. A public model ID and retail price have yet to be confirmed.
+Seedance 2.6 and Seedance 2.6 Flash were officially announced on 16 December 2026 at Volcano Engine FORCE (with Seedance 3.0 slated for Early 2027), and the official API is launching soon. Public API model IDs and retail pricing are pending official API opening; track live status at [beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts).
 
-### How can I test a 45-second shot with 70 references?
+### How can I test a 45-second shot with 70 references today?
 
-Use HappyWan for the full test. Group the inputs by role, up to 50 images, 10 videos and 10 audio files. For a comparison with Seedance 2.5, shorten both runs to 30 seconds or less and use the same references within both models’ limits.
+Use HappyWan (`happywan`) on BeatAPI for the full 45-second / 70-reference test (up to 50 images, 10 videos, and 10 audio files). For a comparison with Seedance 2.5 (`seedance-2.5`), shorten both runs to 30 seconds or less and use the same references within both models’ limits.
 
 ### Why are some Seedance 2.5 clips longer than 30 seconds?
 
