@@ -10,9 +10,9 @@
 
 **3:24 实战视频与播客音频版：** [YouTube 视频拆解](https://www.youtube.com/watch?v=Thd2qcbYQK4) · [Listen on Spotify (EP06)](https://open.spotify.com/episode/4YN3aCLXKOWS7ooVe0VbcF) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-agent-gateway-brief/id6845423699) · [GitBook 45 秒一镜到底指南](https://wmhub.gitbook.io/beatapi/model-guides/seedance-2-6-api-preview-45s-one-take-guide)
 
-**2026 年 12 月 16 日火山引擎 FORCE 大会已正式发布 Seedance 2.6（旗舰终剪成片）与 Seedance 2.6 Flash（低成本快跑分镜草稿）· 官方 API 即将上线 · 现可先用 BeatAPI 已上线的 Seedance 2.5 与 HappyWan 45 秒基线实测对照。**
+**2026 年 12 月 16 日火山引擎 FORCE 大会已正式发布 Seedance 2.6（旗舰终剪成片）与 Seedance 2.6 Flash（低成本快跑分镜草稿）· 顶部已置顶首条真实 Seedance 2.6 首测大片 + 60 条 Seedance 2.5 基线 · 官方 API 即将上线。**
 
-以下 60 条均为带原作者署名与完整提示词的 Seedance 2.5 基线样片。Seedance 2.6 / 2.6 Flash 公开 API 模型 ID 与正式报价将于 API 开放后第一时间同步更新；在此之前，可先选定固定镜头在 Seedance 2.5 与 HappyWan 上建立基线，便于 2.6 API 上线当天同条件复测。
+顶部优先展示经抽帧与音视频核验的 **Seedance 2.6 真实首测案例**（30 秒 1080p 原生音频 + 5 张多模态参考图完整绑定），下方同步保留 **60 条带原作者署名与完整提示词的 Seedance 2.5 基线样片**。Seedance 2.6 / 2.6 Flash 公开 API 模型 ID 与正式报价将于 API 开放后第一时间同步更新；在此之前，可先在 BeatAPI 已上线的 Seedance 2.5 与 HappyWan 上同条件建立对照基线。
 
 ## HappyWan vs Seedance 2.5 vs Seedance 2.6 规格对照（2026-12-16）
 
@@ -30,12 +30,30 @@
 
 ## Contents · 目录
 
-- [叙事与短片 (32)](#gallery-stories-films)
-- [动作与幻想 (15)](#gallery-action-fantasy)
-- [音乐与表演 (4)](#gallery-music-performance)
-- [日常与生活 (9)](#gallery-vlog-social)
+- [Seedance 2.6 真实首测案例（置顶） (1)](#gallery-seedance-2-6-live)
+- [叙事与短片 — 2.5 Baseline (32)](#gallery-stories-films)
+- [动作与幻想 — 2.5 Baseline (15)](#gallery-action-fantasy)
+- [音乐与表演 — 2.5 Baseline (4)](#gallery-music-performance)
+- [日常与生活 — 2.5 Baseline (9)](#gallery-vlog-social)
 
-点击预览播放 WebM，点击标题查看原提示词和署名。卡片时长为发布成片长度。[下载案例目录](./data/cases.json)
+点击预览播放视频，点击标题查看完整提示词、参考图与原作者署名。卡片时长为发布成片长度。[下载案例目录](./data/cases.json)
+
+<a name="gallery-seedance-2-6-live"></a>
+
+### Seedance 2.6 真实首测案例（置顶）
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/not-a-drop-hk-rain-alley-tea-master-fight-274670/video-a8cf283dc4ce.mp4"><img src="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/not-a-drop-hk-rain-alley-tea-master-fight-274670/poster-316fab4ede17.webp" alt="一滴不洒：80年代港风雨夜茶摊宗师打戏（30秒5图参考）" width="100%" /></a><br>
+<a href="./prompts/not-a-drop-hk-rain-alley-tea-master-fight-274670.md"><strong>一滴不洒：80年代港风雨夜茶摊宗师打戏（30秒5图参考）</strong></a><br>
+<a href="https://x.com/MaAyyoub/status/2133274670426116439">@MaAyyoub</a> · <a href="./prompts/not-a-drop-hk-rain-alley-tea-master-fight-274670.md">完整提示词</a> · <a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/not-a-drop-hk-rain-alley-tea-master-fight-274670/video-a8cf283dc4ce.mp4">视频</a><br>
+<sub>Seedance 2.6 · 30s · 16:9 · Action &amp; Martial Arts</sub>
+</td>
+<td></td>
+<td></td>
+</tr>
+</table>
 
 <a name="gallery-stories-films"></a>
 

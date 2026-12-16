@@ -1,6 +1,6 @@
-**2026 年 12 月 16 日火山引擎 FORCE 大会已正式发布 Seedance 2.6（旗舰终剪成片）与 Seedance 2.6 Flash（低成本快跑分镜草稿）· 官方 API 即将上线 · 现可先用 BeatAPI 已上线的 Seedance 2.5 与 HappyWan 45 秒基线实测对照。**
+**2026 年 12 月 16 日火山引擎 FORCE 大会已正式发布 Seedance 2.6（旗舰终剪成片）与 Seedance 2.6 Flash（低成本快跑分镜草稿）· 顶部已置顶首条真实 Seedance 2.6 首测大片 + 60 条 Seedance 2.5 基线 · 官方 API 即将上线。**
 
-以下 60 条均为带原作者署名与完整提示词的 Seedance 2.5 基线样片。Seedance 2.6 / 2.6 Flash 公开 API 模型 ID 与正式报价将于 API 开放后第一时间同步更新；在此之前，可先选定固定镜头在 Seedance 2.5 与 HappyWan 上建立基线，便于 2.6 API 上线当天同条件复测。
+顶部优先展示经抽帧与音视频核验的 **Seedance 2.6 真实首测案例**（30 秒 1080p 原生音频 + 5 张多模态参考图完整绑定），下方同步保留 **60 条带原作者署名与完整提示词的 Seedance 2.5 基线样片**。Seedance 2.6 / 2.6 Flash 公开 API 模型 ID 与正式报价将于 API 开放后第一时间同步更新；在此之前，可先在 BeatAPI 已上线的 Seedance 2.5 与 HappyWan 上同条件建立对照基线。
 
 ## HappyWan vs Seedance 2.5 vs Seedance 2.6 规格对照（2026-12-16）
 

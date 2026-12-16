@@ -10,9 +10,9 @@
 
 **Watch & Listen (3:24 Walkthrough):** [YouTube Video](https://www.youtube.com/watch?v=Thd2qcbYQK4) · [Listen on Spotify (EP06)](https://open.spotify.com/episode/4YN3aCLXKOWS7ooVe0VbcF) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-agent-gateway-brief/id6845423699) · [45s One-Take Guide (GitBook)](https://wmhub.gitbook.io/beatapi/model-guides/seedance-2-6-api-preview-45s-one-take-guide)
 
-**Officially announced Dec 16, 2026 at Volcano Engine FORCE (Seedance 2.6 flagship + Seedance 2.6 Flash confirmed) · Official API launching soon · Live baseline on Seedance 2.5 & HappyWan.**
+**Officially announced Dec 16, 2026 at Volcano Engine FORCE (Seedance 2.6 flagship + Seedance 2.6 Flash confirmed) · First verified real Seedance 2.6 clip live below + 60 Seedance 2.5 baselines · Official API launching soon.**
 
-Watch 60 attributed Seedance 2.5 baseline clips and read the creators’ prompts. On 16 December 2026, Volcano Engine officially announced **Seedance 2.6** (flagship final cut) alongside **Seedance 2.6 Flash** (fast, low-cost drafts and storyboard runs). Official API access is launching soon; public API model IDs and retail pricing will be published here once live. Until then, use the live **Seedance 2.5** and **HappyWan** baselines on BeatAPI to benchmark 45-second one-take scenes, multi-reference budgets, and character continuity.
+Start with the **verified Seedance 2.6 early-access showcase** pinned at the top (30s 1080p multi-reference martial-arts short with native audio and 5 self-hosted reference sheets), followed by **60 attributed Seedance 2.5 baseline clips** with full creator prompts. On 16 December 2026, Volcano Engine officially announced **Seedance 2.6** (flagship final cut) alongside **Seedance 2.6 Flash** (fast, low-cost drafts and storyboard runs). Public API model IDs and retail pricing will be published here once live; until then, benchmark on BeatAPI's live **Seedance 2.5** and **HappyWan** APIs.
 
 ## HappyWan vs Seedance 2.5 vs Seedance 2.6 (16 Dec 2026)
 
@@ -30,12 +30,30 @@ Watch 60 attributed Seedance 2.5 baseline clips and read the creators’ prompts
 
 ## Contents
 
-- [Stories and films (32)](#gallery-stories-films)
-- [Action and fantasy (15)](#gallery-action-fantasy)
-- [Music and performance (4)](#gallery-music-performance)
-- [Everyday life (9)](#gallery-vlog-social)
+- [Verified Seedance 2.6 Live Cases (Pinned) (1)](#gallery-seedance-2-6-live)
+- [Stories and films — 2.5 Baseline (32)](#gallery-stories-films)
+- [Action and fantasy — 2.5 Baseline (15)](#gallery-action-fantasy)
+- [Music and performance — 2.5 Baseline (4)](#gallery-music-performance)
+- [Everyday life — 2.5 Baseline (9)](#gallery-vlog-social)
 
-Select a still to play the WebM or a title to read the attributed prompt. Durations are published clip lengths. [Download the catalog](./data/cases.json).
+Select a still to play the video or a title to read the attributed prompt and reference sheets. Durations are published clip lengths. [Download the catalog](./data/cases.json).
+
+<a name="gallery-seedance-2-6-live"></a>
+
+### Verified Seedance 2.6 Live Cases (Pinned)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/not-a-drop-hk-rain-alley-tea-master-fight-274670/video-a8cf283dc4ce.mp4"><img src="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/not-a-drop-hk-rain-alley-tea-master-fight-274670/poster-316fab4ede17.webp" alt="Not a Drop — 1980s Hong Kong Rain Alley Tea Master Action" width="100%" /></a><br>
+<a href="./prompts/not-a-drop-hk-rain-alley-tea-master-fight-274670.md"><strong>Not a Drop — 1980s Hong Kong Rain Alley Tea Master Action</strong></a><br>
+<a href="https://x.com/MaAyyoub/status/2133274670426116439">@MaAyyoub</a> · <a href="./prompts/not-a-drop-hk-rain-alley-tea-master-fight-274670.md">Full prompt</a> · <a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/not-a-drop-hk-rain-alley-tea-master-fight-274670/video-a8cf283dc4ce.mp4">Video</a><br>
+<sub>Seedance 2.6 · 30s · 16:9 · Action &amp; Martial Arts</sub>
+</td>
+<td></td>
+<td></td>
+</tr>
+</table>
 
 <a name="gallery-stories-films"></a>
 

@@ -7,6 +7,10 @@ const cases = JSON.parse(await read('data/cases.json'));
 const { categories, links, related } = JSON.parse(await read('data/config.json'));
 if (new Set(cases.map(c => c.slug)).size !== cases.length) throw Error('Duplicate slug');
 await mkdir(new URL('prompts/', root), {recursive: true});
+function html(value) {
+  return value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+}
+
 for (const c of cases) {
   if (!/^[a-z0-9-]+$/.test(c.slug) || !categories[c.categoryId]) throw Error('Invalid entry: ' + c.slug);
   if (/\p{Script=Han}/u.test(c.title) || !/\p{Script=Han}/u.test(c.titleZh)) {
@@ -14,16 +18,25 @@ for (const c of cases) {
   }
   const promptSources = c.promptSourceUrls.map((url, i) => '[Prompt source ' + (i + 1) + '](' + url + ')').join(' · ');
   const fence = '~'.repeat(Math.max(4, ...(c.prompt.match(/~+/g) || []).map(s => s.length + 1)));
+  const refBlock = Array.isArray(c.referenceImages) && c.referenceImages.length > 0
+    ? [
+        '## Reference inputs (' + c.referenceImages.length + ' self-hosted sheets)',
+        '<table><tr>' + c.referenceImages.map(r => '<td valign="top"><img src="' + html(r.url) + '" alt="' + html(r.label) + '" width="100%" /><br><sub>' + html(r.label) + '</sub></td>').join('') + '</tr></table>',
+      ]
+    : [];
   await save('prompts/' + c.slug + '.md', [
     '# ' + c.title, '**' + c.modelTag + '** · ' + c.category + ' · Published clip: ' + c.duration + ' · ' + c.aspectRatio,
     '[![Preview](' + c.mediaUrl + ')](' + c.videoUrl + ')',
     '[' + c.author + ' · ' + c.sourceDateUtc + '](' + c.source.url + ') · ' + promptSources,
+    ...refBlock,
     '## Creator prompt', fence + 'text\n' + c.prompt + '\n' + fence,
     'Creator rights apply. [Collection and comparison](../README.md) · [Attribution](../LICENSE.md)',
   ].join('\n\n'));
 }
+const live26 = cases.filter(c => c.modelTag === 'Seedance 2.6');
+const baseline25 = cases.filter(c => c.modelTag !== 'Seedance 2.6');
 const groups = Object.entries(categories)
-  .map(([id, labels]) => ({ id, labels, entries: cases.filter(c => c.categoryId === id) }))
+  .map(([id, labels]) => ({ id, labels, entries: baseline25.filter(c => c.categoryId === id) }))
   .filter(group => group.entries.length > 0);
 
 const campaign = 'awesome-seedance-2-6-prompts';
@@ -35,10 +48,6 @@ function tracked(url, placement) {
   target.searchParams.set('utm_campaign', campaign);
   target.searchParams.set('utm_content', placement);
   return target.href;
-}
-
-function html(value) {
-  return value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 }
 
 function card(c, zh) {
@@ -89,10 +98,16 @@ for (const [lang, file] of [['en', 'README.md'], ['zh', 'README.zh-CN.md']]) {
     ...mediaBlock,
     (await read('scripts/introduction.' + lang + '.md')).trimEnd(),
     zh ? '## Contents · 目录' : '## Contents',
-    groups.map(({id, labels, entries}) => '- [' + labels[label] + ' (' + entries.length + ')](#gallery-' + id + ')').join('\n'),
-    zh ? '点击预览播放 WebM，点击标题查看原提示词和署名。卡片时长为发布成片长度。[下载案例目录](./data/cases.json)' :
-      'Select a still to play the WebM or a title to read the attributed prompt. Durations are published clip lengths. [Download the catalog](./data/cases.json).',
+    [
+      ...(live26.length ? ['- [' + (zh ? 'Seedance 2.6 真实首测案例（置顶）' : 'Verified Seedance 2.6 Live Cases (Pinned)') + ' (' + live26.length + ')](#gallery-seedance-2-6-live)'] : []),
+      ...groups.map(({id, labels, entries}) => '- [' + labels[label] + ' — 2.5 Baseline (' + entries.length + ')](#gallery-' + id + ')'),
+    ].join('\n'),
+    zh ? '点击预览播放视频，点击标题查看完整提示词、参考图与原作者署名。卡片时长为发布成片长度。[下载案例目录](./data/cases.json)' :
+      'Select a still to play the video or a title to read the attributed prompt and reference sheets. Durations are published clip lengths. [Download the catalog](./data/cases.json).',
   ];
+  if (live26.length) {
+    parts.push('<a name="gallery-seedance-2-6-live"></a>', '### ' + (zh ? 'Seedance 2.6 真实首测案例（置顶）' : 'Verified Seedance 2.6 Live Cases (Pinned)'), grid(live26, zh));
+  }
   for (const {id, labels, entries} of groups) {
     parts.push('<a name="gallery-' + id + '"></a>', '### ' + labels[label], grid(entries, zh));
   }
@@ -104,4 +119,4 @@ for (const [lang, file] of [['en', 'README.md'], ['zh', 'README.zh-CN.md']]) {
     '**' + (zh ? '提示词画廊' : 'Prompt galleries') + '** · ' + repos.slice(4).join(' · '));
   await save(file, parts.join('\n\n'));
 }
-console.log('Built bilingual catalog and ' + cases.length + ' baseline case pages.');
+console.log('Built bilingual catalog: ' + live26.length + ' live Seedance 2.6 + ' + baseline25.length + ' baseline = ' + cases.length + ' total case pages.');

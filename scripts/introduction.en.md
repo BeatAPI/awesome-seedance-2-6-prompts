@@ -1,6 +1,6 @@
-**Officially announced Dec 16, 2026 at Volcano Engine FORCE (Seedance 2.6 flagship + Seedance 2.6 Flash confirmed) · Official API launching soon · Live baseline on Seedance 2.5 & HappyWan.**
+**Officially announced Dec 16, 2026 at Volcano Engine FORCE (Seedance 2.6 flagship + Seedance 2.6 Flash confirmed) · First verified real Seedance 2.6 clip live below + 60 Seedance 2.5 baselines · Official API launching soon.**
 
-Watch 60 attributed Seedance 2.5 baseline clips and read the creators’ prompts. On 16 December 2026, Volcano Engine officially announced **Seedance 2.6** (flagship final cut) alongside **Seedance 2.6 Flash** (fast, low-cost drafts and storyboard runs). Official API access is launching soon; public API model IDs and retail pricing will be published here once live. Until then, use the live **Seedance 2.5** and **HappyWan** baselines on BeatAPI to benchmark 45-second one-take scenes, multi-reference budgets, and character continuity.
+Start with the **verified Seedance 2.6 early-access showcase** pinned at the top (30s 1080p multi-reference martial-arts short with native audio and 5 self-hosted reference sheets), followed by **60 attributed Seedance 2.5 baseline clips** with full creator prompts. On 16 December 2026, Volcano Engine officially announced **Seedance 2.6** (flagship final cut) alongside **Seedance 2.6 Flash** (fast, low-cost drafts and storyboard runs). Public API model IDs and retail pricing will be published here once live; until then, benchmark on BeatAPI's live **Seedance 2.5** and **HappyWan** APIs.
 
 ## HappyWan vs Seedance 2.5 vs Seedance 2.6 (16 Dec 2026)
 
