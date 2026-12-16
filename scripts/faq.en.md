@@ -6,7 +6,7 @@ All 60 playable clips are verified Seedance 2.5 baselines. Each card opens the o
 
 ### Is there a public Seedance 2.6 or Seedance 2.6 Flash API model ID yet?
 
-Seedance 2.6 and Seedance 2.6 Flash were officially announced on 16 December 2026 at Volcano Engine FORCE (with Seedance 3.0 slated for Early 2027), and the official API is launching soon. Public API model IDs and retail pricing are pending official API opening; track live status at [beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts).
+Seedance 2.6 and Seedance 2.6 Flash were officially announced on 16 December 2026 at Volcano Engine FORCE, and the official API is launching soon. Public API model IDs and retail pricing are pending official API opening; track live status at [beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts).
 
 ### How can I test a 45-second shot with 70 references today?
 

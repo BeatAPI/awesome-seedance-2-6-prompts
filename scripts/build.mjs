@@ -27,7 +27,7 @@ const groups = Object.entries(categories)
   .filter(group => group.entries.length > 0);
 
 const campaign = 'awesome-seedance-2-6-prompts';
-const heroTarget = 'https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=' + campaign;
+const heroTarget = 'https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=' + campaign;
 function tracked(url, placement) {
   const target = new URL(url);
   target.searchParams.set('utm_source', 'github');
@@ -72,11 +72,21 @@ for (const [lang, file] of [['en', 'README.md'], ['zh', 'README.zh-CN.md']]) {
   const label = zh ? 1 : 0;
   const cta = links.map(([key, en, cn, url]) =>
     '[' + (zh ? cn : en) + '](' + tracked(url, lang + '-header-' + key) + ')');
+  const mediaBlock = zh
+    ? [
+        '[![Seedance 2.6 API Preview: How to Plan a 45-Second One-Take Ad](https://i.ytimg.com/vi/Thd2qcbYQK4/maxresdefault.jpg)](https://www.youtube.com/watch?v=Thd2qcbYQK4)',
+        '**3:24 实战视频与播客音频版：** [YouTube 视频拆解](https://www.youtube.com/watch?v=Thd2qcbYQK4) · [Listen on Spotify (EP06)](https://open.spotify.com/episode/4YN3aCLXKOWS7ooVe0VbcF) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-agent-gateway-brief/id6845423699) · [GitBook 45 秒一镜到底指南](https://wmhub.gitbook.io/beatapi/model-guides/seedance-2-6-api-preview-45s-one-take-guide)',
+      ]
+    : [
+        '[![Seedance 2.6 API Preview: How to Plan a 45-Second One-Take Ad](https://i.ytimg.com/vi/Thd2qcbYQK4/maxresdefault.jpg)](https://www.youtube.com/watch?v=Thd2qcbYQK4)',
+        '**Watch & Listen (3:24 Walkthrough):** [YouTube Video](https://www.youtube.com/watch?v=Thd2qcbYQK4) · [Listen on Spotify (EP06)](https://open.spotify.com/episode/4YN3aCLXKOWS7ooVe0VbcF) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-agent-gateway-brief/id6845423699) · [45s One-Take Guide (GitBook)](https://wmhub.gitbook.io/beatapi/model-guides/seedance-2-6-api-preview-45s-one-take-guide)',
+      ];
   const parts = [
     '<p align="center"><a href="' + heroTarget + '"><img src="./assets/readme-hero.webp" alt="Awesome Seedance 2.6 Prompts" width="100%" /></a></p>',
     '# Awesome Seedance 2.6 Prompts' + (zh ? '（中文版）' : ''),
     '> **' + cta.slice(0, 2).join(' & ') + ' · ' + cta.slice(2).join(' · ') + '**',
     zh ? '[English](./README.md)' : '[简体中文](./README.zh-CN.md)',
+    ...mediaBlock,
     (await read('scripts/introduction.' + lang + '.md')).trimEnd(),
     zh ? '## Contents · 目录' : '## Contents',
     groups.map(({id, labels, entries}) => '- [' + labels[label] + ' (' + entries.length + ')](#gallery-' + id + ')').join('\n'),

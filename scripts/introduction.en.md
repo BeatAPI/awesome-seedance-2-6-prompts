@@ -1,6 +1,6 @@
-**Officially announced Dec 16, 2026 at Volcano Engine FORCE (Seedance 2.6 + Seedance 2.6 Flash confirmed; Seedance 3.0 slated for Early 2027) · Official API launching soon · Live baseline on Seedance 2.5 & HappyWan.**
+**Officially announced Dec 16, 2026 at Volcano Engine FORCE (Seedance 2.6 flagship + Seedance 2.6 Flash confirmed) · Official API launching soon · Live baseline on Seedance 2.5 & HappyWan.**
 
-Watch 60 attributed Seedance 2.5 baseline clips and read the creators’ prompts. On 16 December 2026, Volcano Engine officially announced **Seedance 2.6** alongside **Seedance 2.6 Flash**, and previewed **Seedance 3.0** for Early 2027. Official API access is launching soon; public API model IDs and retail pricing will be published here once live. Until then, use the live **Seedance 2.5** and **HappyWan** baselines on BeatAPI to benchmark 45-second one-take scenes, multi-reference budgets, and character continuity.
+Watch 60 attributed Seedance 2.5 baseline clips and read the creators’ prompts. On 16 December 2026, Volcano Engine officially announced **Seedance 2.6** (flagship final cut) alongside **Seedance 2.6 Flash** (fast, low-cost drafts and storyboard runs). Official API access is launching soon; public API model IDs and retail pricing will be published here once live. Until then, use the live **Seedance 2.5** and **HappyWan** baselines on BeatAPI to benchmark 45-second one-take scenes, multi-reference budgets, and character continuity.
 
 ## HappyWan vs Seedance 2.5 vs Seedance 2.6 (16 Dec 2026)
 

@@ -6,7 +6,7 @@
 
 ### Seedance 2.6 和 Seedance 2.6 Flash 的公开 API 模型 ID 上线了吗？
 
-2026 年 12 月 16 日火山引擎 FORCE 大会已正式官宣 Seedance 2.6 与 Seedance 2.6 Flash（同时预告 Seedance 3.0 将于 2027 年初发布），官方 API 将于近期上线。当前公开模型 ID 与正式单价仍待 API 开放后公布，可在 [beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) 跟踪最新上线状态。
+2026 年 12 月 16 日火山引擎 FORCE 大会已正式官宣 Seedance 2.6（旗舰终剪成片）与 Seedance 2.6 Flash（低成本快跑分镜草稿），官方 API 将于近期上线。当前公开模型 ID 与正式单价仍待 API 开放后公布，可在 [beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) 跟踪最新上线状态。
 
 ### 现在如何实测 45 秒长镜头与 70 份参考素材？
 

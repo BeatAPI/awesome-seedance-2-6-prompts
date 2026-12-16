@@ -41,6 +41,12 @@
       "https://beatapi.io/seedance-2.5-api"
     ],
     [
+      "pricing",
+      "Pricing",
+      "透明定价",
+      "https://beatapi.io/pricing"
+    ],
+    [
       "live-gallery",
       "Browse 330+ Live 2.5 Gallery",
       "浏览官网 330+ 个 2.5 案例",
@@ -57,12 +63,6 @@
       "Hugging Face Dataset",
       "Hugging Face 数据集",
       "https://huggingface.co/datasets/karmen-beatapi/seedance-2-6-prompts"
-    ],
-    [
-      "parallel-tracker",
-      "Seedance 3.0 Tracker (Early 2027)",
-      "Seedance 3.0 追踪（2027 年初）",
-      "https://github.com/BeatAPI/awesome-seedance-3-prompts"
     ]
   ],
   "related": [
@@ -85,11 +85,6 @@
       "seedance-2-6-comfyui",
       "ComfyUI nodes",
       "ComfyUI 节点"
-    ],
-    [
-      "awesome-seedance-3-prompts",
-      "Seedance 3.0 tracker",
-      "Seedance 3.0 追踪"
     ],
     [
       "awesome-happywan-prompts",

@@ -1,4 +1,4 @@
-**2026 年 12 月 16 日火山引擎 FORCE 大会已正式发布 Seedance 2.6（首次官方确认 Seedance 2.6 Flash 版本，并预告 Seedance 3.0 将于 2027 年初推出）· 官方 API 即将上线 · 现可先用 BeatAPI 已上线的 Seedance 2.5 与 HappyWan 45 秒基线实测对照。**
+**2026 年 12 月 16 日火山引擎 FORCE 大会已正式发布 Seedance 2.6（旗舰终剪成片）与 Seedance 2.6 Flash（低成本快跑分镜草稿）· 官方 API 即将上线 · 现可先用 BeatAPI 已上线的 Seedance 2.5 与 HappyWan 45 秒基线实测对照。**
 
 以下 60 条均为带原作者署名与完整提示词的 Seedance 2.5 基线样片。Seedance 2.6 / 2.6 Flash 公开 API 模型 ID 与正式报价将于 API 开放后第一时间同步更新；在此之前，可先选定固定镜头在 Seedance 2.5 与 HappyWan 上建立基线，便于 2.6 API 上线当天同条件复测。
 
