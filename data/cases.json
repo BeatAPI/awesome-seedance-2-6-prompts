@@ -103,6 +103,49 @@
     "rightsStatus": "source-attributed; redistribution-rights-not-verified"
   },
   {
+    "id": "taekwondo-vs-pencak-silat-10-shot-syntax-prompt-359017",
+    "slug": "taekwondo-vs-pencak-silat-10-shot-syntax-prompt-359017",
+    "title": "Taekwondo vs. Pencak Silat — 30s 10-Shot Anime Fight (Free-Form vs Seedance Syntax Prompt)",
+    "titleZh": "跆拳道 vs 印尼班卡西拉：30 秒 10 镜头动画打戏（自由提示词 vs Seedance 结构化语法实测对比）",
+    "categoryId": "stories-films",
+    "category": "Action & Prompt Engineering",
+    "modelTag": "Seedance 2.6",
+    "duration": "30s",
+    "aspectRatio": "135:152",
+    "resolution": "1080x1216",
+    "fps": 24,
+    "hasNativeAudio": true,
+    "tags": [
+      "seedance-2-6",
+      "prompt-engineering",
+      "free-form-vs-syntax",
+      "anime-fight",
+      "martial-arts",
+      "30s-long-take",
+      "multi-shot-timing",
+      "character-consistency",
+      "native-audio"
+    ],
+    "author": "@junwatu",
+    "authorDisplayName": "DΞV",
+    "videoUrl": "https://cdn.beatapi.io/prompt-gallery/seedance-2-6/taekwondo-vs-pencak-silat-10-shot-syntax-prompt-359017/video-89cbac7180aa.mp4",
+    "prompt": "[Comparison Setup — Seedance 2.6 on Dreamina, 30s, 10 shots, 2D cel-shaded anime style]\nTop frame: v1 - free-form prompt\nBottom frame: v2 - Seedance syntax prompt (structured 10-shot storyboard)\n\n[Scene & Character Lock]\nA 30-second, 10-shot martial arts duel between a female Taekwondo fighter in a white dobok with a black belt and a male Pencak Silat fighter in a dark traditional tunic, headband, and patterned sarong/sash, set inside a sunset Balinese stone temple courtyard scattered with white frangipani blossoms. Lighting, temple gate backdrop, faces, and outfits stay locked across wide establishing shots and facial close-ups, closing with both fighters bowing in respect.\n\n[Verified Motion Prompting Rule & Excerpt from Author]\n- Rule: Describe physical biomechanics rather than naming rare martial-arts techniques.\n- Failed term: \"Sapuan\"\n- Working motion phrase: \"Squats low, swings a straight leg along the ground\"\n- Demonstrated beat sequence visible on screen (v2 structured syntax): face close-up opening → low leg sweep vs. jump evasion (JUMP / SWEEP) → straight back kick blocked with impact flash (BACK KICK) → aerial spinning kick (TORNADO KICK) → high side-kick exchange → final bow (RESPECT).\n\n[Author Benchmark Notes]\n- Strengths: All 10 cuts hit target timing within ±0.6s; character identity/outfits held wide-to-close-up; lighting and location locked under structured prompt; clean single strikes, blocks, and sweeps.\n- Limits: Fast continuous combos fall back to held poses; grappling & jump physics; native audio still adds cinematic booms despite negative instructions; occasional on-screen text misspellings.\n- Full storyboard artifact shared by author in reply thread: https://claude.ai/artifact/SrWGTswkTPe8hFGMBSWFhS (requires Claude sign-in to view full verbatim text).",
+    "localPreview": "./assets/previews/taekwondo-vs-pencak-silat-10-shot-syntax-prompt-359017.webp",
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/seedance-2-6/taekwondo-vs-pencak-silat-10-shot-syntax-prompt-359017/poster-233bd8defd51.webp",
+    "source": {
+      "kind": "x",
+      "name": "@junwatu",
+      "url": "https://x.com/junwatu/status/2133359017414074541"
+    },
+    "promptSourceUrls": [
+      "https://x.com/junwatu/status/2133359017414074541",
+      "https://x.com/junwatu/status/2133359018164760584",
+      "https://claude.ai/artifact/SrWGTswkTPe8hFGMBSWFhS"
+    ],
+    "sourceDateUtc": "2026-12-17",
+    "rightsStatus": "source-attributed; redistribution-rights-not-verified"
+  },
+  {
     "id": "1970s-mediterranean-woman-documentary-685471",
     "slug": "1970s-mediterranean-woman-documentary-685471",
     "title": "1970s Mediterranean Woman Documentary",
