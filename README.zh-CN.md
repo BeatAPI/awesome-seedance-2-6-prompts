@@ -10,9 +10,9 @@
 
 **3:24 实战视频与播客音频版：** [YouTube 视频拆解](https://www.youtube.com/watch?v=Thd2qcbYQK4) · [Listen on Spotify (EP06)](https://open.spotify.com/episode/4YN3aCLXKOWS7ooVe0VbcF) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-agent-gateway-brief/id6845423699) · [GitBook 45 秒一镜到底指南](https://wmhub.gitbook.io/beatapi/model-guides/seedance-2-6-api-preview-45s-one-take-guide)
 
-**2026 年 12 月 16 日火山引擎 FORCE 大会已正式发布 Seedance 2.6（旗舰终剪成片）与 Seedance 2.6 Flash（低成本快跑分镜草稿）· 顶部已置顶 4 条真实 Seedance 2.6 首测大片 + 60 条 Seedance 2.5 基线 · 官方 API 即将上线。**
+**2026 年 12 月 16 日火山引擎 FORCE 大会已正式发布 Seedance 2.6（旗舰终剪成片）与 Seedance 2.6 Flash（低成本快跑分镜草稿）· 顶部已置顶 5 条真实 Seedance 2.6 首测大片 + 60 条 Seedance 2.5 基线 · 官方 API 即将上线。**
 
-顶部优先展示 4 条经抽帧与音视频核验的 **Seedance 2.6 真实首测案例**（30 秒 1080p 5 图绑定港风宗师打戏 + 41 秒 Seedance 2.6 vs 2.5 同图同词悬崖多风格对比 + 30 秒 10 镜头动画武打自由提示词 vs Seedance 语法实测对比 + 25 秒 23 节点多参考西部酒馆对峙：7 角色 + 3 声纹 + 武器 + 3D 站位图实测），下方同步保留 **60 条带原作者署名与完整提示词的 Seedance 2.5 基线样片**。Seedance 2.6 / 2.6 Flash 公开 API 模型 ID 与正式报价将于 API 开放后第一时间同步更新；在此之前，可先在 BeatAPI 已上线的 Seedance 2.5 与 HappyWan 上同条件建立对照基线。
+顶部优先展示 5 条经抽帧与音视频核验的 **Seedance 2.6 真实首测案例**（30 秒 1080p 5 图绑定港风宗师打戏 + 41 秒 Seedance 2.6 vs 2.5 同图同词悬崖多风格对比 + 30 秒 10 镜头动画武打自由提示词 vs Seedance 语法实测对比 + 25 秒 23 节点多参考西部酒馆对峙：7 角色 + 3 声纹 + 武器 + 3D 站位图实测 + 30 秒 2002 高考后的夏天手持 MiniDV 怀旧录像 5 段时间戳分镜与中文原生对白），下方同步保留 **60 条带原作者署名与完整提示词的 Seedance 2.5 基线样片**。Seedance 2.6 / 2.6 Flash 公开 API 模型 ID 与正式报价将于 API 开放后第一时间同步更新；在此之前，可先在 BeatAPI 已上线的 Seedance 2.5 与 HappyWan 上同条件建立对照基线。
 
 ## HappyWan vs Seedance 2.5 vs Seedance 2.6 规格对照（2026-12-16）
 
@@ -30,7 +30,7 @@
 
 ## Contents · 目录
 
-- [Seedance 2.6 真实首测案例（置顶） (4)](#gallery-seedance-2-6-live)
+- [Seedance 2.6 真实首测案例（置顶） (5)](#gallery-seedance-2-6-live)
 - [叙事与短片 — 2.5 Baseline (32)](#gallery-stories-films)
 - [动作与幻想 — 2.5 Baseline (15)](#gallery-action-fantasy)
 - [音乐与表演 — 2.5 Baseline (4)](#gallery-music-performance)
@@ -70,7 +70,12 @@
 <a href="https://x.com/foretyyt/status/2133534343318605871">@foretyyt</a> · <a href="./prompts/western-saloon-23-node-multi-ref-standoff-534343.md">完整提示词</a> · <a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/western-saloon-23-node-multi-ref-standoff-534343/video-e9b185d6940a.mp4">视频</a><br>
 <sub>Seedance 2.6 · 25s · 16:9 · Multi-Reference &amp; Cinema</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/summer-2002-post-gaokao-minidv-home-video-644338/video-ff8afa197be9.mp4"><img src="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/summer-2002-post-gaokao-minidv-home-video-644338/poster-84b36037ba87.webp" alt="2002 高考后的夏天：30 秒手持 MiniDV 怀旧家庭录像（5 段时间戳分镜 + 中文原生对白）" width="100%" /></a><br>
+<a href="./prompts/summer-2002-post-gaokao-minidv-home-video-644338.md"><strong>2002 高考后的夏天：30 秒手持 MiniDV 怀旧家庭录像（5 段时间戳分镜 + 中文原生对白）</strong></a><br>
+<a href="https://x.com/BubbleBrain/status/2133644338244813129">@BubbleBrain</a> · <a href="./prompts/summer-2002-post-gaokao-minidv-home-video-644338.md">完整提示词</a> · <a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/summer-2002-post-gaokao-minidv-home-video-644338/video-ff8afa197be9.mp4">视频</a><br>
+<sub>Seedance 2.6 · 30s · 16:9 · Multi-Scene Storytelling &amp; Nostalgia</sub>
+</td>
 <td></td>
 </tr>
 </table>
