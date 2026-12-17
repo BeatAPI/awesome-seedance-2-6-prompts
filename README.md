@@ -10,9 +10,9 @@
 
 **Watch & Listen (3:24 Walkthrough):** [YouTube Video](https://www.youtube.com/watch?v=Thd2qcbYQK4) · [Listen on Spotify (EP06)](https://open.spotify.com/episode/4YN3aCLXKOWS7ooVe0VbcF) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-agent-gateway-brief/id6845423699) · [45s One-Take Guide (GitBook)](https://wmhub.gitbook.io/beatapi/model-guides/seedance-2-6-api-preview-45s-one-take-guide)
 
-**Officially announced Dec 16, 2026 at Volcano Engine FORCE (Seedance 2.6 flagship + Seedance 2.6 Flash confirmed) · First verified real Seedance 2.6 clip live below + 60 Seedance 2.5 baselines · Official API launching soon.**
+**Officially announced Dec 16, 2026 at Volcano Engine FORCE (Seedance 2.6 flagship + Seedance 2.6 Flash confirmed) · 2 verified real Seedance 2.6 clips pinned below + 60 Seedance 2.5 baselines · Official API launching soon.**
 
-Start with the **verified Seedance 2.6 early-access showcase** pinned at the top (30s 1080p multi-reference martial-arts short with native audio and 5 self-hosted reference sheets), followed by **60 attributed Seedance 2.5 baseline clips** with full creator prompts. On 16 December 2026, Volcano Engine officially announced **Seedance 2.6** (flagship final cut) alongside **Seedance 2.6 Flash** (fast, low-cost drafts and storyboard runs). Public API model IDs and retail pricing will be published here once live; until then, benchmark on BeatAPI's live **Seedance 2.5** and **HappyWan** APIs.
+Start with **2 verified Seedance 2.6 early-access showcases** pinned at the top (a 30s 1080p 5-reference Hong Kong martial-arts short + a 41s side-by-side Seedance 2.6 vs 2.5 multi-style cliff battle benchmark with Dreamina CLI credit telemetry), followed by **60 attributed Seedance 2.5 baseline clips** with full creator prompts. On 16 December 2026, Volcano Engine officially announced **Seedance 2.6** (flagship final cut) alongside **Seedance 2.6 Flash** (fast, low-cost drafts and storyboard runs). Public API model IDs and retail pricing will be published here once live; until then, benchmark on BeatAPI's live **Seedance 2.5** and **HappyWan** APIs.
 
 ## HappyWan vs Seedance 2.5 vs Seedance 2.6 (16 Dec 2026)
 
@@ -30,7 +30,7 @@ Start with the **verified Seedance 2.6 early-access showcase** pinned at the top
 
 ## Contents
 
-- [Verified Seedance 2.6 Live Cases (Pinned) (1)](#gallery-seedance-2-6-live)
+- [Verified Seedance 2.6 Live Cases (Pinned) (2)](#gallery-seedance-2-6-live)
 - [Stories and films — 2.5 Baseline (32)](#gallery-stories-films)
 - [Action and fantasy — 2.5 Baseline (15)](#gallery-action-fantasy)
 - [Music and performance — 2.5 Baseline (4)](#gallery-music-performance)
@@ -50,7 +50,12 @@ Select a still to play the video or a title to read the attributed prompt and re
 <a href="https://x.com/MaAyyoub/status/2133274670426116439">@MaAyyoub</a> · <a href="./prompts/not-a-drop-hk-rain-alley-tea-master-fight-274670.md">Full prompt</a> · <a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/not-a-drop-hk-rain-alley-tea-master-fight-274670/video-a8cf283dc4ce.mp4">Video</a><br>
 <sub>Seedance 2.6 · 30s · 16:9 · Action &amp; Martial Arts</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/sakura-crystal-wolf-cliff-battle-2-5-vs-2-6-348273/video-b7a09d991c69.mp4"><img src="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/sakura-crystal-wolf-cliff-battle-2-5-vs-2-6-348273/poster-a2c0e95e67da.webp" alt="Sakura vs Crystal Wolf — Hyper-Dense Multi-Style Cliff Battle (Seedance 2.6 vs 2.5)" width="100%" /></a><br>
+<a href="./prompts/sakura-crystal-wolf-cliff-battle-2-5-vs-2-6-348273.md"><strong>Sakura vs Crystal Wolf — Hyper-Dense Multi-Style Cliff Battle (Seedance 2.6 vs 2.5)</strong></a><br>
+<a href="https://x.com/akiyoshisan/status/2133348273918493025">@akiyoshisan</a> · <a href="./prompts/sakura-crystal-wolf-cliff-battle-2-5-vs-2-6-348273.md">Full prompt</a> · <a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/sakura-crystal-wolf-cliff-battle-2-5-vs-2-6-348273/video-b7a09d991c69.mp4">Video</a><br>
+<sub>Seedance 2.6 · 41s · 16:9 · Action &amp; Comparison</sub>
+</td>
 <td></td>
 </tr>
 </table>
