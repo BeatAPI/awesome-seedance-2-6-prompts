@@ -10,9 +10,9 @@
 
 **3:24 实战视频与播客音频版：** [YouTube 视频拆解](https://www.youtube.com/watch?v=Thd2qcbYQK4) · [Listen on Spotify (EP06)](https://open.spotify.com/episode/4YN3aCLXKOWS7ooVe0VbcF) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-agent-gateway-brief/id6845423699) · [GitBook 45 秒一镜到底指南](https://wmhub.gitbook.io/beatapi/model-guides/seedance-2-6-api-preview-45s-one-take-guide)
 
-**2026 年 12 月 16 日火山引擎 FORCE 大会已正式发布 Seedance 2.6（旗舰终剪成片）与 Seedance 2.6 Flash（低成本快跑分镜草稿）· 顶部已置顶 3 条真实 Seedance 2.6 首测大片 + 60 条 Seedance 2.5 基线 · 官方 API 即将上线。**
+**2026 年 12 月 16 日火山引擎 FORCE 大会已正式发布 Seedance 2.6（旗舰终剪成片）与 Seedance 2.6 Flash（低成本快跑分镜草稿）· 顶部已置顶 4 条真实 Seedance 2.6 首测大片 + 60 条 Seedance 2.5 基线 · 官方 API 即将上线。**
 
-顶部优先展示 3 条经抽帧与音视频核验的 **Seedance 2.6 真实首测案例**（30 秒 1080p 5 图绑定港风宗师打戏 + 41 秒 Seedance 2.6 vs 2.5 同图同词悬崖多风格对比 + 30 秒 10 镜头动画武打自由提示词 vs Seedance 语法实测对比），下方同步保留 **60 条带原作者署名与完整提示词的 Seedance 2.5 基线样片**。Seedance 2.6 / 2.6 Flash 公开 API 模型 ID 与正式报价将于 API 开放后第一时间同步更新；在此之前，可先在 BeatAPI 已上线的 Seedance 2.5 与 HappyWan 上同条件建立对照基线。
+顶部优先展示 4 条经抽帧与音视频核验的 **Seedance 2.6 真实首测案例**（30 秒 1080p 5 图绑定港风宗师打戏 + 41 秒 Seedance 2.6 vs 2.5 同图同词悬崖多风格对比 + 30 秒 10 镜头动画武打自由提示词 vs Seedance 语法实测对比 + 25 秒 23 节点多参考西部酒馆对峙：7 角色 + 3 声纹 + 武器 + 3D 站位图实测），下方同步保留 **60 条带原作者署名与完整提示词的 Seedance 2.5 基线样片**。Seedance 2.6 / 2.6 Flash 公开 API 模型 ID 与正式报价将于 API 开放后第一时间同步更新；在此之前，可先在 BeatAPI 已上线的 Seedance 2.5 与 HappyWan 上同条件建立对照基线。
 
 ## HappyWan vs Seedance 2.5 vs Seedance 2.6 规格对照（2026-12-16）
 
@@ -30,7 +30,7 @@
 
 ## Contents · 目录
 
-- [Seedance 2.6 真实首测案例（置顶） (3)](#gallery-seedance-2-6-live)
+- [Seedance 2.6 真实首测案例（置顶） (4)](#gallery-seedance-2-6-live)
 - [叙事与短片 — 2.5 Baseline (32)](#gallery-stories-films)
 - [动作与幻想 — 2.5 Baseline (15)](#gallery-action-fantasy)
 - [音乐与表演 — 2.5 Baseline (4)](#gallery-music-performance)
@@ -62,6 +62,16 @@
 <a href="https://x.com/junwatu/status/2133359017414074541">@junwatu</a> · <a href="./prompts/taekwondo-vs-pencak-silat-10-shot-syntax-prompt-359017.md">完整提示词</a> · <a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/taekwondo-vs-pencak-silat-10-shot-syntax-prompt-359017/video-89cbac7180aa.mp4">视频</a><br>
 <sub>Seedance 2.6 · 30s · 135:152 · Action &amp; Prompt Engineering</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/western-saloon-23-node-multi-ref-standoff-534343/video-e9b185d6940a.mp4"><img src="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/western-saloon-23-node-multi-ref-standoff-534343/poster-aefdf1e8ddf5.webp" alt="西部酒馆 25 秒多机位对峙（23 节点超级参考：7 角色 + 3 声纹 + 武器 + 3D 站位图实测）" width="100%" /></a><br>
+<a href="./prompts/western-saloon-23-node-multi-ref-standoff-534343.md"><strong>西部酒馆 25 秒多机位对峙（23 节点超级参考：7 角色 + 3 声纹 + 武器 + 3D 站位图实测）</strong></a><br>
+<a href="https://x.com/foretyyt/status/2133534343318605871">@foretyyt</a> · <a href="./prompts/western-saloon-23-node-multi-ref-standoff-534343.md">完整提示词</a> · <a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/western-saloon-23-node-multi-ref-standoff-534343/video-e9b185d6940a.mp4">视频</a><br>
+<sub>Seedance 2.6 · 25s · 16:9 · Multi-Reference &amp; Cinema</sub>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 

@@ -146,6 +146,54 @@
     "rightsStatus": "source-attributed; redistribution-rights-not-verified"
   },
   {
+    "id": "western-saloon-23-node-multi-ref-standoff-534343",
+    "slug": "western-saloon-23-node-multi-ref-standoff-534343",
+    "title": "Diamond Saloon — 25s Western Standoff (23-Node Multi-Reference Stress Test)",
+    "titleZh": "西部酒馆 25 秒多机位对峙（23 节点超级参考：7 角色 + 3 声纹 + 武器 + 3D 站位图实测）",
+    "categoryId": "stories-films",
+    "category": "Multi-Reference & Cinema",
+    "modelTag": "Seedance 2.6",
+    "duration": "25s",
+    "aspectRatio": "16:9",
+    "resolution": "1280x720",
+    "fps": 60,
+    "hasNativeAudio": true,
+    "tags": [
+      "seedance-2-6",
+      "multi-reference",
+      "character-consistency",
+      "voice-reference",
+      "3d-blocking",
+      "western-cinema",
+      "multi-shot-camera",
+      "native-audio",
+      "dreamina-canvas"
+    ],
+    "author": "@foretyyt",
+    "authorDisplayName": "Forety",
+    "videoUrl": "https://cdn.beatapi.io/prompt-gallery/seedance-2-6/western-saloon-23-node-multi-ref-standoff-534343/video-e9b185d6940a.mp4",
+    "prompt": "[Multi-Reference Stress Test — Seedance 2.6 on Dreamina 23-Node Canvas ('DIAMOND TABERNA'), 25s, 16:9, Native Audio]\n\n[Reference Assets Fed into Single Generation Node]\n- 7 character turnaround sheets (Jack01/Jack02, Molly, Cletus, Frank, Johnny, Zeke, Timy + full-body standing reference)\n- 3 voice reference clips (5s each: Voz Cletus, Voz Diamond, Voz Johnny)\n- Multiple period firearm multi-angle refs (lever-action rifle, Old Navy revolver, engraved ivory-grip revolver, sawed-off double-barrel shotgun)\n- 2 sunlit wooden Western saloon interior references (Taberna1, Taberna2)\n- 1 color-coded 3D spatial blocking layout (Capture_01 / Concepción 3D) locking exact character positions inside the saloon\n\n[Directed Scene & Camera Breakdown]\nThree armed gunslingers push through sunlit swinging doors into a dusty wooden Western saloon, silhouetted by warm volumetric window rays. Requested multiple shot-size changes and camera movements across the 25-second sequence: wide establishing entrance → medium three-shot as the lead gunslinger in a black duster aims his revolver while flanked by companions with revolver and rifle → over-the-shoulder / depth-of-field cut to a foreground poker table where Jack \"Diamond\" examines his cards beside bearded elder Zeke over stacked chips, while the three armed intruders remain spatially locked in the sunlit doorway behind them.\n\n[Author Benchmark Notes]\n- Result: Followed every shot change, camera move, spatial blocking, and multi-asset lock except a single outfit swap between the lead gunslinger and Jack \"Diamond\".\n- Audio upgrade: Both ambient foley and multi-speaker dialogue voices sound noticeably cleaner than Seedance 2.5.",
+    "localPreview": "./assets/previews/western-saloon-23-node-multi-ref-standoff-534343.webp",
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/seedance-2-6/western-saloon-23-node-multi-ref-standoff-534343/poster-aefdf1e8ddf5.webp",
+    "referenceImages": [
+      {
+        "label": "Dreamina 23-Node Reference Canvas (7 character sheets + 3 voice clips + firearms + saloon interiors + 3D spatial blocking)",
+        "url": "https://cdn.beatapi.io/prompt-gallery/seedance-2-6/western-saloon-23-node-multi-ref-standoff-534343/ref-23node-canvas-f049df0e63cd.webp"
+      }
+    ],
+    "source": {
+      "kind": "x",
+      "name": "@foretyyt",
+      "url": "https://x.com/foretyyt/status/2133534343318605871"
+    },
+    "promptSourceUrls": [
+      "https://x.com/foretyyt/status/2133534343318605871",
+      "https://x.com/foretyyt/status/2133534345587572889"
+    ],
+    "sourceDateUtc": "2026-12-17",
+    "rightsStatus": "source-attributed; redistribution-rights-not-verified"
+  },
+  {
     "id": "1970s-mediterranean-woman-documentary-685471",
     "slug": "1970s-mediterranean-woman-documentary-685471",
     "title": "1970s Mediterranean Woman Documentary",
