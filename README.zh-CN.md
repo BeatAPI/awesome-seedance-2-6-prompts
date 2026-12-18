@@ -10,9 +10,9 @@
 
 **3:24 实战视频与播客音频版：** [YouTube (EN)](https://www.youtube.com/watch?v=Thd2qcbYQK4) / [日本語](https://www.youtube.com/watch?v=rcHOnrPj8CI) / [한국어](https://www.youtube.com/watch?v=SFbOhdvuQsA) / [Русский](https://www.youtube.com/watch?v=OBXK47Q3D80) / [VK Video](https://vkvideo.ru/video-243276986_456239037) · [Listen on Spotify (EP06)](https://open.spotify.com/episode/4YN3aCLXKOWS7ooVe0VbcF) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-agent-gateway-brief/id6845423699) · [GitBook 45 秒一镜到底指南](https://wmhub.gitbook.io/beatapi/model-guides/seedance-2-6-api-preview-45s-one-take-guide)
 
-**2026 年 12 月 16 日火山引擎 FORCE 大会已正式发布 Seedance 2.6（旗舰终剪成片）与 Seedance 2.6 Flash（低成本快跑分镜草稿）· 顶部已置顶 7 条真实 Seedance 2.6 & 2.6 Flash 首测大片 + 60 条 Seedance 2.5 基线 · 官方 API 即将上线。**
+**2026 年 12 月 16 日火山引擎 FORCE 大会已正式发布 Seedance 2.6（旗舰终剪成片）与 Seedance 2.6 Flash（低成本快跑分镜草稿）· 顶部已置顶 8 条真实 Seedance 2.6 & 2.6 Flash 首测大片 + 60 条 Seedance 2.5 基线 · 官方 API 即将上线。**
 
-顶部优先展示 7 条经抽帧与音视频核验的 **Seedance 2.6 & 2.6 Flash 真实首测案例**（30 秒 1080p 5 图绑定港风宗师打戏 + 41 秒 Seedance 2.6 vs 2.5 同图同词悬崖多风格对比 + 30 秒 10 镜头动画武打自由提示词 vs Seedance 语法实测对比 + 25 秒 23 节点多参考西部酒馆对峙：7 角色 + 3 声纹 + 武器 + 3D 站位图实测 + 30 秒 2002 高考后的夏天手持 MiniDV 怀旧录像 5 段时间戳分镜与中文原生对白 + 首条实测 **Seedance 2.6 Flash** 案例：10 秒 9:16 1987 复古科幻镀铬机械推销员电视广告一镜到底与原生英文口型对话 + 30 秒 60fps 暗黑奇幻斗兽场双女主角色锁定 20+ 镜头史诗决战与原生战场音效），下方同步保留 **60 条带原作者署名与完整提示词的 Seedance 2.5 基线样片**。Seedance 2.6 / 2.6 Flash 公开 API 模型 ID 与正式报价将于 API 开放后第一时间同步更新；在此之前，可先在 BeatAPI 已上线的 Seedance 2.5 与 HappyWan 上同条件建立对照基线。
+顶部优先展示 8 条经抽帧与音视频核验的 **Seedance 2.6 & 2.6 Flash 真实首测案例**（30 秒 1080p 5 图绑定港风宗师打戏 + 41 秒 Seedance 2.6 vs 2.5 同图同词悬崖多风格对比 + 30 秒 10 镜头动画武打自由提示词 vs Seedance 语法实测对比 + 25 秒 23 节点多参考西部酒馆对峙：7 角色 + 3 声纹 + 武器 + 3D 站位图实测 + 30 秒 2002 高考后的夏天手持 MiniDV 怀旧录像 5 段时间戳分镜与中文原生对白 + 首条实测 **Seedance 2.6 Flash** 案例：10 秒 9:16 1987 复古科幻镀铬机械推销员电视广告一镜到底与原生英文口型对话 + 30 秒 60fps 暗黑奇幻斗兽场双女主角色锁定 20+ 镜头史诗决战与原生战场音效 + 40 秒 1080p 日系实拍物理喜剧 10 项左右手与动作顺序压力测试：同脸/体/声参考一发直出对比，Seedance 2.6 拿 10/10 满分对比 2.5 的 7/10），下方同步保留 **60 条带原作者署名与完整提示词的 Seedance 2.5 基线样片**。Seedance 2.6 / 2.6 Flash 公开 API 模型 ID 与正式报价将于 API 开放后第一时间同步更新；在此之前，可先在 BeatAPI 已上线的 Seedance 2.5 与 HappyWan 上同条件建立对照基线。
 
 ## HappyWan vs Seedance 2.5 vs Seedance 2.6 规格对照（2026-12-16）
 
@@ -30,7 +30,7 @@
 
 ## Contents · 目录
 
-- [Seedance 2.6 & 2.6 Flash 真实首测案例（置顶） (7)](#gallery-seedance-2-6-live)
+- [Seedance 2.6 & 2.6 Flash 真实首测案例（置顶） (8)](#gallery-seedance-2-6-live)
 - [叙事与短片 — 2.5 Baseline (32)](#gallery-stories-films)
 - [动作与幻想 — 2.5 Baseline (15)](#gallery-action-fantasy)
 - [音乐与表演 — 2.5 Baseline (4)](#gallery-music-performance)
@@ -90,7 +90,12 @@
 <a href="https://x.com/GumVue/status/2133728306898116808">@GumVue</a> · <a href="./prompts/dark-fantasy-colosseum-duel-character-locks-728306.md">完整提示词</a> · <a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/dark-fantasy-colosseum-duel-character-locks-728306/video-687b3e6b2e12.mp4">视频</a><br>
 <sub>Seedance 2.6 · 30s · 16:9 · Action &amp; Fantasy</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/japanese-physical-comedy-10-instruction-benchmark-776073/video-9d54ad52b6b7.mp4"><img src="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/japanese-physical-comedy-10-instruction-benchmark-776073/preview-ce504e890477.webp" alt="日系实拍超高速物理喜剧：10 项左右手与动作顺序精细指令实测（Seedance 2.6 满分 10/10 对比 2.5）" width="100%" /></a><br>
+<a href="./prompts/japanese-physical-comedy-10-instruction-benchmark-776073.md"><strong>日系实拍超高速物理喜剧：10 项左右手与动作顺序精细指令实测（Seedance 2.6 满分 10/10 对比 2.5）</strong></a><br>
+<a href="https://x.com/akiyoshisan/status/2133776073276191079">@akiyoshisan</a> · <a href="./prompts/japanese-physical-comedy-10-instruction-benchmark-776073.md">完整提示词</a> · <a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/japanese-physical-comedy-10-instruction-benchmark-776073/video-9d54ad52b6b7.mp4">视频</a><br>
+<sub>Seedance 2.6 · 40s · 16:9 · Stories &amp; Films</sub>
+</td>
 <td></td>
 </tr>
 </table>

@@ -324,6 +324,49 @@
     "rightsStatus": "source-attributed; redistribution-rights-not-verified"
   },
   {
+    "id": "japanese-physical-comedy-10-instruction-benchmark-776073",
+    "slug": "japanese-physical-comedy-10-instruction-benchmark-776073",
+    "title": "Japanese Live-Action Physical Comedy — 10-Step Left/Right & Sequence Instruction Stress Test (Seedance 2.6 vs 2.5)",
+    "titleZh": "日系实拍超高速物理喜剧：10 项左右手与动作顺序精细指令实测（Seedance 2.6 满分 10/10 对比 2.5）",
+    "categoryId": "stories-films",
+    "category": "Stories & Films",
+    "modelTag": "Seedance 2.6",
+    "duration": "40s",
+    "aspectRatio": "16:9",
+    "resolution": "1920x1080",
+    "fps": 30,
+    "hasNativeAudio": true,
+    "tags": [
+      "seedance-2-6",
+      "instruction-following",
+      "multimodal-reference",
+      "face-body-voice-lock",
+      "physical-comedy",
+      "side-by-side-comparison",
+      "japanese-live-action",
+      "one-shot-15s",
+      "left-right-spatial-control",
+      "native-audio"
+    ],
+    "author": "@akiyoshisan",
+    "authorDisplayName": "右よし左よし秋よし@AIエンタメ",
+    "videoUrl": "https://cdn.beatapi.io/prompt-gallery/seedance-2-6/japanese-physical-comedy-10-instruction-benchmark-776073/video-9d54ad52b6b7.mp4",
+    "prompt": "【Original Japanese Prompt (Condensed by Author)】\n日本の実写の超高速フィジカルコメディ。縦9:16・15秒・7カット。社長は終始真顔。\n画像1＝顔、画像2＝体と服、音声1＝最後の台詞の声。\n①机の上を腹ばいで滑る\n②右手で黄色いカップ\n③左肘で紫のファイル\n④右膝でオレンジの椅子を止める\n⑤腕時計の左手でピンクのベル\n⑥落ちる緑のマーカーを右つま先で蹴り上げる\n⑦左手でつかむ\n⑧左胸ポケットに差す\n⑨ずっと右手のカップを置く\n⑩座って「あ、みんな、すわって。」\nカップは②〜⑨まで右手から離さない。左右反転・背面なし。\n\n【English Translation (Faithful to Author's Condensed Prompt)】\nJapanese live-action ultra-fast physical comedy. Vertical 9:16, 15 seconds, 7 cuts. The company president keeps a completely deadpan face throughout.\nReferences: Image 1 = face, Image 2 = body and outfit, Audio 1 = voice for the final line.\n1. Slide belly-down across the conference table\n2. Grab the yellow mug with the right hand\n3. Catch/press the purple folder with the left elbow\n4. Stop the rolling orange chair with the right knee\n5. Ring the pink desk bell with the watch-wearing left hand\n6. Kick the falling green marker upward with the right toe\n7. Catch it with the left hand\n8. Tuck it into the left breast pocket\n9. Finally set down the yellow mug held in the right hand the entire time\n10. Sit down and say: \"Ah, minna, suwatte.\" (\"Oh, everyone, have a seat.\")\nConstraint: Never let go of the mug from step 2 through step 9. No horizontal mirroring, no rear-facing angles.",
+    "localPreview": "./assets/previews/japanese-physical-comedy-10-instruction-benchmark-776073.webp",
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/seedance-2-6/japanese-physical-comedy-10-instruction-benchmark-776073/preview-ce504e890477.webp",
+    "referenceImages": [],
+    "source": {
+      "kind": "x",
+      "name": "@akiyoshisan",
+      "url": "https://x.com/akiyoshisan/status/2133776073276191079"
+    },
+    "promptSourceUrls": [
+      "https://x.com/akiyoshisan/status/2133776073276191079"
+    ],
+    "sourceDateUtc": "2026-12-18",
+    "rightsStatus": "source-attributed; redistribution-rights-not-verified"
+  },
+  {
     "id": "1970s-mediterranean-woman-documentary-685471",
     "slug": "1970s-mediterranean-woman-documentary-685471",
     "title": "1970s Mediterranean Woman Documentary",
