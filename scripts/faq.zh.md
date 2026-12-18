@@ -1,20 +1,20 @@
 ## FAQ
 
-### 这 60 条样片是用 Seedance 2.6 生成的吗？
+### 这些样片都是 Seedance 2.6 生成的吗？
 
-这 60 条均为已核验的 Seedance 2.5 基线样片，每张卡保留原作者原帖与完整提示词，方便在 Seedance 2.6 与 Seedance 2.6 Flash 官方 API 开放后同条件复测。后续收集到真 Seedance 2.6 原创案例后会第一时间按高标准补充入库。
+顶部置顶的 **8 条** 为经抽帧与音视频核验的 **Seedance 2.6 & Seedance 2.6 Flash 真实首测作品**（含多条 2.6 vs 2.5 同词同参考横向实测），下方附带 **60 条已核验的 Seedance 2.5 基线样片**（共 `68` 条），每张卡均保留原作者原帖与完整提示词。
 
-### Seedance 2.6 和 Seedance 2.6 Flash 的公开 API 模型 ID 上线了吗？
+### Seedance 2.6 和 Seedance 2.6 Flash 的官方规格与 BeatAPI 状态是什么？
 
-2026 年 12 月 16 日火山引擎 FORCE 大会已正式官宣 Seedance 2.6（旗舰终剪成片）与 Seedance 2.6 Flash（低成本快跑分镜草稿），官方 API 将于近期上线。当前公开模型 ID 与正式单价仍待 API 开放后公布，可在 [beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) 跟踪最新上线状态。
+依据 BytePlus ModelArk 官方文档：**Seedance 2.6**（`dreamina-seedance-2-6-261215`）支持 **4–30 秒**、24 fps 原生音频、**720p / 1080p / 原生 4K**（已取消 480p）、**最多 50 份参考素材**（30 图 / 10 视频 / 10 音频）以及 **Video Edit 与 Video Extend**（BytePlus 无视频输入官价参考：720p `~$0.244/s`、1080p `~$0.603/s`、4K `~$0.972/s`）。**Seedance 2.6 Flash**（`dreamina-seedance-2-6-flash-261215`，Early Sale 档位）支持 **4–30 秒**、**720p / 1080p**（新增 1080p、取消 480p）与 **最多 20 份参考素材**（10 图 / 5 视频 / 5 音频，BytePlus 官价参考 720p `~$0.160/s`、1080p `~$0.399/s`）。BeatAPI 网关接入与零售定价当前仍为 **Coming soon**，可在 [beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) 跟踪最新上线状态。
 
-### 现在如何实测 45 秒长镜头与 70 份参考素材？
+### Seedance 2.6 支持 45 秒、70 份参考素材或 480p 吗？
 
-可先用 BeatAPI 已上线的 HappyWan（`happywan`）跑满 45 秒与 70 份参考素材（最多 50 张图、10 段视频和 10 段音频）。若与 Seedance 2.5（`seedance-2.5`）对照，请将两边控制在 30 秒以内并使用相同的参考素材。
+不支持——**Seedance 2.6** 规格为 **4–30 秒**、最多 **50 份参考**（Flash 为 20 份）、分辨率 **720p 起步**（已取消 480p）。如需 **45 秒单镜头或 70 份参考素材**，请使用 BeatAPI 已上线的 **HappyWan**（`happywan`；4–45 秒另可选 **Kling 4.5 Preview**）；如需 **480p** 低价草稿，请使用已上线的 **Seedance 2.5 / 2.5 Flash**。
 
-### 为什么有的 Seedance 2.5 样片超过 30 秒？
+### 为什么有的视频卡片时长超过 30 秒？
 
-卡片记录发布成片的时长。例如[晨练日记](./prompts/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.md)将 30 秒的首段和 15 秒的续段剪成了一条 45 秒的成片。
+卡片记录发布成片的总时长。例如对比测评可能拼接了两段 15 秒生成与评分卡，[晨练日记](./prompts/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.md)则是将 30 秒首段和 15 秒续段剪成了 45 秒成片。
 
 ### 从哪里看提示词和原作者署名？
 

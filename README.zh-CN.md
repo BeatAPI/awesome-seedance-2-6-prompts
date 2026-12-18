@@ -8,25 +8,26 @@
 
 [![Seedance 2.6 API Preview: How to Plan a 45-Second One-Take Ad](https://i.ytimg.com/vi/Thd2qcbYQK4/maxresdefault.jpg)](https://www.youtube.com/watch?v=Thd2qcbYQK4)
 
-**3:24 实战视频与播客音频版：** [YouTube (EN)](https://www.youtube.com/watch?v=Thd2qcbYQK4) / [日本語](https://www.youtube.com/watch?v=rcHOnrPj8CI) / [한국어](https://www.youtube.com/watch?v=SFbOhdvuQsA) / [Русский](https://www.youtube.com/watch?v=OBXK47Q3D80) / [VK Video](https://vkvideo.ru/video-243276986_456239037) · [Listen on Spotify (EP06)](https://open.spotify.com/episode/4YN3aCLXKOWS7ooVe0VbcF) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-agent-gateway-brief/id6845423699) · [GitBook 45 秒一镜到底指南](https://wmhub.gitbook.io/beatapi/model-guides/seedance-2-6-api-preview-45s-one-take-guide)
+**3:24 实战视频与播客音频版：** [YouTube (EN)](https://www.youtube.com/watch?v=Thd2qcbYQK4) / [日本語](https://www.youtube.com/watch?v=rcHOnrPj8CI) / [한국어](https://www.youtube.com/watch?v=SFbOhdvuQsA) / [Русский](https://www.youtube.com/watch?v=OBXK47Q3D80) / [VK Video](https://vkvideo.ru/video-243276986_456239037) · [Listen on Spotify (EP06)](https://open.spotify.com/episode/4YN3aCLXKOWS7ooVe0VbcF) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-agent-gateway-brief/id6845423699) · [GitBook 实战指南](https://wmhub.gitbook.io/beatapi/model-guides/seedance-2-6-api-preview-45s-one-take-guide)
 
-**2026 年 12 月 16 日火山引擎 FORCE 大会已正式发布 Seedance 2.6（旗舰终剪成片）与 Seedance 2.6 Flash（低成本快跑分镜草稿）· 顶部已置顶 8 条真实 Seedance 2.6 & 2.6 Flash 首测大片 + 60 条 Seedance 2.5 基线 · 官方 API 即将上线。**
+**2026 年 12 月 16 日火山引擎 FORCE 大会官宣 Seedance 2.6（旗舰）与 Seedance 2.6 Flash（Early Sale）· 已对齐 BytePlus ModelArk 官方最新规格（4–30 秒 · 720p / 1080p / 原生 4K · 最高 50 / 20 份参考 · 取消 480p）· 顶部置顶 8 条真实 Seedance 2.6 & 2.6 Flash 首测大片 + 60 条 Seedance 2.5 基线 · BeatAPI 网关接入状态：即将上线（Coming soon）。**
 
-顶部优先展示 8 条经抽帧与音视频核验的 **Seedance 2.6 & 2.6 Flash 真实首测案例**（30 秒 1080p 5 图绑定港风宗师打戏 + 41 秒 Seedance 2.6 vs 2.5 同图同词悬崖多风格对比 + 30 秒 10 镜头动画武打自由提示词 vs Seedance 语法实测对比 + 25 秒 23 节点多参考西部酒馆对峙：7 角色 + 3 声纹 + 武器 + 3D 站位图实测 + 30 秒 2002 高考后的夏天手持 MiniDV 怀旧录像 5 段时间戳分镜与中文原生对白 + 首条实测 **Seedance 2.6 Flash** 案例：10 秒 9:16 1987 复古科幻镀铬机械推销员电视广告一镜到底与原生英文口型对话 + 30 秒 60fps 暗黑奇幻斗兽场双女主角色锁定 20+ 镜头史诗决战与原生战场音效 + 40 秒 1080p 日系实拍物理喜剧 10 项左右手与动作顺序压力测试：同脸/体/声参考一发直出对比，Seedance 2.6 拿 10/10 满分对比 2.5 的 7/10），下方同步保留 **60 条带原作者署名与完整提示词的 Seedance 2.5 基线样片**。Seedance 2.6 / 2.6 Flash 公开 API 模型 ID 与正式报价将于 API 开放后第一时间同步更新；在此之前，可先在 BeatAPI 已上线的 Seedance 2.5 与 HappyWan 上同条件建立对照基线。
+顶部优先展示 8 条经抽帧与音视频核验的 **Seedance 2.6 & 2.6 Flash 真实首测案例**（30 秒 1080p 5 图绑定港风宗师打戏 + 41 秒 Seedance 2.6 vs 2.5 同图同词悬崖多风格对比 + 30 秒 10 镜头动画武打自由提示词 vs Seedance 语法实测对比 + 25 秒 23 节点多参考西部酒馆对峙：7 角色 + 3 声纹 + 武器 + 3D 站位图实测 + 30 秒 2002 高考后的夏天手持 MiniDV 怀旧录像 5 段时间戳分镜与中文原生对白 + 首条实测 **Seedance 2.6 Flash** 案例：10 秒 9:16 1987 复古科幻镀铬机械推销员电视广告一镜到底与原生英文口型对话 + 30 秒 60fps 暗黑奇幻斗兽场双女主角色锁定 20+ 镜头史诗决战与原生战场音效 + 40 秒 1080p 日系实拍物理喜剧 10 项左右手与动作顺序压力测试：同脸/体/声参考一发直出对比，Seedance 2.6 拿 10/10 满分对比 2.5 的 7/10），下方同步保留 **60 条带原作者署名与完整提示词的 Seedance 2.5 基线样片**。
 
-## HappyWan vs Seedance 2.5 vs Seedance 2.6 规格对照（2026-12-16）
+## BytePlus ModelArk 官方最新规格 & BeatAPI 现网基线对照（2026-12-18）
 
-| 模型 | 12 月 16 日状态 | 单次最长生成 | 参考素材上限 | 可调用的模型 ID |
-| --- | --- | --- | --- | --- |
-| [Seedance 2.5](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | BeatAPI 已上线 | 30 秒 | 30 图＋10 视频＋10 音频 | `seedance-2.5` |
-| [HappyWan](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | BeatAPI 已上线 | 45 秒 | 50 图＋10 视频＋10 音频 | `happywan` |
-| [Seedance 2.6 & 2.6 Flash](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | 12-16 火山引擎 FORCE 官宣 · API 即将上线 | 45 秒一镜到底（官宣） | 70 参考素材（API 细分配额待公开） | 即将上线（待公布） |
+| 模型 | BeatAPI 状态 | 单次时长 | 分辨率（24 fps 原生音频） | 参考素材上限 | BytePlus 官方参考价（无视频输入）/ 现网 ID |
+| --- | --- | --- | --- | --- | --- |
+| [Seedance 2.6（旗舰）](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | 即将上线（Coming soon） | **4–30 秒** | **720p / 1080p / 原生 4K**（取消 480p） | **最多 50 份**（30 图 / 10 视频 / 10 音频）+ Video Edit & Extend | BytePlus `dreamina-seedance-2-6-261215`（720p `~$0.244/s` · 1080p `~$0.603/s` · 4K `~$0.972/s`）· BeatAPI 零售价待公布 |
+| [Seedance 2.6 Flash（Early Sale）](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | 即将上线（Coming soon） | **4–30 秒** | **720p / 1080p**（新增 1080p，取消 480p） | **最多 20 份**（10 图 / 5 视频 / 5 音频） | BytePlus `dreamina-seedance-2-6-flash-261215`（720p `~$0.160/s` · 1080p `~$0.399/s`）· BeatAPI 零售价待公布 |
+| [Seedance 2.5 / 2.5 Flash](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | BeatAPI 已上线 | 最长 30 秒 | 保留 **480p** 低价草稿 + 720p / 1080p | 最多 50 份（30 图 / 10 视频 / 10 音频） | 现网可调用：`seedance-2.5` / `seedance-2.5-flash` |
+| [HappyWan](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | BeatAPI 已上线 | **最长 45 秒** | 720p / 1080p | **最多 70 份**（50 图 / 10 视频 / 10 音频） | 现网可调用：`happywan`（45 秒 / 70 参考专属；4–45 秒另可选 [Kling 4.5 Preview](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts)） |
 
 ## 如何用同一条提示词做对照
 
-- **45 秒一镜到底**。画出摄影机起点、转向与终点。在 HappyWan 长镜头中记下首次意外跳切的时间。和 Seedance 2.5 同条件比较时，两端使用相同片长，控制在 30 秒以内。
-- **单镜头 70 个参考素材**。给人物、服装、布景和声音的素材分别编号。先用两端都支持的少量素材做对照，再单独用 HappyWan 测试满配输入，待 Seedance 2.6 / 2.6 Flash API 开放后同提示词复测。
-- **跨风格角色一致性**。选一张角色脸和一件标志性配饰，检查从写实变成动画时哪些特征保留下来，用于 2.6 上线后的同题横向验证。
+- **原生 4K 与 4–30 秒多参考终剪（最高 50 份）**：给人物、服装、场景与声纹编号（最多 30 图 + 10 视频 + 10 音频），在 Seedance 2.6（支持 Video Edit 与 Video Extend）开放后与现网 `seedance-2.5` 同条件复测。
+- **快跑 1080p（2.6 Flash 最高 20 份）vs 480p 低价草稿（2.5）**：Seedance 2.6 / 2.6 Flash 均已取消 `480p`，快跑高分草稿用 2.6 Flash（Early Sale，720p/1080p，10 图/5 视频/5 音频）；若业务需要 `480p` 极致低价草稿，继续使用现网 `seedance-2.5` / `seedance-2.5-flash`。
+- **需要 45 秒单镜头或 70 份参考素材？** 这两项上限属于 BeatAPI 已上线的 **HappyWan**（`happywan`，45 秒 / 70 份参考）以及 **Kling 4.5 Preview**（`4–45s`），不属于 Seedance 2.6 规格。
 
 ## Contents · 目录
 
@@ -535,21 +536,21 @@
 
 ## FAQ
 
-### 这 60 条样片是用 Seedance 2.6 生成的吗？
+### 这些样片都是 Seedance 2.6 生成的吗？
 
-这 60 条均为已核验的 Seedance 2.5 基线样片，每张卡保留原作者原帖与完整提示词，方便在 Seedance 2.6 与 Seedance 2.6 Flash 官方 API 开放后同条件复测。后续收集到真 Seedance 2.6 原创案例后会第一时间按高标准补充入库。
+顶部置顶的 **8 条** 为经抽帧与音视频核验的 **Seedance 2.6 & Seedance 2.6 Flash 真实首测作品**（含多条 2.6 vs 2.5 同词同参考横向实测），下方附带 **60 条已核验的 Seedance 2.5 基线样片**（共 `68` 条），每张卡均保留原作者原帖与完整提示词。
 
-### Seedance 2.6 和 Seedance 2.6 Flash 的公开 API 模型 ID 上线了吗？
+### Seedance 2.6 和 Seedance 2.6 Flash 的官方规格与 BeatAPI 状态是什么？
 
-2026 年 12 月 16 日火山引擎 FORCE 大会已正式官宣 Seedance 2.6（旗舰终剪成片）与 Seedance 2.6 Flash（低成本快跑分镜草稿），官方 API 将于近期上线。当前公开模型 ID 与正式单价仍待 API 开放后公布，可在 [beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) 跟踪最新上线状态。
+依据 BytePlus ModelArk 官方文档：**Seedance 2.6**（`dreamina-seedance-2-6-261215`）支持 **4–30 秒**、24 fps 原生音频、**720p / 1080p / 原生 4K**（已取消 480p）、**最多 50 份参考素材**（30 图 / 10 视频 / 10 音频）以及 **Video Edit 与 Video Extend**（BytePlus 无视频输入官价参考：720p `~$0.244/s`、1080p `~$0.603/s`、4K `~$0.972/s`）。**Seedance 2.6 Flash**（`dreamina-seedance-2-6-flash-261215`，Early Sale 档位）支持 **4–30 秒**、**720p / 1080p**（新增 1080p、取消 480p）与 **最多 20 份参考素材**（10 图 / 5 视频 / 5 音频，BytePlus 官价参考 720p `~$0.160/s`、1080p `~$0.399/s`）。BeatAPI 网关接入与零售定价当前仍为 **Coming soon**，可在 [beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) 跟踪最新上线状态。
 
-### 现在如何实测 45 秒长镜头与 70 份参考素材？
+### Seedance 2.6 支持 45 秒、70 份参考素材或 480p 吗？
 
-可先用 BeatAPI 已上线的 HappyWan（`happywan`）跑满 45 秒与 70 份参考素材（最多 50 张图、10 段视频和 10 段音频）。若与 Seedance 2.5（`seedance-2.5`）对照，请将两边控制在 30 秒以内并使用相同的参考素材。
+不支持——**Seedance 2.6** 规格为 **4–30 秒**、最多 **50 份参考**（Flash 为 20 份）、分辨率 **720p 起步**（已取消 480p）。如需 **45 秒单镜头或 70 份参考素材**，请使用 BeatAPI 已上线的 **HappyWan**（`happywan`；4–45 秒另可选 **Kling 4.5 Preview**）；如需 **480p** 低价草稿，请使用已上线的 **Seedance 2.5 / 2.5 Flash**。
 
-### 为什么有的 Seedance 2.5 样片超过 30 秒？
+### 为什么有的视频卡片时长超过 30 秒？
 
-卡片记录发布成片的时长。例如[晨练日记](./prompts/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.md)将 30 秒的首段和 15 秒的续段剪成了一条 45 秒的成片。
+卡片记录发布成片的总时长。例如对比测评可能拼接了两段 15 秒生成与评分卡，[晨练日记](./prompts/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.md)则是将 30 秒首段和 15 秒续段剪成了 45 秒成片。
 
 ### 从哪里看提示词和原作者署名？
 

@@ -8,25 +8,26 @@
 
 [![Seedance 2.6 API Preview: How to Plan a 45-Second One-Take Ad](https://i.ytimg.com/vi/Thd2qcbYQK4/maxresdefault.jpg)](https://www.youtube.com/watch?v=Thd2qcbYQK4)
 
-**Watch & Listen (3:24 Walkthrough):** [YouTube (EN)](https://www.youtube.com/watch?v=Thd2qcbYQK4) / [日本語](https://www.youtube.com/watch?v=rcHOnrPj8CI) / [한국어](https://www.youtube.com/watch?v=SFbOhdvuQsA) / [Русский](https://www.youtube.com/watch?v=OBXK47Q3D80) / [VK Video](https://vkvideo.ru/video-243276986_456239037) · [Listen on Spotify (EP06)](https://open.spotify.com/episode/4YN3aCLXKOWS7ooVe0VbcF) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-agent-gateway-brief/id6845423699) · [45s One-Take Guide (GitBook)](https://wmhub.gitbook.io/beatapi/model-guides/seedance-2-6-api-preview-45s-one-take-guide)
+**Watch & Listen (3:24 Walkthrough):** [YouTube (EN)](https://www.youtube.com/watch?v=Thd2qcbYQK4) / [日本語](https://www.youtube.com/watch?v=rcHOnrPj8CI) / [한국어](https://www.youtube.com/watch?v=SFbOhdvuQsA) / [Русский](https://www.youtube.com/watch?v=OBXK47Q3D80) / [VK Video](https://vkvideo.ru/video-243276986_456239037) · [Listen on Spotify (EP06)](https://open.spotify.com/episode/4YN3aCLXKOWS7ooVe0VbcF) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-agent-gateway-brief/id6845423699) · [Seedance 2.6 Guide (GitBook)](https://wmhub.gitbook.io/beatapi/model-guides/seedance-2-6-api-preview-45s-one-take-guide)
 
-**Officially announced Dec 16, 2026 at Volcano Engine FORCE (Seedance 2.6 flagship + Seedance 2.6 Flash confirmed) · 8 verified real Seedance 2.6 & 2.6 Flash clips pinned below + 60 Seedance 2.5 baselines · Official API launching soon.**
+**Officially announced Dec 16, 2026 at Volcano Engine FORCE (Seedance 2.6 Flagship + Seedance 2.6 Flash) · BytePlus ModelArk specs verified (4–30s · 720p/1080p/native 4K · up to 50 / 20 refs · 480p removed) · 8 verified real Seedance 2.6 & 2.6 Flash clips pinned below + 60 Seedance 2.5 baselines · BeatAPI gateway access: Coming soon.**
 
-Start with **8 verified Seedance 2.6 & 2.6 Flash early-access showcases** pinned at the top (a 30s 1080p 5-reference Hong Kong martial-arts short + a 41s side-by-side Seedance 2.6 vs 2.5 multi-style cliff battle benchmark + a 30s 10-shot Taekwondo vs. Pencak Silat anime fight comparing free-form vs. Seedance syntax prompts + a 25s 23-node multi-reference Western saloon standoff testing 7 character sheets, 3 voices, weapons & 3D blocking + a 30s 2002 post-Gaokao nostalgic MiniDV home video with 5 timestamped scene beats, Mandarin native dialogue & wired-headphone physical continuity + our first verified **Seedance 2.6 Flash** test: a 10s 9:16 1987 Verhoeven-style animatronic robot salesman TV commercial one-take with synchronized English dialogue + a 30s 60fps dark-fantasy colosseum duel locking two distinct warriors, weapons & arena lighting across 20+ timecoded cinematic shots with native battle audio + a 40s 1080p side-by-side Japanese live-action physical comedy benchmark testing 10 overlapping left/right & sequence instructions with face/body/voice references where Seedance 2.6 scores 10/10 vs 2.5’s 7/10), followed by **60 attributed Seedance 2.5 baseline clips** with full creator prompts. On 16 December 2026, Volcano Engine officially announced **Seedance 2.6** (flagship final cut) alongside **Seedance 2.6 Flash** (fast, low-cost drafts and storyboard runs). Public API model IDs and retail pricing will be published here once live; until then, benchmark on BeatAPI's live **Seedance 2.5** and **HappyWan** APIs.
+Start with **8 verified Seedance 2.6 & 2.6 Flash early-access showcases** pinned at the top (a 30s 1080p 5-reference Hong Kong martial-arts short + a 41s side-by-side Seedance 2.6 vs 2.5 multi-style cliff battle benchmark + a 30s 10-shot Taekwondo vs. Pencak Silat anime fight comparing free-form vs. Seedance syntax prompts + a 25s 23-node multi-reference Western saloon standoff testing 7 character sheets, 3 voices, weapons & 3D blocking + a 30s 2002 post-Gaokao nostalgic MiniDV home video with 5 timestamped scene beats, Mandarin native dialogue & wired-headphone physical continuity + our first verified **Seedance 2.6 Flash** test: a 10s 9:16 1987 Verhoeven-style animatronic robot salesman TV commercial one-take with synchronized English dialogue + a 30s 60fps dark-fantasy colosseum duel locking two distinct warriors, weapons & arena lighting across 20+ timecoded cinematic shots with native battle audio + a 40s 1080p side-by-side Japanese live-action physical comedy benchmark testing 10 overlapping left/right & sequence instructions with face/body/voice references where Seedance 2.6 scores 10/10 vs 2.5’s 7/10), followed by **60 attributed Seedance 2.5 baseline clips** with full creator prompts.
 
-## HappyWan vs Seedance 2.5 vs Seedance 2.6 (16 Dec 2026)
+## Official BytePlus ModelArk Specs & Live BeatAPI Baselines (Updated 18 Dec 2026)
 
-| Model | Status (16 Dec 2026) | Maximum single generation | Reference inputs | API model ID |
-| --- | --- | --- | --- | --- |
-| [Seedance 2.5](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | Live on BeatAPI | 30 seconds | 30 images + 10 videos + 10 audio files | `seedance-2.5` |
-| [HappyWan](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | Live on BeatAPI | 45 seconds | 50 images + 10 videos + 10 audio files | `happywan` |
-| [Seedance 2.6 & 2.6 Flash](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | Announced Dec 16 at Volcano Engine FORCE · API launching soon | Up to 45 seconds (announced) | Up to 70 references (exact API split pending) | Launching soon (pending) |
+| Model | BeatAPI Status | Duration | Resolution (24 fps native audio) | Max Reference Inputs | Official BytePlus Ref Rate (no video input) / BeatAPI ID |
+| --- | --- | --- | --- | --- | --- |
+| [Seedance 2.6 (Flagship)](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | Coming soon | **4–30s** | **720p / 1080p / Native 4K** (480p removed) | **Up to 50** (30 img / 10 vid / 10 aud) + Video Edit & Extend | BytePlus `dreamina-seedance-2-6-261215` (`~$0.244/s` 720p · `~$0.603/s` 1080p · `~$0.972/s` 4K) · BeatAPI pricing pending |
+| [Seedance 2.6 Flash (Early Sale)](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | Coming soon | **4–30s** | **720p / 1080p** (1080p added, 480p removed) | **Up to 20** (10 img / 5 vid / 5 aud) | BytePlus `dreamina-seedance-2-6-flash-261215` (`~$0.160/s` 720p · `~$0.399/s` 1080p) · BeatAPI pricing pending |
+| [Seedance 2.5 / 2.5 Flash](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | Live on BeatAPI | Up to 30s | Includes **480p** low-cost drafts + 720p / 1080p | Up to 50 (30 img / 10 vid / 10 aud) | Live IDs: `seedance-2.5` / `seedance-2.5-flash` |
+| [HappyWan](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | Live on BeatAPI | **Up to 45s** | 720p / 1080p | **Up to 70** (50 img / 10 vid / 10 aud) | Live ID: `happywan` (for 45s / 70-ref workloads; 4–45s also on [Kling 4.5 Preview](https://beatapi.io/kling-4.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts)) |
 
 ## Three shots to benchmark
 
-- **45 seconds, one take.** Sketch where the camera starts, turns and stops. In a live HappyWan run, mark the first unintended cut or jump in the camera path. For a Seedance 2.5 control, use a common duration of up to 30 seconds.
-- **70 references in one shot.** Make a numbered reference sheet. Assign the subject, wardrobe, room and sound distinct inputs. For a matched comparison, start with the same small set on both live models and reserve the 70-input stress test for HappyWan until the Seedance 2.6 API opens.
-- **Any style, same character.** Pick one face and a recognizable accessory. Compare their shape before and after a visual style change so you can replay the same control prompt on Seedance 2.6 / 2.6 Flash as soon as API access goes live.
+- **Native 4K & 4–30s flagship quality (up to 50 refs).** Prepare a numbered sheet of up to 30 images, 10 videos, and 10 audio tracks for `Seedance 2.6` (with Video Edit & Extend), and compare against live `seedance-2.5` on the same 4–30s shot window.
+- **Fast 1080p drafts (up to 20 refs) vs 480p budget runs.** Use `Seedance 2.6 Flash` (Early Sale, 720p/1080p, up to 10 img / 5 vid / 5 aud) when you want faster 1080p iterations; keep live `seedance-2.5` / `seedance-2.5-flash` whenever you specifically need `480p` low-cost drafts.
+- **Need 45-second single takes or 70 references today?** Those limits belong to BeatAPI’s live **HappyWan** (`happywan`: up to 45s & 70 refs) and **Kling 4.5 Preview** (`4–45s`), not Seedance 2.6.
 
 ## Contents
 
@@ -537,19 +538,19 @@ Select a still to play the video or a title to read the attributed prompt and re
 
 ### Are these Seedance 2.6 prompt examples?
 
-All 60 playable clips are verified Seedance 2.5 baselines. Each card opens the original creator post and prompt record so you can replay the exact shot on Seedance 2.6 and Seedance 2.6 Flash as soon as the official API launches. New verified Seedance 2.6 original outputs will be added here continuously.
+The top **8 pinned clips** are verified real Seedance 2.6 & Seedance 2.6 Flash outputs (including side-by-side 2.6 vs 2.5 benchmarks), followed by **60 verified Seedance 2.5 baselines** (`68` total). Each card opens the original creator post and full prompt so you can replay the exact shot once BeatAPI’s Seedance 2.6 gateway opens.
 
-### Is there a public Seedance 2.6 or Seedance 2.6 Flash API model ID yet?
+### What are the official Seedance 2.6 & 2.6 Flash API specs and status?
 
-Seedance 2.6 and Seedance 2.6 Flash were officially announced on 16 December 2026 at Volcano Engine FORCE, and the official API is launching soon. Public API model IDs and retail pricing are pending official API opening; track live status at [beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts).
+Per BytePlus ModelArk documentation: **Seedance 2.6** (`dreamina-seedance-2-6-261215`) supports **4–30s**, 24 fps native audio, **720p / 1080p / native 4K** (480p removed), **up to 50 references** (30 images / 10 videos / 10 audio), and **Video Edit & Video Extend** (BytePlus official reference without video input: `~$0.244/s` 720p, `~$0.603/s` 1080p, `~$0.972/s` 4K). **Seedance 2.6 Flash** (`dreamina-seedance-2-6-flash-261215`, Early Sale tier) supports **4–30s**, **720p / 1080p** (1080p added, 480p removed), and **up to 20 references** (10 images / 5 videos / 5 audio; BytePlus official reference `~$0.160/s` 720p, `~$0.399/s` 1080p). BeatAPI gateway status and retail pricing are currently **Coming soon** — track live status at [beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts).
 
-### How can I test a 45-second shot with 70 references today?
+### Does Seedance 2.6 support 45-second shots, 70 references, or 480p drafts?
 
-Use HappyWan (`happywan`) on BeatAPI for the full 45-second / 70-reference test (up to 50 images, 10 videos, and 10 audio files). For a comparison with Seedance 2.5 (`seedance-2.5`), shorten both runs to 30 seconds or less and use the same references within both models’ limits.
+No — **Seedance 2.6** runs **4–30s** with up to **50 references** (20 on Flash) and starts at **720p** (480p removed). If you need **45-second single takes or 70 references** today, use BeatAPI’s live **HappyWan** (`happywan`; 4–45s is also supported on **Kling 4.5 Preview**). If you need **480p** low-cost drafts, use BeatAPI’s live **Seedance 2.5 / 2.5 Flash** (`seedance-2.5` / `seedance-2.5-flash`).
 
-### Why are some Seedance 2.5 clips longer than 30 seconds?
+### Why are some clips longer than 30 seconds?
 
-The duration on a card measures the published clip. For example, the [morning workout](./prompts/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.md) joins a 30-second segment to a 15-second continuation.
+The duration on a card measures the published video clip. For example, a comparison clip may play two 15-second generations plus a scorecard, and [morning workout](./prompts/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.md) joins a 30-second segment to a 15-second continuation.
 
 ### Where can I find the prompt and credit the creator?
 
