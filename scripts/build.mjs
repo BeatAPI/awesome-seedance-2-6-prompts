@@ -33,8 +33,9 @@ for (const c of cases) {
     'Creator rights apply. [Collection and comparison](../README.md) · [Attribution](../LICENSE.md)',
   ].join('\n\n'));
 }
-const live26 = cases.filter(c => c.modelTag === 'Seedance 2.6');
-const baseline25 = cases.filter(c => c.modelTag !== 'Seedance 2.6');
+const isLive26 = c => typeof c.modelTag === 'string' && c.modelTag.startsWith('Seedance 2.6');
+const live26 = cases.filter(isLive26);
+const baseline25 = cases.filter(c => !isLive26(c));
 const groups = Object.entries(categories)
   .map(([id, labels]) => ({ id, labels, entries: baseline25.filter(c => c.categoryId === id) }))
   .filter(group => group.entries.length > 0);
@@ -99,14 +100,14 @@ for (const [lang, file] of [['en', 'README.md'], ['zh', 'README.zh-CN.md']]) {
     (await read('scripts/introduction.' + lang + '.md')).trimEnd(),
     zh ? '## Contents · 目录' : '## Contents',
     [
-      ...(live26.length ? ['- [' + (zh ? 'Seedance 2.6 真实首测案例（置顶）' : 'Verified Seedance 2.6 Live Cases (Pinned)') + ' (' + live26.length + ')](#gallery-seedance-2-6-live)'] : []),
+      ...(live26.length ? ['- [' + (zh ? 'Seedance 2.6 & 2.6 Flash 真实首测案例（置顶）' : 'Verified Seedance 2.6 & 2.6 Flash Live Cases (Pinned)') + ' (' + live26.length + ')](#gallery-seedance-2-6-live)'] : []),
       ...groups.map(({id, labels, entries}) => '- [' + labels[label] + ' — 2.5 Baseline (' + entries.length + ')](#gallery-' + id + ')'),
     ].join('\n'),
     zh ? '点击预览播放视频，点击标题查看完整提示词、参考图与原作者署名。卡片时长为发布成片长度。[下载案例目录](./data/cases.json)' :
       'Select a still to play the video or a title to read the attributed prompt and reference sheets. Durations are published clip lengths. [Download the catalog](./data/cases.json).',
   ];
   if (live26.length) {
-    parts.push('<a name="gallery-seedance-2-6-live"></a>', '### ' + (zh ? 'Seedance 2.6 真实首测案例（置顶）' : 'Verified Seedance 2.6 Live Cases (Pinned)'), grid(live26, zh));
+    parts.push('<a name="gallery-seedance-2-6-live"></a>', '### ' + (zh ? 'Seedance 2.6 & 2.6 Flash 真实首测案例（置顶）' : 'Verified Seedance 2.6 & 2.6 Flash Live Cases (Pinned)'), grid(live26, zh));
   }
   for (const {id, labels, entries} of groups) {
     parts.push('<a name="gallery-' + id + '"></a>', '### ' + labels[label], grid(entries, zh));

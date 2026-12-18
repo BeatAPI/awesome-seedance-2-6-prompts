@@ -237,6 +237,49 @@
     "rightsStatus": "source-attributed; redistribution-rights-not-verified"
   },
   {
+    "id": "1987-animatronic-robot-salesman-tv-commercial-flash-708084",
+    "slug": "1987-animatronic-robot-salesman-tv-commercial-flash-708084",
+    "title": "1987 Satirical Sci-Fi TV Commercial — Practical Animatronic Robot Salesman (Seedance 2.6 Flash)",
+    "titleZh": "1987 复古科幻讽刺电视广告：电子展厅镀铬机械推销员一镜到底口型实测（Seedance 2.6 Flash）",
+    "categoryId": "ads-products",
+    "category": "Commercials & Satirical Ads",
+    "modelTag": "Seedance 2.6 Flash",
+    "duration": "10s",
+    "aspectRatio": "9:16",
+    "resolution": "720x1280",
+    "fps": 24,
+    "hasNativeAudio": true,
+    "tags": [
+      "seedance-2-6-flash",
+      "seedance-2-6",
+      "1980s-commercial",
+      "animatronics",
+      "practical-effects",
+      "lip-sync",
+      "one-take",
+      "optical-zoom",
+      "time-blocked-prompt",
+      "native-audio"
+    ],
+    "author": "@BrentLynch",
+    "authorDisplayName": "Brent Lynch",
+    "videoUrl": "https://cdn.beatapi.io/prompt-gallery/seedance-2-6/1987-animatronic-robot-salesman-tv-commercial-flash-708084/video-ed21af679848.mp4",
+    "prompt": "An authentic 1987 live-action satirical science-fiction television commercial from a Paul Verhoeven movie. Outrageously sleazy late-night advertising humor played completely straight.\n\nA shifty humanoid robot salesman wearing a cheap mustard-yellow polyester suit, dangerously wide tie and slicked-back molded plastic hair stands inside a tacky electronics showroom. An incredibly convincing practical animatronic puppet with scratched chrome cheeks, expressive mechanical eyebrows, independently moving glass eyeballs, articulated rubber lips and an unnervingly convincing salesman’s grin.\n\n0–3s: Medium shot. He glances suspiciously left and right, then leans conspiratorially toward the camera, pointing directly at the viewer.\n\n“AI Warper! For YOU?”\n\n3–8s: A slightly aggressive optical zoom into his face. He raises one mechanical eyebrow and delivers the unbelievable offer with enormous, insincere enthusiasm.\n\n“Seedance two point six will cost the SAME as Seedance two point five!”\n\n8–10s: He flashes a grotesquely wide mechanical grin, gives an exaggerated servo-powered wink and erupts into a short, obnoxious salesman’s laugh. Hard cut.\n\nAuthentic 1980s practical creature effects, physical animatronics, visible mechanical imperfections, fluorescent showroom lighting, colorful blinking electronic displays, photographed on 35mm Kodak film, natural grain, slightly oversaturated colors. Perfectly synchronized mechanical mouth movements. Loud charismatic American used-car salesman voice, faint servo whirring and electrical hum.\n\nOne continuous shot. Real-time motion. Direct eye contact. No CGI sheen, no modern technology, no subtitles, no graphics, no VHS distortion.",
+    "localPreview": "./assets/previews/1987-animatronic-robot-salesman-tv-commercial-flash-708084.webp",
+    "mediaUrl": "https://cdn.beatapi.io/prompt-gallery/seedance-2-6/1987-animatronic-robot-salesman-tv-commercial-flash-708084/poster-4d81000ab208.webp",
+    "referenceImages": [],
+    "source": {
+      "kind": "x",
+      "name": "@BrentLynch",
+      "url": "https://x.com/BrentLynch/status/2133708084124221596"
+    },
+    "promptSourceUrls": [
+      "https://x.com/BrentLynch/status/2133708084124221596"
+    ],
+    "sourceDateUtc": "2026-12-17",
+    "rightsStatus": "source-attributed; redistribution-rights-not-verified"
+  },
+  {
     "id": "1970s-mediterranean-woman-documentary-685471",
     "slug": "1970s-mediterranean-woman-documentary-685471",
     "title": "1970s Mediterranean Woman Documentary",

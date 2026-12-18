@@ -10,9 +10,9 @@
 
 **Watch & Listen (3:24 Walkthrough):** [YouTube Video](https://www.youtube.com/watch?v=Thd2qcbYQK4) · [Listen on Spotify (EP06)](https://open.spotify.com/episode/4YN3aCLXKOWS7ooVe0VbcF) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-agent-gateway-brief/id6845423699) · [45s One-Take Guide (GitBook)](https://wmhub.gitbook.io/beatapi/model-guides/seedance-2-6-api-preview-45s-one-take-guide)
 
-**Officially announced Dec 16, 2026 at Volcano Engine FORCE (Seedance 2.6 flagship + Seedance 2.6 Flash confirmed) · 5 verified real Seedance 2.6 clips pinned below + 60 Seedance 2.5 baselines · Official API launching soon.**
+**Officially announced Dec 16, 2026 at Volcano Engine FORCE (Seedance 2.6 flagship + Seedance 2.6 Flash confirmed) · 6 verified real Seedance 2.6 & 2.6 Flash clips pinned below + 60 Seedance 2.5 baselines · Official API launching soon.**
 
-Start with **5 verified Seedance 2.6 early-access showcases** pinned at the top (a 30s 1080p 5-reference Hong Kong martial-arts short + a 41s side-by-side Seedance 2.6 vs 2.5 multi-style cliff battle benchmark + a 30s 10-shot Taekwondo vs. Pencak Silat anime fight comparing free-form vs. Seedance syntax prompts + a 25s 23-node multi-reference Western saloon standoff testing 7 character sheets, 3 voices, weapons & 3D blocking + a 30s 2002 post-Gaokao nostalgic MiniDV home video with 5 timestamped scene beats, Mandarin native dialogue & wired-headphone physical continuity), followed by **60 attributed Seedance 2.5 baseline clips** with full creator prompts. On 16 December 2026, Volcano Engine officially announced **Seedance 2.6** (flagship final cut) alongside **Seedance 2.6 Flash** (fast, low-cost drafts and storyboard runs). Public API model IDs and retail pricing will be published here once live; until then, benchmark on BeatAPI's live **Seedance 2.5** and **HappyWan** APIs.
+Start with **6 verified Seedance 2.6 & 2.6 Flash early-access showcases** pinned at the top (a 30s 1080p 5-reference Hong Kong martial-arts short + a 41s side-by-side Seedance 2.6 vs 2.5 multi-style cliff battle benchmark + a 30s 10-shot Taekwondo vs. Pencak Silat anime fight comparing free-form vs. Seedance syntax prompts + a 25s 23-node multi-reference Western saloon standoff testing 7 character sheets, 3 voices, weapons & 3D blocking + a 30s 2002 post-Gaokao nostalgic MiniDV home video with 5 timestamped scene beats, Mandarin native dialogue & wired-headphone physical continuity + our first verified **Seedance 2.6 Flash** test: a 10s 9:16 1987 Verhoeven-style animatronic robot salesman TV commercial one-take with synchronized English dialogue), followed by **60 attributed Seedance 2.5 baseline clips** with full creator prompts. On 16 December 2026, Volcano Engine officially announced **Seedance 2.6** (flagship final cut) alongside **Seedance 2.6 Flash** (fast, low-cost drafts and storyboard runs). Public API model IDs and retail pricing will be published here once live; until then, benchmark on BeatAPI's live **Seedance 2.5** and **HappyWan** APIs.
 
 ## HappyWan vs Seedance 2.5 vs Seedance 2.6 (16 Dec 2026)
 
@@ -30,7 +30,7 @@ Start with **5 verified Seedance 2.6 early-access showcases** pinned at the top 
 
 ## Contents
 
-- [Verified Seedance 2.6 Live Cases (Pinned) (5)](#gallery-seedance-2-6-live)
+- [Verified Seedance 2.6 & 2.6 Flash Live Cases (Pinned) (6)](#gallery-seedance-2-6-live)
 - [Stories and films — 2.5 Baseline (32)](#gallery-stories-films)
 - [Action and fantasy — 2.5 Baseline (15)](#gallery-action-fantasy)
 - [Music and performance — 2.5 Baseline (4)](#gallery-music-performance)
@@ -40,7 +40,7 @@ Select a still to play the video or a title to read the attributed prompt and re
 
 <a name="gallery-seedance-2-6-live"></a>
 
-### Verified Seedance 2.6 Live Cases (Pinned)
+### Verified Seedance 2.6 & 2.6 Flash Live Cases (Pinned)
 
 <table>
 <tr>
@@ -76,7 +76,12 @@ Select a still to play the video or a title to read the attributed prompt and re
 <a href="https://x.com/BubbleBrain/status/2133644338244813129">@BubbleBrain</a> · <a href="./prompts/summer-2002-post-gaokao-minidv-home-video-644338.md">Full prompt</a> · <a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/summer-2002-post-gaokao-minidv-home-video-644338/video-ff8afa197be9.mp4">Video</a><br>
 <sub>Seedance 2.6 · 30s · 16:9 · Multi-Scene Storytelling &amp; Nostalgia</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/1987-animatronic-robot-salesman-tv-commercial-flash-708084/video-ed21af679848.mp4"><img src="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/1987-animatronic-robot-salesman-tv-commercial-flash-708084/poster-4d81000ab208.webp" alt="1987 Satirical Sci-Fi TV Commercial — Practical Animatronic Robot Salesman (Seedance 2.6 Flash)" width="100%" /></a><br>
+<a href="./prompts/1987-animatronic-robot-salesman-tv-commercial-flash-708084.md"><strong>1987 Satirical Sci-Fi TV Commercial — Practical Animatronic Robot Salesman (Seedance 2.6 Flash)</strong></a><br>
+<a href="https://x.com/BrentLynch/status/2133708084124221596">@BrentLynch</a> · <a href="./prompts/1987-animatronic-robot-salesman-tv-commercial-flash-708084.md">Full prompt</a> · <a href="https://cdn.beatapi.io/prompt-gallery/seedance-2-6/1987-animatronic-robot-salesman-tv-commercial-flash-708084/video-ed21af679848.mp4">Video</a><br>
+<sub>Seedance 2.6 Flash · 10s · 9:16 · Commercials &amp; Satirical Ads</sub>
+</td>
 </tr>
 </table>
 
