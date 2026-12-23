@@ -2,6 +2,14 @@
 
 # Awesome Seedance 2.6 Prompts
 
+| Model | 720p · 8s, no video input | Best for |
+|---|---:|---|
+| [Seedance 2.6 Flash](https://beatapi.io/seedance-2.6-flash-api) | $0.653112 | Iterating on shots at 58.4% less than standard |
+| [Seedance 2.6](https://beatapi.io/seedance-2.6-api) | $1.570248 | Complex scenes with up to 50 references |
+| [Muse Video 2](https://beatapi.io/muse-video-2-api) | $0.08 | Low-cost draft clips |
+
+[Flash API guide](https://beatapi.io/docs/api-reference/video-api/seedance-2-6-flash) · Flash costs about $0.0394/s at 480p, $0.0816/s at 720p and $0.1641/s at 1080p.
+
 > **[Seedance 2.6 API (LIVE · 20% Off)](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-seedance-2-6-api) & [2.6 API Docs](https://docs.beatapi.io/api-reference/video-api/seedance-2-6?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-seedance-2-6-docs) · [2.6 Flash Docs](https://docs.beatapi.io/api-reference/video-api/seedance-2-6-flash?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-seedance-2-6-flash-docs) · [Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-pricing) · [HappyWan 45s](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-happywan) · [Seedance 2.5 API](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-seedance-api) · [Live HF Gradio + MCP Explorer](https://huggingface.co/spaces/karmen-beatapi/seedance-2-6-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-hf-explorer) · [Hugging Face Dataset](https://huggingface.co/datasets/karmen-beatapi/seedance-2-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=en-header-hf-dataset)**
 
 [简体中文](./README.zh-CN.md)
@@ -10,7 +18,7 @@
 
 **Watch & Listen (3:24 Walkthrough):** [YouTube (EN)](https://www.youtube.com/watch?v=Thd2qcbYQK4) / [日本語](https://www.youtube.com/watch?v=rcHOnrPj8CI) / [한국어](https://www.youtube.com/watch?v=SFbOhdvuQsA) / [Русский](https://www.youtube.com/watch?v=OBXK47Q3D80) / [VK Video](https://vkvideo.ru/video-243276986_456239037) · [Listen on Spotify (EP06)](https://open.spotify.com/episode/4YN3aCLXKOWS7ooVe0VbcF) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-agent-gateway-brief/id6845423699) · [Seedance 2.6 Guide (GitBook)](https://wmhub.gitbook.io/beatapi/model-guides/seedance-2-6-api-preview-45s-one-take-guide)
 
-**LIVE now on BeatAPI (`seedance-2.6` Flagship GA + `seedance-2.6-flash` Early Sale) · Limited-time launch pricing: 20% off official list price across every tier + 100% refunded on failed tasks · 4–30s · 720p / 1080p / Native 4K (no `480p`) · up to 50 / 20 refs + Video Edit & Extend · 8 verified real Seedance 2.6 & 2.6 Flash clips pinned below + 60 Seedance 2.5 baselines.**
+**Both models support 4–30 seconds. Seedance 2.6 reaches 4K. Flash runs from 480p to 1080p.**
 
 Start with **8 verified Seedance 2.6 & 2.6 Flash showcases** pinned at the top (a 30s 1080p 5-reference Hong Kong martial-arts short + a 41s side-by-side Seedance 2.6 vs 2.5 multi-style cliff battle benchmark + a 30s 10-shot Taekwondo vs. Pencak Silat anime fight comparing free-form vs. Seedance syntax prompts + a 25s 23-node multi-reference Western saloon standoff testing 7 character sheets, 3 voices, weapons & 3D blocking + a 30s 2002 post-Gaokao nostalgic MiniDV home video with 5 timestamped scene beats, Mandarin native dialogue & wired-headphone physical continuity + a verified **Seedance 2.6 Flash** 10s 9:16 1987 Verhoeven-style animatronic robot salesman TV commercial one-take with synchronized English dialogue + a 30s 60fps dark-fantasy colosseum duel locking two distinct warriors, weapons & arena lighting across 20+ timecoded cinematic shots with native battle audio + a 40s 1080p side-by-side Japanese live-action physical comedy benchmark testing 10 overlapping left/right & sequence instructions with face/body/voice references where Seedance 2.6 scores 10/10 vs 2.5’s 7/10), followed by **60 attributed Seedance 2.5 baseline clips** with full creator prompts.
 
@@ -19,13 +27,13 @@ Start with **8 verified Seedance 2.6 & 2.6 Flash showcases** pinned at the top (
 | Model | BeatAPI Model ID | Status | Duration | Resolution (24 fps native audio) | Max Reference Inputs | Task Types & Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Seedance 2.6 (Flagship GA)](https://docs.beatapi.io/api-reference/video-api/seedance-2-6) | `seedance-2.6` | **LIVE** | **4–30s** (default `5`) | **720p / 1080p / Native 4K** (no `480p`) | **Up to 50** (30 img / 10 vid / 10 aud) | `auto` / `reference` / `edit` / `extend` · native audio included |
-| [Seedance 2.6 Flash (Early Sale)](https://docs.beatapi.io/api-reference/video-api/seedance-2-6-flash) | `seedance-2.6-flash` | **LIVE** | **4–30s** (default `5`) | **720p / 1080p** (no `480p`, no `4K`) | **Up to 20** (10 img / 5 vid / 5 aud) | `auto` / `reference` / `edit` / `extend` · faster, lower-cost 2.6 |
+| [Seedance 2.6 Flash (Early Sale)](https://beatapi.io/docs/api-reference/video-api/seedance-2-6-flash) | `seedance-2.6-flash` | **LIVE** | **4–30s** (default `5`) | **480p / 720p / 1080p** | **Up to 20** (10 img / 5 vid / 5 aud) | `auto` / `reference` / `edit` / `extend` · faster, lower-cost 2.6 |
 | [Seedance 2.5 / 2.5 Flash](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | `seedance-2.5` / `seedance-2.5-flash` | **LIVE** | 4–30s | **480p** / 720p / 1080p / 4K | Up to 50 (30 img / 10 vid / 10 aud) | Use for `480p` budget drafts or `draft` / `return_last_frame` workflows |
 | [HappyWan](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | `happywan` | **LIVE** | **4–45s** | 480p–1080p | **Up to 70** (50 img / 10 vid / 10 aud) | Use for 45s single takes or 70-reference workloads |
 
-## Live BeatAPI Launch Pricing (20% Off Official List · 100% Refunded on Failed Tasks)
+## Live BeatAPI Launch Pricing (100% Refunded on Failed Tasks)
 
-Full live catalog: [beatapi.io/pricing](https://beatapi.io/pricing) · Product page: [beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api) · Docs: [Seedance 2.6](https://docs.beatapi.io/api-reference/video-api/seedance-2-6) · [Seedance 2.6 Flash](https://docs.beatapi.io/api-reference/video-api/seedance-2-6-flash)
+Full live catalog: [beatapi.io/pricing](https://beatapi.io/pricing) · Product page: [beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api) · Docs: [Seedance 2.6](https://docs.beatapi.io/api-reference/video-api/seedance-2-6) · [Seedance 2.6 Flash](https://beatapi.io/docs/api-reference/video-api/seedance-2-6-flash)
 
 | Model | Spec (8s Reference) | BeatAPI Price (USD) | Approx. Per-Sec | Reference Video Surcharge / Delta |
 | --- | --- | --- | --- | --- |
@@ -35,10 +43,12 @@ Full live catalog: [beatapi.io/pricing](https://beatapi.io/pricing) · Product p
 | `seedance-2.6` | 8s · `1080p_v2v` (with 8s ref video) | **$4.61538** | — | `±$0.287712 / ref video sec` |
 | `seedance-2.6` | 8s · `4K` | **$6.2532** | `~$0.782/s` | — |
 | `seedance-2.6` | 8s · `4K_v2v` (with 8s ref video) | **$7.73388** | — | `±$0.482112 / ref video sec` |
-| `seedance-2.6-flash` | 8s · `720p` | **$1.028304** | `~$0.129/s` | — |
-| `seedance-2.6-flash` | 8s · `720p_v2v` (with 8s ref video) | **$1.2474** | — | `±$0.07776 / ref video sec` |
-| `seedance-2.6-flash` | 8s · `1080p` | **$2.563812** | `~$0.320/s` | — |
-| `seedance-2.6-flash` | 8s · `1080p_v2v` (with 8s ref video) | **$3.1185** | — | `±$0.1944 / ref video sec` |
+| `seedance-2.6-flash` | 8s · `480p` | **$0.315005** | `~$0.0394/s` | — |
+| `seedance-2.6-flash` | 8s · `720p` | **$0.653112** | `~$0.0816/s` | — |
+| `seedance-2.6-flash` | 8s · `480p_v2v` (with 8s ref video) | **$0.386694** | — | `±$0.024106 / ref video sec` |
+| `seedance-2.6-flash` | 8s · `720p_v2v` (with 8s ref video) | **$0.77616** | — | `±$0.048384 / ref video sec` |
+| `seedance-2.6-flash` | 8s · `1080p` | **$1.313172** | `~$0.1641/s` | — |
+| `seedance-2.6-flash` | 8s · `1080p_v2v` (with 8s ref video) | **$1.55925** | — | `±$0.0972 / ref video sec` |
 
 ## Quickstart (`curl`)
 
@@ -67,7 +77,7 @@ curl -sS "https://api.beatapi.io/v1/tasks/${TASK_ID}" \
 ## Three shots to benchmark
 
 - **Native 4K & 4–30s flagship quality (up to 50 refs).** Prepare a numbered sheet of up to 30 images, 10 videos, and 10 audio tracks for `seedance-2.6` (with `task_type`: `auto` / `reference` / `edit` / `extend`), and compare against live `seedance-2.5` on the same 4–30s shot window.
-- **Fast 1080p runs (up to 20 refs) vs `480p` budget drafts.** Use `seedance-2.6-flash` (`720p`/`1080p`, up to 10 img / 5 vid / 5 aud, also supporting `edit` & `extend`) for faster, lower-cost 2.6 iterations; keep `seedance-2.5` / `seedance-2.5-flash` whenever you specifically need `480p` drafts.
+- Use Flash for 480p drafts with up to 20 references.
 - **Need 45-second single takes or 70 references?** Those limits belong to BeatAPI’s live **HappyWan** (`happywan`: up to 45s & 70 refs), not Seedance 2.6.
 
 ## Contents
@@ -586,12 +596,12 @@ The top **8 pinned clips** are verified real Seedance 2.6 & Seedance 2.6 Flash o
 Both **`seedance-2.6`** (Flagship GA) and **`seedance-2.6-flash`** (Early Sale) are **LIVE** on BeatAPI (`POST https://api.beatapi.io/v1/videos/tasks`, poll `GET https://api.beatapi.io/v1/tasks/{task_id}`, upload local files via `POST https://api.beatapi.io/v1/files`):
 
 - **`seedance-2.6`**: **4–30s** (default `5`), 24 fps native audio included, **`720p` / `1080p` / `4K`** (no `480p`), **up to 50 references** (30 images / 10 videos / 10 audio), and `task_type` (`auto` / `reference` / `edit` / `extend`). Launch pricing (20% off official list + 100% refunded on failed tasks): 8s `720p` **$1.570248** (`720p_v2v` **$1.88496**), 8s `1080p` **$3.876984** (`1080p_v2v` **$4.61538**), 8s `4K` **$6.2532** (`4K_v2v` **$7.73388**). Docs: [docs.beatapi.io/api-reference/video-api/seedance-2-6](https://docs.beatapi.io/api-reference/video-api/seedance-2-6).
-- **`seedance-2.6-flash`**: **4–30s** (default `5`), 24 fps native audio included, **`720p` / `1080p`** (no `480p`, no `4K`), **up to 20 references** (10 images / 5 videos / 5 audio), and `task_type` (`auto` / `reference` / `edit` / `extend`). Launch pricing (20% off official list + 100% refunded on failed tasks): 8s `720p` **$1.028304** (`720p_v2v` **$1.2474**), 8s `1080p` **$2.563812** (`1080p_v2v` **$3.1185**). Docs: [docs.beatapi.io/api-reference/video-api/seedance-2-6-flash](https://docs.beatapi.io/api-reference/video-api/seedance-2-6-flash).
+- **`seedance-2.6-flash`**: **4–30s** (default `5`), 24 fps native audio included, **480p / 720p / 1080p**, **up to 20 references** (10 images / 5 videos / 5 audio), and `task_type` (`auto` / `reference` / `edit` / `extend`). 8s 480p **$0.315005** (8s video reference **$0.386694**), 8s `720p` **$0.653112** (`720p_v2v` **$0.77616**), 8s `1080p` **$1.313172** (`1080p_v2v` **$1.55925**). Docs: [Flash API](https://beatapi.io/docs/api-reference/video-api/seedance-2-6-flash).
 - Product overview & live pricing: [beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api) · [beatapi.io/pricing](https://beatapi.io/pricing).
 
 ### Does Seedance 2.6 support 45-second shots, 70 references, or 480p drafts?
 
-No — **Seedance 2.6** runs **4–30s** with up to **50 references** (20 on Flash) and starts at **720p** (no `480p`). If you need **45-second single takes or 70 references**, use BeatAPI’s live **HappyWan** (`happywan`). If you need **`480p`** low-cost drafts or `draft` / `return_last_frame` fields, use BeatAPI’s live **Seedance 2.5 / 2.5 Flash** (`seedance-2.5` / `seedance-2.5-flash`).
+No — **Seedance 2.6** runs **4–30s** with up to **50 references** (20 on Flash) and starts at **720p** (no `480p`). If you need **45-second single takes or 70 references**, use BeatAPI’s live **HappyWan** (`happywan`). If you need **`480p`** low-cost drafts or `draft` / `return_last_frame` fields, use BeatAPI’s live **Seedance 2.5 / 2.5 Flash** (`seedance-2.5` / `seedance-2.5-flash`). Seedance 2.6 Flash also supports 480p.
 
 ### Why are some clips longer than 30 seconds?
 

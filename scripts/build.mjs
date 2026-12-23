@@ -94,6 +94,7 @@ for (const [lang, file] of [['en', 'README.md'], ['zh', 'README.zh-CN.md']]) {
   const parts = [
     '<p align="center"><a href="' + heroTarget + '"><img src="./assets/readme-hero.webp" alt="Awesome Seedance 2.6 Prompts" width="100%" /></a></p>',
     '# Awesome Seedance 2.6 Prompts' + (zh ? '（中文版）' : ''),
+    (await read('scripts/compare.' + lang + '.md')).trimEnd(),
     '> **' + cta.slice(0, 2).join(' & ') + ' · ' + cta.slice(2).join(' · ') + '**',
     zh ? '[English](./README.md)' : '[简体中文](./README.zh-CN.md)',
     ...mediaBlock,

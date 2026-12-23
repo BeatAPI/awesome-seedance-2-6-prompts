@@ -2,6 +2,14 @@
 
 # Awesome Seedance 2.6 Prompts（中文版）
 
+| 模型 | 720p · 8 秒（无视频输入） | 适用场景 |
+|---|---:|---|
+| [Seedance 2.6 Flash](https://beatapi.io/seedance-2.6-flash-api) | $0.653112 | 快速迭代，比标准版省 58.4% |
+| [Seedance 2.6](https://beatapi.io/seedance-2.6-api) | $1.570248 | 复杂分镜，最多 50 份参考素材 |
+| [Muse Video 2](https://beatapi.io/muse-video-2-api) | $0.08 | 低成本试拍 |
+
+[Flash 接口文档](https://beatapi.io/docs/api-reference/video-api/seedance-2-6-flash) · 480p、720p、1080p 每秒约 $0.0394、$0.0816、$0.1641。
+
 > **[Seedance 2.6 API（已上线 · 限时 8 折）](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-seedance-2-6-api) & [2.6 API 文档](https://docs.beatapi.io/api-reference/video-api/seedance-2-6?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-seedance-2-6-docs) · [2.6 Flash 文档](https://docs.beatapi.io/api-reference/video-api/seedance-2-6-flash?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-seedance-2-6-flash-docs) · [实时定价](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-pricing) · [HappyWan 45 秒 API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-happywan) · [Seedance 2.5 API](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-seedance-api) · [在线体验 HF Gradio 与 MCP](https://huggingface.co/spaces/karmen-beatapi/seedance-2-6-mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-hf-explorer) · [Hugging Face 数据集](https://huggingface.co/datasets/karmen-beatapi/seedance-2-6-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts&utm_content=zh-header-hf-dataset)**
 
 [English](./README.md)
@@ -10,7 +18,7 @@
 
 **3:24 实战视频与播客音频版：** [YouTube (EN)](https://www.youtube.com/watch?v=Thd2qcbYQK4) / [日本語](https://www.youtube.com/watch?v=rcHOnrPj8CI) / [한국어](https://www.youtube.com/watch?v=SFbOhdvuQsA) / [Русский](https://www.youtube.com/watch?v=OBXK47Q3D80) / [VK Video](https://vkvideo.ru/video-243276986_456239037) · [Listen on Spotify (EP06)](https://open.spotify.com/episode/4YN3aCLXKOWS7ooVe0VbcF) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-agent-gateway-brief/id6845423699) · [GitBook 实战指南](https://wmhub.gitbook.io/beatapi/model-guides/seedance-2-6-api-preview-45s-one-take-guide)
 
-**Seedance 2.6（`seedance-2.6` 旗舰 GA）与 Seedance 2.6 Flash（`seedance-2.6-flash` Early Sale）已在 BeatAPI 正式上线（LIVE）· 限时上线价全档较官方挂牌价直降 20% + 任务失败 100% 自动退款 · 4–30 秒 · 720p / 1080p / 原生 4K（无 `480p`）· 最高 50 / 20 份参考素材并支持 Video Edit & Extend · 顶部置顶 8 条真实首测大片 + 60 条 Seedance 2.5 基线。**
+**Seedance 2.6 与 Flash 均支持 4–30 秒。旗舰版最高 4K，Flash 提供 480p 至 1080p。**
 
 顶部优先展示 8 条经抽帧与音视频核验的 **Seedance 2.6 & 2.6 Flash 真实首测案例**（30 秒 1080p 5 图绑定港风宗师打戏 + 41 秒 Seedance 2.6 vs 2.5 同图同词悬崖多风格对比 + 30 秒 10 镜头动画武打自由提示词 vs Seedance 语法实测对比 + 25 秒 23 节点多参考西部酒馆对峙：7 角色 + 3 声纹 + 武器 + 3D 站位图实测 + 30 秒 2002 高考后的夏天手持 MiniDV 怀旧录像 5 段时间戳分镜与中文原生对白 + 首条实测 **Seedance 2.6 Flash** 案例：10 秒 9:16 1987 复古科幻镀铬机械推销员电视广告一镜到底与原生英文口型对话 + 30 秒 60fps 暗黑奇幻斗兽场双女主角色锁定 20+ 镜头史诗决战与原生战场音效 + 40 秒 1080p 日系实拍物理喜剧 10 项左右手与动作顺序压力测试：同脸/体/声参考一发直出对比，Seedance 2.6 拿 10/10 满分对比 2.5 的 7/10），下方同步保留 **60 条带原作者署名与完整提示词的 Seedance 2.5 基线样片**。
 
@@ -19,13 +27,13 @@
 | 模型 | BeatAPI Model ID | 状态 | 单次时长 | 分辨率（24 fps 原生音频） | 参考素材上限 | 任务类型与说明 |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Seedance 2.6（旗舰 GA）](https://docs.beatapi.io/api-reference/video-api/seedance-2-6) | `seedance-2.6` | **已上线（LIVE）** | **4–30 秒**（默认 `5`） | **720p / 1080p / 原生 4K**（无 `480p`） | **最多 50 份**（30 图 / 10 视频 / 10 音频） | 支持 `auto` / `reference` / `edit` / `extend` · 含原生音频同价 |
-| [Seedance 2.6 Flash（Early Sale）](https://docs.beatapi.io/api-reference/video-api/seedance-2-6-flash) | `seedance-2.6-flash` | **已上线（LIVE）** | **4–30 秒**（默认 `5`） | **720p / 1080p**（无 `480p`、无 `4K`） | **最多 20 份**（10 图 / 5 视频 / 5 音频） | 支持 `auto` / `reference` / `edit` / `extend` · 更快更省 |
+| [Seedance 2.6 Flash（Early Sale）](https://beatapi.io/docs/api-reference/video-api/seedance-2-6-flash) | `seedance-2.6-flash` | **已上线（LIVE）** | **4–30 秒**（默认 `5`） | **480p / 720p / 1080p** | **最多 20 份**（10 图 / 5 视频 / 5 音频） | 支持 `auto` / `reference` / `edit` / `extend` · 更快更省 |
 | [Seedance 2.5 / 2.5 Flash](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | `seedance-2.5` / `seedance-2.5-flash` | **已上线（LIVE）** | 4–30 秒 | **480p** / 720p / 1080p / 4K | 最多 50 份（30 图 / 10 视频 / 10 音频） | 需要 `480p` 低价草稿或 `draft` / `return_last_frame` 时选用 |
 | [HappyWan](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | `happywan` | **已上线（LIVE）** | **4–45 秒** | 480p–1080p | **最多 70 份**（50 图 / 10 视频 / 10 音频） | 45 秒单镜头 / 70 份参考素材专属 |
 
-## BeatAPI 实时 10 档上线价（较官方挂牌价直降 20% · 失败 100% 退款）
+## BeatAPI 实时 12 档上线价（ 失败 100% 退款）
 
-完整实时价目：[beatapi.io/pricing](https://beatapi.io/pricing) · 产品页：[beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api) · 接口文档：[Seedance 2.6](https://docs.beatapi.io/api-reference/video-api/seedance-2-6) · [Seedance 2.6 Flash](https://docs.beatapi.io/api-reference/video-api/seedance-2-6-flash)
+完整实时价目：[beatapi.io/pricing](https://beatapi.io/pricing) · 产品页：[beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api) · 接口文档：[Seedance 2.6](https://docs.beatapi.io/api-reference/video-api/seedance-2-6) · [Seedance 2.6 Flash](https://beatapi.io/docs/api-reference/video-api/seedance-2-6-flash)
 
 | Model ID | 8 秒基准档位 | BeatAPI 实价（USD） | 折合单秒 | 参考视频加价 / 增减步长 |
 | --- | --- | --- | --- | --- |
@@ -35,10 +43,12 @@
 | `seedance-2.6` | 8 秒 · `1080p_v2v`（含 8 秒参考视频） | **$4.61538** | — | `±$0.287712 / 参考视频秒` |
 | `seedance-2.6` | 8 秒 · `4K` | **$6.2532** | `~$0.782/s` | — |
 | `seedance-2.6` | 8 秒 · `4K_v2v`（含 8 秒参考视频） | **$7.73388** | — | `±$0.482112 / 参考视频秒` |
-| `seedance-2.6-flash` | 8 秒 · `720p` | **$1.028304** | `~$0.129/s` | — |
-| `seedance-2.6-flash` | 8 秒 · `720p_v2v`（含 8 秒参考视频） | **$1.2474** | — | `±$0.07776 / 参考视频秒` |
-| `seedance-2.6-flash` | 8 秒 · `1080p` | **$2.563812** | `~$0.320/s` | — |
-| `seedance-2.6-flash` | 8 秒 · `1080p_v2v`（含 8 秒参考视频） | **$3.1185** | — | `±$0.1944 / 参考视频秒` |
+| `seedance-2.6-flash` | 8 秒 · `480p` | **$0.315005** | `~$0.0394/s` | — |
+| `seedance-2.6-flash` | 8 秒 · `720p` | **$0.653112** | `~$0.0816/s` | — |
+| `seedance-2.6-flash` | 8 秒 · `480p_v2v`（含 8 秒参考视频） | **$0.386694** | — | `±$0.024106 / 参考视频秒` |
+| `seedance-2.6-flash` | 8 秒 · `720p_v2v`（含 8 秒参考视频） | **$0.77616** | — | `±$0.048384 / 参考视频秒` |
+| `seedance-2.6-flash` | 8 秒 · `1080p` | **$1.313172** | `~$0.1641/s` | — |
+| `seedance-2.6-flash` | 8 秒 · `1080p_v2v`（含 8 秒参考视频） | **$1.55925** | — | `±$0.0972 / 参考视频秒` |
 
 ## 快速调用（`curl`）
 
@@ -67,7 +77,7 @@ curl -sS "https://api.beatapi.io/v1/tasks/${TASK_ID}" \
 ## 如何用同一条提示词做对照
 
 - **原生 4K 与 4–30 秒多参考终剪（最高 50 份）**：给人物、服装、场景与声纹编号（最多 30 图 + 10 视频 + 10 音频），直接用现网 `seedance-2.6`（支持 `task_type`: `auto` / `reference` / `edit` / `extend`）与 `seedance-2.5` 同条件复测。
-- **快跑 1080p（2.6 Flash 最高 20 份）vs 480p 低价草稿（2.5）**：`seedance-2.6` 与 `seedance-2.6-flash` 均无 `480p`，快跑高分草稿用 `seedance-2.6-flash`（720p/1080p，10 图/5 视频/5 音频，同样支持 `edit` / `extend`）；若业务需要 `480p` 极致低价草稿，继续使用现网 `seedance-2.5` / `seedance-2.5-flash`。
+- Flash 支持 480p 草稿，最多 20 份参考素材。
 - **需要 45 秒单镜头或 70 份参考素材？** 这两项上限属于 BeatAPI 已上线的 **HappyWan**（`happywan`，45 秒 / 70 份参考），不属于 Seedance 2.6 规格。
 
 ## Contents · 目录
@@ -586,12 +596,12 @@ curl -sS "https://api.beatapi.io/v1/tasks/${TASK_ID}" \
 **`seedance-2.6`**（旗舰 GA）与 **`seedance-2.6-flash`**（Early Sale）均已在 BeatAPI **正式上线（LIVE）**，统一通过 `POST https://api.beatapi.io/v1/videos/tasks` 创建任务、`GET https://api.beatapi.io/v1/tasks/{task_id}` 轮询状态、`POST https://api.beatapi.io/v1/files` 上传本地文件：
 
 - **`seedance-2.6`**：**4–30 秒**（默认 `5`）、24 fps 原生音频同价、**`720p` / `1080p` / `4K`**（无 `480p`）、**最多 50 份参考素材**（30 图 / 10 视频 / 10 音频），支持 `task_type`（`auto` / `reference` / `edit` / `extend`）。限时上线价（较官方挂牌价直降 20% + 失败 100% 退款）：8 秒 `720p` **$1.570248**（`720p_v2v` **$1.88496**）、8 秒 `1080p` **$3.876984**（`1080p_v2v` **$4.61538**）、8 秒 `4K` **$6.2532**（`4K_v2v` **$7.73388**）。接口文档：[docs.beatapi.io/api-reference/video-api/seedance-2-6](https://docs.beatapi.io/api-reference/video-api/seedance-2-6)。
-- **`seedance-2.6-flash`**：**4–30 秒**（默认 `5`）、24 fps 原生音频同价、**`720p` / `1080p`**（无 `480p`、无 `4K`）、**最多 20 份参考素材**（10 图 / 5 视频 / 5 音频），同样支持 `task_type`（`auto` / `reference` / `edit` / `extend`）。限时上线价（较官方挂牌价直降 20% + 失败 100% 退款）：8 秒 `720p` **$1.028304**（`720p_v2v` **$1.2474**）、8 秒 `1080p` **$2.563812**（`1080p_v2v` **$3.1185**）。接口文档：[docs.beatapi.io/api-reference/video-api/seedance-2-6-flash](https://docs.beatapi.io/api-reference/video-api/seedance-2-6-flash)。
+- **`seedance-2.6-flash`**：**4–30 秒**（默认 `5`）、24 fps 原生音频同价、**480p / 720p / 1080p**、**最多 20 份参考素材**（10 图 / 5 视频 / 5 音频），同样支持 `task_type`（`auto` / `reference` / `edit` / `extend`）。8 秒 480p **$0.315005**（含 8 秒视频参考 **$0.386694**）、8 秒 `720p` **$0.653112**（`720p_v2v` **$0.77616**）、8 秒 `1080p` **$1.313172**（`1080p_v2v` **$1.55925**）。接口文档：[Flash API](https://beatapi.io/docs/api-reference/video-api/seedance-2-6-flash)。
 - 产品页与完整价目：[beatapi.io/seedance-2.6-api](https://beatapi.io/seedance-2.6-api) · [beatapi.io/pricing](https://beatapi.io/pricing)。
 
 ### Seedance 2.6 支持 45 秒、70 份参考素材或 480p 吗？
 
-不支持——**Seedance 2.6** 规格为 **4–30 秒**、最多 **50 份参考**（Flash 为 20 份）、分辨率 **720p 起步**（无 `480p`）。如需 **45 秒单镜头或 70 份参考素材**，请使用 BeatAPI 已上线的 **HappyWan**（`happywan`）；如需 **`480p`** 低价草稿或 `draft` / `return_last_frame` 字段，请使用已上线的 **Seedance 2.5 / 2.5 Flash**（`seedance-2.5` / `seedance-2.5-flash`）。
+不支持——**Seedance 2.6** 规格为 **4–30 秒**、最多 **50 份参考**（Flash 为 20 份）、分辨率 **720p 起步**（无 `480p`）。如需 **45 秒单镜头或 70 份参考素材**，请使用 BeatAPI 已上线的 **HappyWan**（`happywan`）；如需 **`480p`** 低价草稿或 `draft` / `return_last_frame` 字段，请使用已上线的 **Seedance 2.5 / 2.5 Flash**（`seedance-2.5` / `seedance-2.5-flash`）。 Seedance 2.6 Flash 支持 480p。
 
 ### 为什么有的视频卡片时长超过 30 秒？
 
