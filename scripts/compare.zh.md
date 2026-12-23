@@ -5,3 +5,5 @@
 | [Muse Video 2](https://beatapi.io/muse-video-2-api) | $0.08 | 低成本试拍 |
 
 [Flash 接口文档](https://beatapi.io/docs/api-reference/video-api/seedance-2-6-flash) · 480p、720p、1080p 每秒约 $0.0394、$0.0816、$0.1641。
+
+[用 5 美元规划一条 8 秒广告（英文视频，2 分 34 秒）](https://www.youtube.com/watch?v=9qq0oqrYEpY) · [cURL 请求示例](https://dev.to/beatapi_io/seedance-26-flash-api-3-tier-video-pricing-0315-13138s-curl-setup-production-routing-5fh7) · [100 条广告的预算拆解](https://vogueai.hashnode.dev/seedance-2-6-flash-api-cost-architecture-running-100-8-second-ads-across-480p-720p-1080p)
