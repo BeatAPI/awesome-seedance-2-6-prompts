@@ -45,7 +45,7 @@ const heroTarget = 'https://beatapi.io/seedance-2.6-api?utm_source=github&utm_me
 function tracked(url, placement) {
   const target = new URL(url);
   target.searchParams.set('utm_source', 'github');
-  target.searchParams.set('utm_medium', 'readme');
+  target.searchParams.set('utm_medium', 'referral');
   target.searchParams.set('utm_campaign', campaign);
   target.searchParams.set('utm_content', placement);
   return target.href;

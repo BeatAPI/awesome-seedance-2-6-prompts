@@ -2,6 +2,8 @@
 
 # Awesome Seedance 2.6 Prompts（中文版）
 
+[Seedance 2.6 提示词画廊](./prompts)
+
 | 模型 | 720p · 8 秒（无视频输入） | 适用场景 |
 |---|---:|---|
 | [Seedance 2.6 Flash](https://beatapi.io/seedance-2.6-flash-api) | $0.653112 | 快速迭代，比标准版省 58.4% |

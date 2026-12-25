@@ -2,6 +2,8 @@
 
 # Awesome Seedance 2.6 Prompts
 
+[Seedance 2.6 prompt gallery](./prompts)
+
 | Model | 720p · 8s, no video input | Best for |
 |---|---:|---|
 | [Seedance 2.6 Flash](https://beatapi.io/seedance-2.6-flash-api) | $0.653112 | Iterating on shots at 58.4% less than standard |
