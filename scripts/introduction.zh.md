@@ -8,8 +8,8 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | [Seedance 2.6（旗舰 GA）](https://beatapi.io/docs/api-reference/video-api/seedance-2-6) | `seedance-2.6` | **已上线（LIVE）** | **4–30 秒**（默认 `5`） | **720p / 1080p / 原生 4K**（无 `480p`） | **最多 50 份**（30 图 / 10 视频 / 10 音频） | 支持 `auto` / `reference` / `edit` / `extend` · 含原生音频同价 |
 | [Seedance 2.6 Flash（Early Sale）](https://beatapi.io/docs/api-reference/video-api/seedance-2-6-flash) | `seedance-2.6-flash` | **已上线（LIVE）** | **4–30 秒**（默认 `5`） | **480p / 720p / 1080p** | **最多 20 份**（10 图 / 5 视频 / 5 音频） | 支持 `auto` / `reference` / `edit` / `extend` · 更快更省 |
-| [Seedance 2.5 / 2.5 Flash](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | `seedance-2.5` / `seedance-2.5-flash` | **已上线（LIVE）** | 4–30 秒 | **480p** / 720p / 1080p / 4K | 最多 50 份（30 图 / 10 视频 / 10 音频） | 需要 `480p` 低价草稿或 `draft` / `return_last_frame` 时选用 |
-| [HappyWan](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-2-6-prompts) | `happywan` | **已上线（LIVE）** | **4–45 秒** | 480p–1080p | **最多 70 份**（50 图 / 10 视频 / 10 音频） | 45 秒单镜头 / 70 份参考素材专属 |
+| [Seedance 2.5 / 2.5 Flash](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-2-6-prompts) | `seedance-2.5` / `seedance-2.5-flash` | **已上线（LIVE）** | 4–30 秒 | **480p** / 720p / 1080p / 4K | 最多 50 份（30 图 / 10 视频 / 10 音频） | 需要 `480p` 低价草稿或 `draft` / `return_last_frame` 时选用 |
+| [HappyWan](https://beatapi.io/happywan-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-2-6-prompts) | `happywan` | **已上线（LIVE）** | **4–45 秒** | 480p–1080p | **最多 70 份**（50 图 / 10 视频 / 10 音频） | 45 秒单镜头 / 70 份参考素材专属 |
 
 ## BeatAPI 实时 12 档上线价（ 失败 100% 退款）
 

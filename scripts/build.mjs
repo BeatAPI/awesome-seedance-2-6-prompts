@@ -41,7 +41,7 @@ const groups = Object.entries(categories)
   .filter(group => group.entries.length > 0);
 
 const campaign = 'awesome-seedance-2-6-prompts';
-const heroTarget = 'https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=' + campaign;
+const heroTarget = 'https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=referral&utm_campaign=' + campaign;
 function tracked(url, placement) {
   const target = new URL(url);
   target.searchParams.set('utm_source', 'github');
