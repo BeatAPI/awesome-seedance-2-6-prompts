@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Music-Video · Published clip: 28s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/catch-it-clean-it-grill-it-eat-it-all-100-657649.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/catch-it-clean-it-grill-it-eat-it-all-100-657649/video-d1a5faa43e375327.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/catch-it-clean-it-grill-it-eat-it-all-100-657649.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/catch-it-clean-it-grill-it-eat-it-all-100-657649/video-d1a5faa43e375327.webm)
 
 [@abxxai · 2026-08-11](https://x.com/abxxai/status/2087189194720657649) · [Prompt source 1](https://x.com/abxxai/status/2087189194720657649)
 

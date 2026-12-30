@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Vlog · Published clip: 30s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-this-video-using-gpt-image-2-seedance-2-5-410098.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-this-video-using-gpt-image-2-seedance-2-5-410098/video-d30323390a17079d.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-this-video-using-gpt-image-2-seedance-2-5-410098.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-this-video-using-gpt-image-2-seedance-2-5-410098/video-d30323390a17079d.webm)
 
 [@AiWithSaira · 2026-08-24](https://x.com/AiWithSaira/status/2091753773425410098) · [Prompt source 1](https://x.com/AiWithSaira/status/2091753773425410098)
 

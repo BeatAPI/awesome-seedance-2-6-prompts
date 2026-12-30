@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Cinematic-Story · Published clip: 30s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/capoeira-vs-kung-fu-262757.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/capoeira-vs-kung-fu-262757/video-be57f0f9245f362d.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/capoeira-vs-kung-fu-262757.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/capoeira-vs-kung-fu-262757/video-be57f0f9245f362d.webm)
 
 [@pyona_ai · 2026-08-10](https://x.com/pyona_ai/status/2086824785628262757) · [Prompt source 1](https://x.com/pyona_ai/status/2086824785628262757)
 

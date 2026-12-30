@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Dance · Published clip: 30s · 9:16
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/live-action-duo-dance-practice.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/live-action-duo-dance-practice/video-49b7c335d264fce9.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/live-action-duo-dance-practice.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/live-action-duo-dance-practice/video-49b7c335d264fce9.webm)
 
 [@sailorv321 · 2026-07-31](https://x.com/sailorv321/status/2083090842814996920) · [Prompt source 1](https://x.com/sailorv321/status/2083091712726249648)
 

@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Animation · Published clip: 30s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/19-0-20-6-crash-zoom-into-her-eyes-one-305933.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/19-0-20-6-crash-zoom-into-her-eyes-one-305933/video-d192ecd33f0bf72f.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/19-0-20-6-crash-zoom-into-her-eyes-one-305933.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/19-0-20-6-crash-zoom-into-her-eyes-one-305933/video-d192ecd33f0bf72f.webm)
 
 [@Dheepanratnam · 2026-08-11](https://x.com/Dheepanratnam/status/2087052653549305933) · [Prompt source 1](https://x.com/Dheepanratnam/status/2087052653549305933)
 

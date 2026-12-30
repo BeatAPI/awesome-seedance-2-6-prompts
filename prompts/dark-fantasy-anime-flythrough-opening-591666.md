@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Animation · Published clip: 24s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/dark-fantasy-anime-flythrough-opening-591666.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/dark-fantasy-anime-flythrough-opening-591666/video-5bb0becf20c97614.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/dark-fantasy-anime-flythrough-opening-591666.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/dark-fantasy-anime-flythrough-opening-591666/video-5bb0becf20c97614.webm)
 
 [@yachimat_manga · 2026-08-01](https://x.com/yachimat_manga/status/2083477858337591666) · [Prompt source 1](https://x.com/yachimat_manga/status/2083477860447355247)
 

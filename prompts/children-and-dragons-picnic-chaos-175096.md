@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Animation · Published clip: 15s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/children-and-dragons-picnic-chaos-175096.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/children-and-dragons-picnic-chaos-175096/video-9ba2f4f7b5730c0b.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/children-and-dragons-picnic-chaos-175096.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/children-and-dragons-picnic-chaos-175096/video-9ba2f4f7b5730c0b.webm)
 
 [@AiMeowing · 2026-08-01](https://x.com/AiMeowing/status/2083516822054175096) · [Prompt source 1](https://x.com/AiMeowing/status/2083516834754494697)
 

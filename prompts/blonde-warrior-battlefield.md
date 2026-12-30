@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Cinematic-Action · Published clip: 20s · 8:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/blonde-warrior-battlefield.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/blonde-warrior-battlefield/video-abc578ca30be6efb.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/blonde-warrior-battlefield.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/blonde-warrior-battlefield/video-abc578ca30be6efb.webm)
 
 [@CharaspowerAI · 2026-07-31](https://x.com/CharaspowerAI/status/2083251609115468147) · [Prompt source 1](https://x.com/CharaspowerAI/status/2083251667026284829)
 

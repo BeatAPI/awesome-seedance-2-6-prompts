@@ -1,8 +1,8 @@
-# Not a Drop — 1980s Hong Kong Rain Alley Tea Master Action
+# Not a Drop: 1980s Hong Kong Rain Alley Tea Master Action
 
 **Seedance 2.6** · Action & Martial Arts · Published clip: 30s · 16:9
 
-[![Preview](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/not-a-drop-hk-rain-alley-tea-master-fight-274670/poster-316fab4ede17.webp)](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/not-a-drop-hk-rain-alley-tea-master-fight-274670/video-a8cf283dc4ce.mp4)
+[![Video still](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/not-a-drop-hk-rain-alley-tea-master-fight-274670/poster-316fab4ede17.webp)](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/not-a-drop-hk-rain-alley-tea-master-fight-274670/video-a8cf283dc4ce.mp4)
 
 [@MaAyyoub · 2026-12-16](https://x.com/MaAyyoub/status/2133274670426116439) · [Prompt source 1](https://x.com/MaAyyoub/status/2133274674335223982)
 

@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Brand-Film · Published clip: 33s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/5-minutes-a-day-just-for-you-019376.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/5-minutes-a-day-just-for-you-019376/video-684e2b5cdbc40431.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/5-minutes-a-day-just-for-you-019376.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/5-minutes-a-day-just-for-you-019376/video-684e2b5cdbc40431.webm)
 
 [@HeyZoyaKhan · 2026-08-10](https://x.com/HeyZoyaKhan/status/2086797158125019376) · [Prompt source 1](https://x.com/HeyZoyaKhan/status/2086797161329467747)
 

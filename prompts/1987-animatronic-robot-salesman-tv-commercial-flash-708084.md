@@ -1,8 +1,8 @@
-# 1987 Satirical Sci-Fi TV Commercial — Practical Animatronic Robot Salesman (Seedance 2.6 Flash)
+# 1987 Satirical Sci-Fi TV Commercial: Practical Animatronic Robot Salesman (Seedance 2.6 Flash)
 
 **Seedance 2.6 Flash** · Commercials & Satirical Ads · Published clip: 10s · 9:16
 
-[![Preview](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/1987-animatronic-robot-salesman-tv-commercial-flash-708084/poster-4d81000ab208.webp)](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/1987-animatronic-robot-salesman-tv-commercial-flash-708084/video-ed21af679848.mp4)
+[![Video still](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/1987-animatronic-robot-salesman-tv-commercial-flash-708084/poster-4d81000ab208.webp)](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/1987-animatronic-robot-salesman-tv-commercial-flash-708084/video-ed21af679848.mp4)
 
 [@BrentLynch · 2026-12-17](https://x.com/BrentLynch/status/2133708084124221596) · [Prompt source 1](https://x.com/BrentLynch/status/2133708084124221596)
 

@@ -1,8 +1,8 @@
-# Japanese Live-Action Physical Comedy — 10-Step Left/Right & Sequence Instruction Stress Test (Seedance 2.6 vs 2.5)
+# Japanese Live-Action Physical Comedy: 10-Step Left/Right & Sequence Instruction Stress Test (Seedance 2.6 vs 2.5)
 
 **Seedance 2.6** · Stories & Films · Published clip: 40s · 16:9
 
-[![Preview](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/japanese-physical-comedy-10-instruction-benchmark-776073/preview-ce504e890477.webp)](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/japanese-physical-comedy-10-instruction-benchmark-776073/video-9d54ad52b6b7.mp4)
+[![Video still](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/japanese-physical-comedy-10-instruction-benchmark-776073/preview-ce504e890477.webp)](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/japanese-physical-comedy-10-instruction-benchmark-776073/video-9d54ad52b6b7.mp4)
 
 [@akiyoshisan · 2026-12-18](https://x.com/akiyoshisan/status/2133776073276191079) · [Prompt source 1](https://x.com/akiyoshisan/status/2133776073276191079)
 

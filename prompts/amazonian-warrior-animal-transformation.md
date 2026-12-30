@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Fantasy · Published clip: 30s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/amazonian-warrior-animal-transformation.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/amazonian-warrior-animal-transformation/video-457affc3886e4839.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/amazonian-warrior-animal-transformation.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/amazonian-warrior-animal-transformation/video-457affc3886e4839.webm)
 
 [@raza8542121 · 2026-07-31](https://x.com/raza8542121/status/2083129360672776304) · [Prompt source 1](https://x.com/raza8542121/status/2083129360672776304)
 

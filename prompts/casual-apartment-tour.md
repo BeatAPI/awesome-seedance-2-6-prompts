@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Vlog · Published clip: 29s · 9:16
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/casual-apartment-tour.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/casual-apartment-tour/video-ffc6a2c4af0c11ee.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/casual-apartment-tour.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/casual-apartment-tour/video-ffc6a2c4af0c11ee.webm)
 
 [@jaynwabueze · 2026-07-31](https://x.com/jaynwabueze/status/2083215236157358255) · [Prompt source 1](https://x.com/jaynwabueze/status/2083215240154530250)
 

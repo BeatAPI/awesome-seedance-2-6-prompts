@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Cinematic-Action · Published clip: 30s · 427:240
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/alpine-roller-coaster-ride.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/alpine-roller-coaster-ride/video-f3f0e16bdf419f53.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/alpine-roller-coaster-ride.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/alpine-roller-coaster-ride/video-f3f0e16bdf419f53.webm)
 
 [@PromptSin · 2026-07-31](https://x.com/PromptSin/status/2083274044603007392) · [Prompt source 1](https://x.com/PromptSin/status/2083274057009725670)
 

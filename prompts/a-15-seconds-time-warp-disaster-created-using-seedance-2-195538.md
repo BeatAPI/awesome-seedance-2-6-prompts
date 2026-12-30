@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Music-Video · Published clip: 15s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538/video-dcdb3ffacda1270a.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538/video-dcdb3ffacda1270a.webm)
 
 [@IsabellaHan_ · 2026-08-10](https://x.com/IsabellaHan_/status/2086853253791195538) · [Prompt source 1](https://x.com/IsabellaHan_/status/2086853253791195538)
 

@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Fantasy · Published clip: 30s · 9:16
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/eryan-griffin-canyon-flight.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/eryan-griffin-canyon-flight/video-8e8a324f2fd2f6c4.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/eryan-griffin-canyon-flight.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/eryan-griffin-canyon-flight/video-8e8a324f2fd2f6c4.webm)
 
 [@markusmak12 · 2026-07-31](https://x.com/markusmak12/status/2083094461811487182) · [Prompt source 1](https://x.com/markusmak12/status/2083094696285585687)
 

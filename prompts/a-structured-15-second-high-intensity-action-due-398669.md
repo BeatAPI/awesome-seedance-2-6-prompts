@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Cinematic-Action · Published clip: 15s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-structured-15-second-high-intensity-action-due-398669.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-structured-15-second-high-intensity-action-due-398669/video-0b307f3b0df4248b.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-structured-15-second-high-intensity-action-due-398669.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-structured-15-second-high-intensity-action-due-398669/video-0b307f3b0df4248b.webm)
 
 [@Langby2 · 2026-08-09](https://x.com/Langby2/status/2086494563347398669) · [Prompt source 1](https://x.com/Langby2/status/2086494563347398669)
 

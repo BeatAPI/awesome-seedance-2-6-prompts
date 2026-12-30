@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Cinematic-Action · Published clip: 30s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/action-film-study-229811.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-229811/video-545df238c0cf3cc1.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/action-film-study-229811.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-229811/video-545df238c0cf3cc1.webm)
 
 [@Strength04_X · 2026-08-05](https://x.com/Strength04_X/status/2084820946595229811) · [Prompt source 1](https://x.com/Strength04_X/status/2084820946595229811)
 

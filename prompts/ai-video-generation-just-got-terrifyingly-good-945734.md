@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Horror · Published clip: 30s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/ai-video-generation-just-got-terrifyingly-good-945734.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/ai-video-generation-just-got-terrifyingly-good-945734/video-b3beaebe93abff93.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/ai-video-generation-just-got-terrifyingly-good-945734.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/ai-video-generation-just-got-terrifyingly-good-945734/video-b3beaebe93abff93.webm)
 
 [@AIwithSarah_ · 2026-08-09](https://x.com/AIwithSarah_/status/2086301678735945734) · [Prompt source 1](https://x.com/AIwithSarah_/status/2086301678735945734)
 

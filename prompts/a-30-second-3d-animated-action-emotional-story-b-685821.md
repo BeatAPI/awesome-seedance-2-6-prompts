@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Cinematic-Action · Published clip: 30s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-30-second-3d-animated-action-emotional-story-b-685821.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-30-second-3d-animated-action-emotional-story-b-685821/video-fafc0fb10175d81d.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-30-second-3d-animated-action-emotional-story-b-685821.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-30-second-3d-animated-action-emotional-story-b-685821/video-fafc0fb10175d81d.webm)
 
 [@ManuAGI01 · 2026-08-08](https://x.com/ManuAGI01/status/2085932403596685821) · [Prompt source 1](https://x.com/ManuAGI01/status/2085932403596685821)
 

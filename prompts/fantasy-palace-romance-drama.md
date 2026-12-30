@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Fantasy · Published clip: 30s · 9:16
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/fantasy-palace-romance-drama.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-palace-romance-drama/video-b088c21af7168025.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/fantasy-palace-romance-drama.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-palace-romance-drama/video-b088c21af7168025.webm)
 
 [@Just_sharon7 · 2026-07-31](https://x.com/Just_sharon7/status/2083122179693232612) · [Prompt source 1](https://x.com/Just_sharon7/status/2083122179693232612)
 
