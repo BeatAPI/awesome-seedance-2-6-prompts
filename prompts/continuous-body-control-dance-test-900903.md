@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Dance · Published clip: 30s · 9:16
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/continuous-body-control-dance-test-900903.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/continuous-body-control-dance-test-900903/video-ce32b9dcf44a7daf.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/continuous-body-control-dance-test-900903.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/continuous-body-control-dance-test-900903/video-ce32b9dcf44a7daf.webm)
 
 [@noman23761 · 2026-08-01](https://x.com/noman23761/status/2083478189028900903) · [Prompt source 1](https://x.com/noman23761/status/2083478214685388928)
 

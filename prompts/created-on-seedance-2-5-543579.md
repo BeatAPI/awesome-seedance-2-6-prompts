@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Vlog · Published clip: 30s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-on-seedance-2-5-543579.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-on-seedance-2-5-543579/video-b547c933a60bc9de.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-on-seedance-2-5-543579.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-on-seedance-2-5-543579/video-b547c933a60bc9de.webm)
 
 [@nawalsehar · 2026-09-07](https://x.com/nawalsehar/status/2096832969453543579) · [Prompt source 1](https://x.com/nawalsehar/status/2096832969453543579)
 

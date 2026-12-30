@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Cinematic-Story · Published clip: 25s · 43:30
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/bytedance-released-an-official-mpt-guide-and-mos-020061.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/bytedance-released-an-official-mpt-guide-and-mos-020061/video-8af66bbcadcaf927.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/bytedance-released-an-official-mpt-guide-and-mos-020061.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/bytedance-released-an-official-mpt-guide-and-mos-020061/video-8af66bbcadcaf927.webm)
 
 [@twoclipping · 2026-08-06](https://x.com/twoclipping/status/2085247950700020061) · [Prompt source 1](https://x.com/twoclipping/status/2085247950700020061)
 

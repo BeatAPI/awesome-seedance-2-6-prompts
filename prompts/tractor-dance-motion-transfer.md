@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Dance · Published clip: 15s · 4:3
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/tractor-dance-motion-transfer.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/tractor-dance-motion-transfer/video-33b0883872d2d85d.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/tractor-dance-motion-transfer.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/tractor-dance-motion-transfer/video-33b0883872d2d85d.webm)
 
 [@TanLuAI · 2026-07-31](https://x.com/TanLuAI/status/2083109850985468125) · [Prompt source 1](https://x.com/TanLuAI/status/2083109854659698833)
 

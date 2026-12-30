@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Music-Video · Published clip: 30s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284/video-34650623c3e9dcc3.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284/video-34650623c3e9dcc3.webm)
 
 [@CharaspowerAI · 2026-08-10](https://x.com/CharaspowerAI/status/2086830115527250284) · [Prompt source 1](https://x.com/CharaspowerAI/status/2086830115527250284)
 

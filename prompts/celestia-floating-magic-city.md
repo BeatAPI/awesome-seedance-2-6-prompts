@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Fantasy · Published clip: 30s · 4:3
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/celestia-floating-magic-city.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/celestia-floating-magic-city/video-3d478d420944a020.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/celestia-floating-magic-city.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/celestia-floating-magic-city/video-3d478d420944a020.webm)
 
 [@kantakanta1233 · 2026-07-31](https://x.com/kantakanta1233/status/2083291892163506584) · [Prompt source 1](https://x.com/kantakanta1233/status/2083292481857479123)
 

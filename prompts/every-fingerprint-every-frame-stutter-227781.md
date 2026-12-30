@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Animation · Published clip: 19s · 4:5
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/every-fingerprint-every-frame-stutter-227781.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/every-fingerprint-every-frame-stutter-227781/video-069063c71273733d.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/every-fingerprint-every-frame-stutter-227781.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/every-fingerprint-every-frame-stutter-227781/video-069063c71273733d.webm)
 
 [@magnific · 2026-08-10](https://x.com/magnific/status/2086771389479227781) · [Prompt source 1](https://x.com/magnific/status/2086771401630101927)
 

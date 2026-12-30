@@ -1,8 +1,8 @@
-# Taekwondo vs. Pencak Silat — 30s 10-Shot Anime Fight (Free-Form vs Seedance Syntax Prompt)
+# Taekwondo vs. Pencak Silat: 30s 10-Shot Anime Fight (Free-Form vs Seedance Syntax Prompt)
 
 **Seedance 2.6** · Action & Prompt Engineering · Published clip: 30s · 135:152
 
-[![Preview](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/taekwondo-vs-pencak-silat-10-shot-syntax-prompt-359017/poster-233bd8defd51.webp)](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/taekwondo-vs-pencak-silat-10-shot-syntax-prompt-359017/video-89cbac7180aa.mp4)
+[![Video still](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/taekwondo-vs-pencak-silat-10-shot-syntax-prompt-359017/poster-233bd8defd51.webp)](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/taekwondo-vs-pencak-silat-10-shot-syntax-prompt-359017/video-89cbac7180aa.mp4)
 
 [@junwatu · 2026-12-17](https://x.com/junwatu/status/2133359017414074541) · [Prompt source 1](https://x.com/junwatu/status/2133359017414074541) · [Prompt source 2](https://x.com/junwatu/status/2133359018164760584) · [Prompt source 3](https://claude.ai/artifact/SrWGTswkTPe8hFGMBSWFhS)
 

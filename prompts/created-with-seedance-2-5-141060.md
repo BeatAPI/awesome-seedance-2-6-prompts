@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Animation · Published clip: 31s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-with-seedance-2-5-141060.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-141060/video-b7fdf0a40fd8d0a4.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-with-seedance-2-5-141060.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-141060/video-b7fdf0a40fd8d0a4.webm)
 
 [@Dheepanratnam · 2026-08-11](https://x.com/Dheepanratnam/status/2087207404463141060) · [Prompt source 1](https://x.com/Dheepanratnam/status/2087207408514847065)
 

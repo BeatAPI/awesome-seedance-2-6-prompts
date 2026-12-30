@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Cinematic-Action · Published clip: 30s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/bazaar-chase-cinematic.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/bazaar-chase-cinematic/video-4c4c03bfa22830cc.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/bazaar-chase-cinematic.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/bazaar-chase-cinematic/video-4c4c03bfa22830cc.webm)
 
 [@ahmetmertugrul · 2026-07-31](https://x.com/ahmetmertugrul/status/2083262080627384716) · [Prompt source 1](https://x.com/ahmetmertugrul/status/2083262080627384716)
 

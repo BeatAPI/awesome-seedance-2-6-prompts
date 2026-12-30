@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Fantasy · Published clip: 30s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/fantasy-film-study-565204.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-film-study-565204/video-999f8eace5c51712.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/fantasy-film-study-565204.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-film-study-565204/video-999f8eace5c51712.webm)
 
 [@Dheepanratnam · 2026-08-07](https://x.com/Dheepanratnam/status/2085701526920565204) · [Prompt source 1](https://x.com/Dheepanratnam/status/2085701530280185918)
 

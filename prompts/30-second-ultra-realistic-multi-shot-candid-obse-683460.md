@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Brand-Film · Published clip: 30s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/30-second-ultra-realistic-multi-shot-candid-obse-683460.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-ultra-realistic-multi-shot-candid-obse-683460/video-2ae8bcddcd348cca.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/30-second-ultra-realistic-multi-shot-candid-obse-683460.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-ultra-realistic-multi-shot-candid-obse-683460/video-2ae8bcddcd348cca.webm)
 
 [@Naiknelofar788 · 2026-08-09](https://x.com/Naiknelofar788/status/2086463744314683460) · [Prompt source 1](https://x.com/Naiknelofar788/status/2086463744314683460)
 

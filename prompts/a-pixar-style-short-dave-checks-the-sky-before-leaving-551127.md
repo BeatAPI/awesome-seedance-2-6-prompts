@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Cinematic-Action · Published clip: 20s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127/video-c42964de7b1f0dbb.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127/video-c42964de7b1f0dbb.webm)
 
 [@ContentStudioio · 2026-08-10](https://x.com/ContentStudioio/status/2086845291282551127) · [Prompt source 1](https://x.com/ContentStudioio/status/2086845291282551127)
 

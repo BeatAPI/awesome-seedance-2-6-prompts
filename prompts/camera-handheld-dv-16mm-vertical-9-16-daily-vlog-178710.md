@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Brand-Film · Published clip: 16s · 9:16
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710/video-534bb32fcbefccb8.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710/video-534bb32fcbefccb8.webm)
 
 [@maxxmalist · 2026-08-07](https://x.com/maxxmalist/status/2085729553461178710) · [Prompt source 1](https://x.com/maxxmalist/status/2085729553461178710)
 

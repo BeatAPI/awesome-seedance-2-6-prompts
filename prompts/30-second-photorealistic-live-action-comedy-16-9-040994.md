@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Animation · Published clip: 30s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/30-second-photorealistic-live-action-comedy-16-9-040994.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-photorealistic-live-action-comedy-16-9-040994/video-447d537c3de4cdd2.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/30-second-photorealistic-live-action-comedy-16-9-040994.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-photorealistic-live-action-comedy-16-9-040994/video-447d537c3de4cdd2.webm)
 
 [@Naiknelofar788 · 2026-08-08](https://x.com/Naiknelofar788/status/2086137358358040994) · [Prompt source 1](https://x.com/Naiknelofar788/status/2086137358358040994)
 

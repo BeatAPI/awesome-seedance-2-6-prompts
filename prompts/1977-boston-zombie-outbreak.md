@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Cinematic-Story · Published clip: 30s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/1977-boston-zombie-outbreak.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/1977-boston-zombie-outbreak/video-f187c0447e900cb8.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/1977-boston-zombie-outbreak.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/1977-boston-zombie-outbreak/video-f187c0447e900cb8.webm)
 
 [@Bou_bee · 2026-07-31](https://x.com/Bou_bee/status/2083092357248106686) · [Prompt source 1](https://x.com/Bou_bee/status/2083092675805462925)
 

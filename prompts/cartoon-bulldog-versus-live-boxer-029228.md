@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Brand-Film · Published clip: 24s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/cartoon-bulldog-versus-live-boxer-029228.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/cartoon-bulldog-versus-live-boxer-029228/video-ca3142256c322af3.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/cartoon-bulldog-versus-live-boxer-029228.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/cartoon-bulldog-versus-live-boxer-029228/video-ca3142256c322af3.webm)
 
 [@BaBELL81 · 2026-08-01](https://x.com/BaBELL81/status/2083562978730029228) · [Prompt source 1](https://x.com/BaBELL81/status/2083563316945813878)
 

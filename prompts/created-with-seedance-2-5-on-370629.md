@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Vlog · Published clip: 30s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-with-seedance-2-5-on-370629.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-370629/video-d8e2a65382d2378e.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-with-seedance-2-5-on-370629.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-370629/video-d8e2a65382d2378e.webm)
 
 [@eshal__ai · 2026-09-07](https://x.com/eshal__ai/status/2096840505355370629) · [Prompt source 1](https://x.com/eshal__ai/status/2096840505355370629)
 

@@ -1,8 +1,8 @@
-# Diamond Saloon — 25s Western Standoff (23-Node Multi-Reference Stress Test)
+# Diamond Saloon: 25s Western Standoff (23-Node Multi-Reference Stress Test)
 
 **Seedance 2.6** · Multi-Reference & Cinema · Published clip: 25s · 16:9
 
-[![Preview](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/western-saloon-23-node-multi-ref-standoff-534343/poster-aefdf1e8ddf5.webp)](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/western-saloon-23-node-multi-ref-standoff-534343/video-e9b185d6940a.mp4)
+[![Video still](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/western-saloon-23-node-multi-ref-standoff-534343/poster-aefdf1e8ddf5.webp)](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/western-saloon-23-node-multi-ref-standoff-534343/video-e9b185d6940a.mp4)
 
 [@foretyyt · 2026-12-17](https://x.com/foretyyt/status/2133534343318605871) · [Prompt source 1](https://x.com/foretyyt/status/2133534343318605871) · [Prompt source 2](https://x.com/foretyyt/status/2133534345587572889)
 

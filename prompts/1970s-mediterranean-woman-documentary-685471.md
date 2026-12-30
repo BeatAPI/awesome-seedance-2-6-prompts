@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Documentary · Published clip: 15s · 9:16
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/1970s-mediterranean-woman-documentary-685471.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/1970s-mediterranean-woman-documentary-685471/video-17bdf822c7c08f99.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/1970s-mediterranean-woman-documentary-685471.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/1970s-mediterranean-woman-documentary-685471/video-17bdf822c7c08f99.webm)
 
 [@hey_am_cherry · 2026-08-01](https://x.com/hey_am_cherry/status/2083561941004685471) · [Prompt source 1](https://x.com/hey_am_cherry/status/2083562105186418695)
 

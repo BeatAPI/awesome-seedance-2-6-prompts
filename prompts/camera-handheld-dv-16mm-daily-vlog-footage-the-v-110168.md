@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Music-Video · Published clip: 15s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168/video-a037aa546c356666.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168/video-a037aa546c356666.webm)
 
 [@maxxmalist · 2026-08-06](https://x.com/maxxmalist/status/2085422370362110168) · [Prompt source 1](https://x.com/maxxmalist/status/2085422370362110168)
 

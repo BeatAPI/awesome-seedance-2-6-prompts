@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Brand-Film · Published clip: 31s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/camera-look-handheld-mini-dv-camcorder-footage-f-761919.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-look-handheld-mini-dv-camcorder-footage-f-761919/video-fdc553f782dd671c.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/camera-look-handheld-mini-dv-camcorder-footage-f-761919.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-look-handheld-mini-dv-camcorder-footage-f-761919/video-fdc553f782dd671c.webm)
 
 [@Strength04_X · 2026-08-03](https://x.com/Strength04_X/status/2084269139556761919) · [Prompt source 1](https://x.com/Strength04_X/status/2084269139556761919)
 

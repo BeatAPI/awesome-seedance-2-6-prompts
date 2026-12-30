@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Vlog · Published clip: 15s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574/video-82b4a8485bb8e24c.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574/video-82b4a8485bb8e24c.webm)
 
 [@NexlowX · 2026-08-10](https://x.com/NexlowX/status/2086925555933540574) · [Prompt source 1](https://x.com/NexlowX/status/2086925555933540574)
 

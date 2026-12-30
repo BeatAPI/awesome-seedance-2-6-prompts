@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Fantasy · Published clip: 30s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/cleopatra-by-540828.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/cleopatra-by-540828/video-148a664d1d6d89d8.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/cleopatra-by-540828.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/cleopatra-by-540828/video-148a664d1d6d89d8.webm)
 
 [@VeraVCreates · 2026-08-02](https://x.com/VeraVCreates/status/2083758894770540828) · [Prompt source 1](https://x.com/VeraVCreates/status/2083758894770540828)
 

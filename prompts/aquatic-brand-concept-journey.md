@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Brand-Film · Published clip: 29s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/aquatic-brand-concept-journey.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/aquatic-brand-concept-journey/video-2be6b0e0afb0a2e4.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/aquatic-brand-concept-journey.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/aquatic-brand-concept-journey/video-2be6b0e0afb0a2e4.webm)
 
 [@johnAGI168 · 2026-06-29](https://x.com/johnAGI168/status/2071429324394332446) · [Prompt source 1](https://x.com/johnAGI168/status/2071429324394332446)
 

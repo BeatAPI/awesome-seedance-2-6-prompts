@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Cinematic-Action · Published clip: 24s · 1:1
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/blue-disc-anime-hero-battle.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/blue-disc-anime-hero-battle/video-94caf33689333954.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/blue-disc-anime-hero-battle.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/blue-disc-anime-hero-battle/video-94caf33689333954.webm)
 
 [@voxelplot · 2026-07-31](https://x.com/voxelplot/status/2083207679204331800) · [Prompt source 1](https://x.com/voxelplot/status/2083207681884434737)
 

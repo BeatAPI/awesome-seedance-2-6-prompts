@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Fantasy · Published clip: 40s · 7:6
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/giant-and-dragon-lake-battle.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/giant-and-dragon-lake-battle/video-b1a38b4d11848024.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/giant-and-dragon-lake-battle.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/giant-and-dragon-lake-battle/video-b1a38b4d11848024.webm)
 
 [@hedo_ist · 2026-07-31](https://x.com/hedo_ist/status/2083219828471382503) · [Prompt source 1](https://x.com/hedo_ist/status/2083219828471382503)
 

@@ -1,8 +1,8 @@
-# Sakura vs Crystal Wolf — Hyper-Dense Multi-Style Cliff Battle (Seedance 2.6 vs 2.5)
+# Sakura vs Crystal Wolf: Hyper-Dense Multi-Style Cliff Battle (Seedance 2.6 vs 2.5)
 
 **Seedance 2.6** · Action & Comparison · Published clip: 41s · 16:9
 
-[![Preview](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/sakura-crystal-wolf-cliff-battle-2-5-vs-2-6-348273/poster-a2c0e95e67da.webp)](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/sakura-crystal-wolf-cliff-battle-2-5-vs-2-6-348273/video-b7a09d991c69.mp4)
+[![Video still](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/sakura-crystal-wolf-cliff-battle-2-5-vs-2-6-348273/poster-a2c0e95e67da.webp)](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/sakura-crystal-wolf-cliff-battle-2-5-vs-2-6-348273/video-b7a09d991c69.mp4)
 
 [@akiyoshisan · 2026-12-16](https://x.com/akiyoshisan/status/2133348273918493025) · [Prompt source 1](https://x.com/akiyoshisan/status/2133348273918493025)
 

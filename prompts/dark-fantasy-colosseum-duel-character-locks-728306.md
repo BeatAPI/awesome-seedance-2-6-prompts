@@ -1,8 +1,8 @@
-# Dark-Fantasy Colosseum Duel — Dual Character-Locked 30s Multi-Shot Battle (Seedance 2.6)
+# Dark-Fantasy Colosseum Duel: Dual Character-Locked 30s Multi-Shot Battle (Seedance 2.6)
 
 **Seedance 2.6** · Action & Fantasy · Published clip: 30s · 16:9
 
-[![Preview](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/dark-fantasy-colosseum-duel-character-locks-728306/poster-974f21bc38be.webp)](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/dark-fantasy-colosseum-duel-character-locks-728306/video-687b3e6b2e12.mp4)
+[![Video still](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/dark-fantasy-colosseum-duel-character-locks-728306/poster-974f21bc38be.webp)](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/dark-fantasy-colosseum-duel-character-locks-728306/video-687b3e6b2e12.mp4)
 
 [@GumVue · 2026-12-18](https://x.com/GumVue/status/2133728306898116808) · [Prompt source 1](https://x.com/GumVue/status/2133728306898116808) · [Prompt source 2](https://x.com/GumVue/status/2133728617808953615)
 

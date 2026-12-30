@@ -1,8 +1,8 @@
-# Summer of 2002 — 30s Post-Gaokao Nostalgic MiniDV Home Video (5-Beat Time-Blocked Prompt)
+# Summer of 2002: 30s Post-Gaokao Nostalgic MiniDV Home Video (5-Beat Time-Blocked Prompt)
 
 **Seedance 2.6** · Multi-Scene Storytelling & Nostalgia · Published clip: 30s · 16:9
 
-[![Preview](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/summer-2002-post-gaokao-minidv-home-video-644338/poster-84b36037ba87.webp)](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/summer-2002-post-gaokao-minidv-home-video-644338/video-ff8afa197be9.mp4)
+[![Video still](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/summer-2002-post-gaokao-minidv-home-video-644338/poster-84b36037ba87.webp)](https://cdn.beatapi.io/prompt-gallery/seedance-2-6/summer-2002-post-gaokao-minidv-home-video-644338/video-ff8afa197be9.mp4)
 
 [@BubbleBrain · 2026-12-17](https://x.com/BubbleBrain/status/2133644338244813129) · [Prompt source 1](https://x.com/BubbleBrain/status/2133644338244813129)
 

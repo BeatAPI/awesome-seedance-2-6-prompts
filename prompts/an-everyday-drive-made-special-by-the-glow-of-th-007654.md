@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Brand-Film · Published clip: 21s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/an-everyday-drive-made-special-by-the-glow-of-th-007654.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/an-everyday-drive-made-special-by-the-glow-of-th-007654/video-263ec7fa8a57fde0.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/an-everyday-drive-made-special-by-the-glow-of-th-007654.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/an-everyday-drive-made-special-by-the-glow-of-th-007654/video-263ec7fa8a57fde0.webm)
 
 [@Just_sharon7 · 2026-08-06](https://x.com/Just_sharon7/status/2085277106960007654) · [Prompt source 1](https://x.com/Just_sharon7/status/2085277106960007654)
 

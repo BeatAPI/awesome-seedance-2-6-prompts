@@ -4,5 +4,12 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs"
-  }
+  },
+  "description": "Seedance 2.6 and Flash prompts with credited videos, reference inputs and Seedance 2.5 comparisons.",
+  "keywords": [
+    "seedance-2-6",
+    "seedance-2-6-flash",
+    "image-to-video",
+    "video-prompts"
+  ]
 }

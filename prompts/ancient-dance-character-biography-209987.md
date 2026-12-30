@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Performance · Published clip: 30s · 9:16
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/ancient-dance-character-biography-209987.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/ancient-dance-character-biography-209987/video-d5324de181277991.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/ancient-dance-character-biography-209987.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/ancient-dance-character-biography-209987/video-d5324de181277991.webm)
 
 [@MrLarus · 2026-08-01](https://x.com/MrLarus/status/2083558691895209987) · [Prompt source 1](https://x.com/MrLarus/status/2083560269964271693)
 

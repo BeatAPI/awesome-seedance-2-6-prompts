@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Music-Video · Published clip: 30s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-cinematic-journey-through-time-created-with-seedance-2-5-308685.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-cinematic-journey-through-time-created-with-seedance-2-5-308685/video-328ef7c7380321e1.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-cinematic-journey-through-time-created-with-seedance-2-5-308685.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-cinematic-journey-through-time-created-with-seedance-2-5-308685/video-328ef7c7380321e1.webm)
 
 [@RuzainaMeer · 2026-09-07](https://x.com/RuzainaMeer/status/2096837494000308685) · [Prompt source 1](https://x.com/RuzainaMeer/status/2096837494000308685)
 

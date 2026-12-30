@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Vlog · Published clip: 45s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741/video-1575efe766a87a46.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741/video-1575efe766a87a46.webm)
 
 [@ElsaSofia__AI · 2026-08-25](https://x.com/ElsaSofia__AI/status/2092207601991999741) · [Prompt source 1](https://x.com/ElsaSofia__AI/status/2092207601991999741)
 

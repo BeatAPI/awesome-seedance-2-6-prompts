@@ -2,7 +2,7 @@
 
 **Seedance 2.5 Baseline** · Vlog · Published clip: 30s · 16:9
 
-[![Preview](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/create-a-30-second-ultra-realistic-documentary-home-video-of-620321.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/create-a-30-second-ultra-realistic-documentary-home-video-of-620321/video-b51bdf9fed1d559e.webm)
+[![Video still](https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/create-a-30-second-ultra-realistic-documentary-home-video-of-620321.webp)](https://media.beatapi.io/prompt-gallery/seedance-2-5/create-a-30-second-ultra-realistic-documentary-home-video-of-620321/video-b51bdf9fed1d559e.webm)
 
 [@john_my07 · 2026-08-11](https://x.com/john_my07/status/2087119362486620321) · [Prompt source 1](https://x.com/john_my07/status/2087119362486620321)
 
